@@ -1,0 +1,10 @@
+.env
+
+node_modules/
+vendor/
+
+.idea/
+.vscode/
+*.swp
+
+*.log
