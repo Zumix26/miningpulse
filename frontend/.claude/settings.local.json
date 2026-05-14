@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run type-check:*)",
+      "Read(//d/Projects/pest-contol/src/**)"
+    ]
+  }
+}
