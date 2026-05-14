@@ -8,8 +8,8 @@ services:
     restart: always
     environment:
       - APP_ENV=production
-    # На сервере лучше убрать монтирование кода, если используешь CI/CD,
-    # но для начала можно оставить так
+    ports:
+      - "127.0.0.1:8080:80"
     volumes:
       - ./backend:/var/www
     networks:
