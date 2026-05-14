@@ -12,6 +12,7 @@ services:
       - "127.0.0.1:8080:9000"
     volumes:
       - ./backend:/var/www
+      - /var/www/vendor
     networks:
       - pcp-network
     depends_on:
