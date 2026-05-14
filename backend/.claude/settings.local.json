@@ -1,0 +1,20 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(for dir in bootstrap config database migrations routes storage tests resources public)",
+      "Bash(do test -d \"D:\\\\Projects\\\\pest-contol$dir\")",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Bash(for file in .env .env.example artisan phpunit.xml pint.json)",
+      "Bash(do test -f \"D:\\\\Projects\\\\pest-contol$file\")",
+      "Bash(php -v:*)",
+      "Bash(composer update:*)",
+      "Bash(php artisan:*)"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Middleware;
+
+use Domain\Monitoring\Models\Gateway;
+use Closure;
+use Illuminate\Http\Request;
+use Symfony\Component\HttpFoundation\Response;
+
+final class ValidateGatewaySignature
+{
+    public function handle(Request $request, Closure $next): Response
+    {
+        $apiKey = $request->header('X-Gateway-Key');
+
+        if (empty($apiKey)) {
+            return response()->json([
+                'error' => 'Missing X-Gateway-Key header',
+            ], 401);
+        }
+
+        $gateway = Gateway::where('api_key', $apiKey)->first();
+
+        if ($gateway === null) {
+            return response()->json([
+                'error' => 'Invalid API key',
+            ], 401);
+        }
+
+        $signature = $request->header('X-Gateway-Signature');
+
+        if (empty($signature)) {
+            return response()->json([
+                'error' => 'Missing X-Gateway-Signature header',
+            ], 401);
+        }
+
+        $payload = $request->getContent();
+
+        if (! $gateway->validateSignature($payload, $signature)) {
+            return response()->json([
+                'error' => 'Invalid signature',
+            ], 401);
+        }
+
+        $gateway->updateLastSeen();
+        $request->attributes->set('gateway', $gateway);
+
+        return $next($request);
+    }
+}
