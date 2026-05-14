@@ -14,6 +14,11 @@ dist-ssr
 coverage
 *.local
 
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitkeep
+backend/storage/app/private/trap-photos/*
+backend/storage/api-docs/api-docs.json
+
 /cypress/videos/
 /cypress/screenshots/
 
