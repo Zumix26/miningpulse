@@ -9,7 +9,7 @@ services:
     environment:
       - APP_ENV=production
     ports:
-      - "127.0.0.1:8080:80"
+      - "127.0.0.1:8080:9000"
     volumes:
       - ./backend:/var/www
     networks:
