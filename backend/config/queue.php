@@ -1,6 +1,7 @@
 <?php
 
 declare(strict_types=1);
+use VladimirYuldashev\LaravelQueueRabbitMQ\Queue\Connectors\RabbitMQConnector;
 
 return [
     'default' => env('QUEUE_CONNECTION', 'rabbitmq'),
@@ -13,7 +14,7 @@ return [
         'rabbitmq' => [
             'driver' => 'rabbitmq',
             'dsn' => env('RABBITMQ_DSN', null),
-            'factory_class' => VladimirYuldashev\LaravelQueueRabbitMQ\Queue\Connectors\RabbitMQConnector::class,
+            'factory_class' => RabbitMQConnector::class,
             'host' => env('RABBITMQ_HOST', '127.0.0.1'),
             'port' => env('RABBITMQ_PORT', 5672),
             'user' => env('RABBITMQ_USER', 'guest'),

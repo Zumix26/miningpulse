@@ -47,11 +47,11 @@ use OpenApi\Attributes as OA;
             description: 'Географическое расположение шлюза',
             properties: [
                 new OA\Property(property: 'latitude', type: 'number', format: 'float', maximum: 90, minimum: -90, example: 50.4501),
-                new OA\Property(property: 'longitude', type: 'number', format: 'float', maximum: 180, minimum: -180, example: 30.5234)
+                new OA\Property(property: 'longitude', type: 'number', format: 'float', maximum: 180, minimum: -180, example: 30.5234),
             ],
             type: 'object',
             nullable: true
-        )
+        ),
     ]
 )]
 final class CreateGatewayRequest extends FormRequest

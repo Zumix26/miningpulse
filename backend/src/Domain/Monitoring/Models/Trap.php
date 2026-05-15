@@ -46,7 +46,6 @@ final class Trap extends Model
         'deleted_at' => 'datetime',
     ];
 
-    
     public function newUniqueId(): string
     {
         return (string) Str::uuid7();

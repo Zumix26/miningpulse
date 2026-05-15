@@ -12,6 +12,7 @@ use Domain\Monitoring\Models\Trap;
 use Domain\Monitoring\Models\TrapEvent;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Event;
+use Illuminate\Support\Str;
 
 uses(RefreshDatabase::class);
 
@@ -63,16 +64,19 @@ test('it registers a trap event successfully', function () {
 });
 
 test('it throws exception when trap not found', function () {
+    $id = (string) Str::uuid();
+
+    // Заменяем RegisterTrapEventDTO на TrapEventDTO
+    // И приводим поля в соответствие с тем, что ждет этот DTO (как в других тестах)
     $dto = new TrapEventDTO(
-        trapId: 'non-existent-trap',
-        caughtAt: new DateTimeImmutable(),
-        batteryLevel: 85,
-        rssi: -65,
+        trapId: $id,
+        caughtAt: new DateTimeImmutable(), // TrapEventDTO ждет дату, а не вес
+        batteryLevel: 90,
+        rssi: -70,                         // Добавляем rssi, если он обязателен
         metadata: [],
     );
-
     expect(fn () => (new RegisterTrapEventUseCase())->execute($dto))
-        ->toThrow(DomainException::class, 'Trap not found: non-existent-trap');
+        ->toThrow(DomainException::class, "Trap not found: {$id}");
 });
 
 test('it increments trap total catches', function () {

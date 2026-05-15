@@ -45,10 +45,10 @@ use OpenApi\Attributes as OA;
                     maximum: 0,
                     minimum: -120,
                     example: -65
-                )
+                ),
             ],
             type: 'object'
-        )
+        ),
     ]
 )]
 final class RegisterTrapEventRequest extends FormRequest

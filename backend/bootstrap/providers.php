@@ -1,9 +1,12 @@
 <?php
 
 declare(strict_types=1);
+use Infrastructure\Providers\AppServiceProvider;
+use Infrastructure\Providers\DomainServiceProvider;
+use Infrastructure\Providers\EventServiceProvider;
 
 return [
-    Infrastructure\Providers\AppServiceProvider::class,
-    Infrastructure\Providers\DomainServiceProvider::class,
-    Infrastructure\Providers\EventServiceProvider::class,
+    AppServiceProvider::class,
+    DomainServiceProvider::class,
+    EventServiceProvider::class,
 ];
