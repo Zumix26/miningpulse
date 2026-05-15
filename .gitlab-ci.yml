@@ -1,0 +1,13 @@
+stages:
+  - lint
+
+lint-php:
+  stage: lint
+  image: php:8.3-alpine
+  before_script:
+    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+    - composer install --no-interaction --prefer-dist
+  script:
+    - ./vendor/bin/pint --test
+  only:
+    - merge_requests
