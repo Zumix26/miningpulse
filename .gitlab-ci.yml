@@ -5,8 +5,11 @@ lint-php:
   stage: lint
   image: php:8.3-alpine
   before_script:
-    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-    - composer install --no-interaction --prefer-dist
+  - cd backend
+  - apk add --no-cache linux-headers
+  - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+  - docker-php-ext-install sockets
+  - composer install --no-interaction --prefer-dist
   script:
     - ./vendor/bin/pint --test
   only:
