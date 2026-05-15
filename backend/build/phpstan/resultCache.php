@@ -1,39 +1,40 @@
 <?php declare(strict_types = 1);
 
 return [
-	'lastFullAnalysisTime' => 1768117498,
+	'lastFullAnalysisTime' => 1778846370,
 	'meta' => array (
   'cacheVersion' => 'v12-linesToIgnore',
-  'phpstanVersion' => '2.1.33',
+  'phpstanVersion' => '2.1.54',
+  'fnsr' => false,
   'metaExtensions' => 
   array (
   ),
-  'phpVersion' => 80500,
-  'projectConfig' => '{conditionalTags: {Larastan\\Larastan\\Rules\\NoEnvCallsOutsideOfConfigRule: {phpstan.rules.rule: %noEnvCallsOutsideOfConfig%}, Larastan\\Larastan\\Rules\\NoModelMakeRule: {phpstan.rules.rule: %noModelMake%}, Larastan\\Larastan\\Rules\\NoUnnecessaryCollectionCallRule: {phpstan.rules.rule: %noUnnecessaryCollectionCall%}, Larastan\\Larastan\\Rules\\NoUnnecessaryEnumerableToArrayCallsRule: {phpstan.rules.rule: %noUnnecessaryEnumerableToArrayCalls%}, Larastan\\Larastan\\Rules\\OctaneCompatibilityRule: {phpstan.rules.rule: %checkOctaneCompatibility%}, Larastan\\Larastan\\Rules\\UnusedViewsRule: {phpstan.rules.rule: %checkUnusedViews%}, Larastan\\Larastan\\Rules\\NoMissingTranslationsRule: {phpstan.rules.rule: %checkMissingTranslations%}, Larastan\\Larastan\\Rules\\ModelAppendsRule: {phpstan.rules.rule: %checkModelAppends%}, Larastan\\Larastan\\Rules\\NoPublicModelScopeAndAccessorRule: {phpstan.rules.rule: %checkModelMethodVisibility%}, Larastan\\Larastan\\Rules\\NoAuthFacadeInRequestScopeRule: {phpstan.rules.rule: %checkAuthCallsWhenInRequestScope%}, Larastan\\Larastan\\Rules\\NoAuthHelperInRequestScopeRule: {phpstan.rules.rule: %checkAuthCallsWhenInRequestScope%}, Larastan\\Larastan\\ReturnTypes\\Helpers\\EnvFunctionDynamicFunctionReturnTypeExtension: {phpstan.broker.dynamicFunctionReturnTypeExtension: %generalizeEnvReturnType%}, Larastan\\Larastan\\ReturnTypes\\Helpers\\ConfigFunctionDynamicFunctionReturnTypeExtension: {phpstan.broker.dynamicFunctionReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\ReturnTypes\\ConfigRepositoryDynamicMethodReturnTypeExtension: {phpstan.broker.dynamicMethodReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\ReturnTypes\\ConfigFacadeCollectionDynamicStaticMethodReturnTypeExtension: {phpstan.broker.dynamicStaticMethodReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\Rules\\ConfigCollectionRule: {phpstan.rules.rule: %checkConfigTypes%}}, parameters: {universalObjectCratesClasses: [Illuminate\\Http\\Request, Illuminate\\Support\\Optional], earlyTerminatingFunctionCalls: [abort, dd], mixinExcludeClasses: [Eloquent], bootstrapFiles: [bootstrap.php], checkOctaneCompatibility: false, noEnvCallsOutsideOfConfig: true, noModelMake: true, noUnnecessaryCollectionCall: true, noUnnecessaryCollectionCallOnly: [], noUnnecessaryCollectionCallExcept: [], noUnnecessaryEnumerableToArrayCalls: false, squashedMigrationsPath: [], databaseMigrationsPath: [], disableMigrationScan: false, disableSchemaScan: false, configDirectories: [], viewDirectories: [], translationDirectories: [], checkModelProperties: false, checkUnusedViews: false, checkMissingTranslations: false, checkModelAppends: true, checkModelMethodVisibility: false, generalizeEnvReturnType: false, checkConfigTypes: false, checkAuthCallsWhenInRequestScope: false, level: 5, paths: [D:\\Projects\\pest-contol\\src], excludePaths: {analyseAndScan: [vendor], analyse: []}, tmpDir: D:\\Projects\\pest-contol\\build\\phpstan}, rules: [Larastan\\Larastan\\Rules\\UselessConstructs\\NoUselessWithFunctionCallsRule, Larastan\\Larastan\\Rules\\UselessConstructs\\NoUselessValueFunctionCallsRule, Larastan\\Larastan\\Rules\\DeferrableServiceProviderMissingProvidesRule, Larastan\\Larastan\\Rules\\ConsoleCommand\\UndefinedArgumentOrOptionRule], services: {{class: Larastan\\Larastan\\Methods\\RelationForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ModelForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\EloquentBuilderForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\HigherOrderTapProxyExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\HigherOrderCollectionProxyExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\StorageMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\Extension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ModelFactoryMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\RedirectResponseMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\MacroMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ViewWithMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\ModelAccessorExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\ModelPropertyExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\HigherOrderCollectionProxyPropertyExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\HigherOrderTapProxyExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Contracts\\Container\\Container}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Container\\Container}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Contracts\\Foundation\\Application}}, {class: Larastan\\Larastan\\Properties\\ModelRelationsExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelOnlyDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelFactoryDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AuthExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\GuardDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AuthManagerExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\DateExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\GuardExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestFileExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestRouteExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestUserExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\EloquentBuilderExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RelationCollectionExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TestCaseExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Support\\CollectionHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\AuthExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\CollectExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\NowAndTodayExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ResponseExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ValidatorExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\LiteralExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\CollectionFilterRejectDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\CollectionWhereNotNullDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\NewModelQueryDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\FactoryDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: abort, negate: false}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: abort, negate: true}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: throw, negate: false}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: throw, negate: true}}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\AppExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ValueExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\StrExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\TapExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\StorageDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\GenericEloquentCollectionTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Types\\ViewStringTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Rules\\OctaneCompatibilityRule}, {class: Larastan\\Larastan\\Rules\\NoEnvCallsOutsideOfConfigRule, arguments: {configDirectories: %configDirectories%}}, {class: Larastan\\Larastan\\Rules\\NoModelMakeRule}, {class: Larastan\\Larastan\\Rules\\NoUnnecessaryCollectionCallRule, arguments: {onlyMethods: %noUnnecessaryCollectionCallOnly%, excludeMethods: %noUnnecessaryCollectionCallExcept%}}, {class: Larastan\\Larastan\\Rules\\NoUnnecessaryEnumerableToArrayCallsRule}, {class: Larastan\\Larastan\\Rules\\ModelAppendsRule}, {class: Larastan\\Larastan\\Rules\\NoPublicModelScopeAndAccessorRule}, {class: Larastan\\Larastan\\Types\\GenericEloquentBuilderTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {class: Illuminate\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\AppEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {class: Illuminate\\Contracts\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\AppFacadeEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\ModelProperty\\ModelPropertyTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension], arguments: {active: %checkModelProperties%}}, {class: Larastan\\Larastan\\Types\\CollectionOf\\CollectionOfTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Properties\\MigrationHelper, arguments: {databaseMigrationPath: %databaseMigrationsPath%, disableMigrationScan: %disableMigrationScan%, parser: @migrationsParser, reflectionProvider: @reflectionProvider}}, iamcalSqlParser: {class: Larastan\\Larastan\\SQL\\IamcalSqlParser, autowired: false}, sqlParserFactory: {class: Larastan\\Larastan\\SQL\\SqlParserFactory, arguments: {iamcalSqlParser: @iamcalSqlParser}}, sqlParser: {type: Larastan\\Larastan\\SQL\\SqlParser, factory: [@sqlParserFactory, create]}, {class: Larastan\\Larastan\\Properties\\SquashedMigrationHelper, arguments: {schemaPaths: %squashedMigrationsPath%, disableSchemaScan: %disableSchemaScan%}}, {class: Larastan\\Larastan\\Properties\\ModelCastHelper}, {class: Larastan\\Larastan\\Properties\\ModelPropertyHelper}, {class: Larastan\\Larastan\\Rules\\ModelRuleHelper}, {class: Larastan\\Larastan\\Methods\\BuilderHelper, arguments: {checkProperties: %checkModelProperties%}}, {class: Larastan\\Larastan\\Rules\\RelationExistenceRule, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Rules\\CheckDispatchArgumentTypesCompatibleWithClassConstructorRule, arguments: {dispatchableClass: Illuminate\\Foundation\\Bus\\Dispatchable}, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Rules\\CheckDispatchArgumentTypesCompatibleWithClassConstructorRule, arguments: {dispatchableClass: Illuminate\\Foundation\\Events\\Dispatchable}, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Properties\\Schema\\MySqlDataTypeToPhpTypeConverter}, {class: Larastan\\Larastan\\LarastanStubFilesExtension, tags: [phpstan.stubFilesExtension]}, {class: Larastan\\Larastan\\Rules\\UnusedViewsRule}, {class: Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedEmailViewCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewMakeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewFacadeMakeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedRouteFacadeViewCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewInAnotherViewCollector}, {class: Larastan\\Larastan\\Support\\ViewFileHelper, arguments: {viewDirectories: %viewDirectories%}}, {class: Larastan\\Larastan\\Support\\ViewParser, arguments: {parser: @currentPhpVersionSimpleDirectParser}}, {class: Larastan\\Larastan\\Rules\\NoMissingTranslationsRule, arguments: {translationDirectories: %translationDirectories%}}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationFunctionCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationTranslatorCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationFacadeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationViewCollector}, {class: Larastan\\Larastan\\ReturnTypes\\ApplicationMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\ArgumentDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\HasArgumentDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\OptionDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\HasOptionDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TranslatorGetReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\LangGetReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TransHelperReturnTypeExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\DoubleUnderscoreHelperReturnTypeExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppMakeHelper}, {class: Larastan\\Larastan\\Internal\\ConsoleApplicationResolver}, {class: Larastan\\Larastan\\Internal\\ConsoleApplicationHelper}, {class: Larastan\\Larastan\\Support\\HigherOrderCollectionProxyHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ConfigFunctionDynamicFunctionReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\ConfigRepositoryDynamicMethodReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\ConfigFacadeCollectionDynamicStaticMethodReturnTypeExtension}, {class: Larastan\\Larastan\\Support\\ConfigParser, arguments: {parser: @currentPhpVersionSimpleDirectParser, configPaths: %configDirectories%}}, {class: Larastan\\Larastan\\Internal\\ConfigHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\EnvFunctionDynamicFunctionReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\FormRequestSafeDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Rules\\NoAuthFacadeInRequestScopeRule}, {class: Larastan\\Larastan\\Rules\\NoAuthHelperInRequestScopeRule}, {class: Larastan\\Larastan\\Rules\\ConfigCollectionRule}, {class: Illuminate\\Filesystem\\Filesystem, autowired: self}, migrationsParser: {class: PHPStan\\Parser\\CachedParser, arguments: {originalParser: @currentPhpVersionSimpleDirectParser, cachedNodesByStringCountMax: %cache.nodesByStringCountMax%}, autowired: false}}}',
+  'phpVersion' => 80421,
+  'projectConfig' => '{conditionalTags: {Larastan\\Larastan\\Rules\\NoEnvCallsOutsideOfConfigRule: {phpstan.rules.rule: %noEnvCallsOutsideOfConfig%}, Larastan\\Larastan\\Rules\\NoModelMakeRule: {phpstan.rules.rule: %noModelMake%}, Larastan\\Larastan\\Rules\\NoUnnecessaryCollectionCallRule: {phpstan.rules.rule: %noUnnecessaryCollectionCall%}, Larastan\\Larastan\\Rules\\NoUnnecessaryEnumerableToArrayCallsRule: {phpstan.rules.rule: %noUnnecessaryEnumerableToArrayCalls%}, Larastan\\Larastan\\Rules\\OctaneCompatibilityRule: {phpstan.rules.rule: %checkOctaneCompatibility%}, Larastan\\Larastan\\Rules\\UnusedViewsRule: {phpstan.rules.rule: %checkUnusedViews%}, Larastan\\Larastan\\Rules\\NoMissingTranslationsRule: {phpstan.rules.rule: %checkMissingTranslations%}, Larastan\\Larastan\\Rules\\ModelAppendsRule: {phpstan.rules.rule: %checkModelAppends%}, Larastan\\Larastan\\Rules\\NoPublicModelScopeAndAccessorRule: {phpstan.rules.rule: %checkModelMethodVisibility%}, Larastan\\Larastan\\Rules\\NoAuthFacadeInRequestScopeRule: {phpstan.rules.rule: %checkAuthCallsWhenInRequestScope%}, Larastan\\Larastan\\Rules\\NoAuthHelperInRequestScopeRule: {phpstan.rules.rule: %checkAuthCallsWhenInRequestScope%}, Larastan\\Larastan\\ReturnTypes\\Helpers\\EnvFunctionDynamicFunctionReturnTypeExtension: {phpstan.broker.dynamicFunctionReturnTypeExtension: %generalizeEnvReturnType%}, Larastan\\Larastan\\ReturnTypes\\Helpers\\ConfigFunctionDynamicFunctionReturnTypeExtension: {phpstan.broker.dynamicFunctionReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\ReturnTypes\\ConfigRepositoryDynamicMethodReturnTypeExtension: {phpstan.broker.dynamicMethodReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\ReturnTypes\\ConfigFacadeCollectionDynamicStaticMethodReturnTypeExtension: {phpstan.broker.dynamicStaticMethodReturnTypeExtension: %checkConfigTypes%}, Larastan\\Larastan\\Rules\\ConfigCollectionRule: {phpstan.rules.rule: %checkConfigTypes%}}, parameters: {universalObjectCratesClasses: [Illuminate\\Http\\Request, Illuminate\\Support\\Optional], earlyTerminatingFunctionCalls: [abort, dd], mixinExcludeClasses: [Eloquent], bootstrapFiles: [bootstrap.php], checkOctaneCompatibility: false, noEnvCallsOutsideOfConfig: true, noModelMake: true, noUnnecessaryCollectionCall: true, noUnnecessaryCollectionCallOnly: [], noUnnecessaryCollectionCallExcept: [], noUnnecessaryEnumerableToArrayCalls: false, squashedMigrationsPath: [], databaseMigrationsPath: [], disableMigrationScan: false, disableSchemaScan: false, configDirectories: [], viewDirectories: [], translationDirectories: [], checkModelProperties: false, checkUnusedViews: false, checkMissingTranslations: false, checkModelAppends: true, checkModelMethodVisibility: false, generalizeEnvReturnType: false, checkConfigTypes: false, checkAuthCallsWhenInRequestScope: false, parseModelCastsMethod: false, enableMigrationCache: false, level: 5, paths: [/home/nick/pest-control.pro/backend/src], excludePaths: {analyseAndScan: [vendor], analyse: []}, tmpDir: /home/nick/pest-control.pro/backend/build/phpstan}, rules: [Larastan\\Larastan\\Rules\\UselessConstructs\\NoUselessWithFunctionCallsRule, Larastan\\Larastan\\Rules\\UselessConstructs\\NoUselessValueFunctionCallsRule, Larastan\\Larastan\\Rules\\DeferrableServiceProviderMissingProvidesRule, Larastan\\Larastan\\Rules\\ConsoleCommand\\UndefinedArgumentOrOptionRule], services: {{class: Larastan\\Larastan\\Methods\\RelationForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ModelForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\EloquentBuilderForwardsCallsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\HigherOrderTapProxyExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\HigherOrderCollectionProxyExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\StorageMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ContractsMethodsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\FacadesMethodsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ManagersMethodsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\AuthsMethodsExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ModelFactoryMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\RedirectResponseMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\MacroMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Methods\\ViewWithMethodsClassReflectionExtension, tags: [phpstan.broker.methodsClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\ModelAccessorExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\ModelPropertyExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\Properties\\HigherOrderCollectionProxyPropertyExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\HigherOrderTapProxyExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Contracts\\Container\\Container}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Container\\Container}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerArrayAccessDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {className: Illuminate\\Contracts\\Foundation\\Application}}, {class: Larastan\\Larastan\\Properties\\ModelRelationsExtension, tags: [phpstan.broker.propertiesClassReflectionExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelOnlyDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelFactoryDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ModelDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AuthExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\GuardDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AuthManagerExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\DateExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\GuardExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestFileExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestRouteExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RequestUserExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\EloquentBuilderExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\RelationCollectionExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TestCaseExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Support\\CollectionHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\AuthExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\CollectExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\NowAndTodayExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ResponseExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ValidatorExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\LiteralExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\CollectionFilterRejectDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\CollectionWhereNotNullDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\NewModelQueryDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\FactoryDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: abort, negate: false}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: abort, negate: true}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: throw, negate: false}}, {class: Larastan\\Larastan\\Types\\AbortIfFunctionTypeSpecifyingExtension, tags: [phpstan.typeSpecifier.functionTypeSpecifyingExtension], arguments: {methodName: throw, negate: true}}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\AppExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ValueExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\StrExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\TapExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\StorageDynamicStaticMethodReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\GenericEloquentCollectionTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Types\\ViewStringTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Rules\\OctaneCompatibilityRule}, {class: Larastan\\Larastan\\Rules\\NoEnvCallsOutsideOfConfigRule, arguments: {configDirectories: %configDirectories%}}, {class: Larastan\\Larastan\\Rules\\NoModelMakeRule}, {class: Larastan\\Larastan\\Rules\\NoUnnecessaryCollectionCallRule, arguments: {onlyMethods: %noUnnecessaryCollectionCallOnly%, excludeMethods: %noUnnecessaryCollectionCallExcept%}}, {class: Larastan\\Larastan\\Rules\\NoUnnecessaryEnumerableToArrayCallsRule}, {class: Larastan\\Larastan\\Rules\\ModelAppendsRule}, {class: Larastan\\Larastan\\Rules\\NoPublicModelScopeAndAccessorRule}, {class: Larastan\\Larastan\\Types\\GenericEloquentBuilderTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {class: Illuminate\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\AppEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension], arguments: {class: Illuminate\\Contracts\\Foundation\\Application}}, {class: Larastan\\Larastan\\ReturnTypes\\AppFacadeEnvironmentReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Types\\ModelProperty\\ModelPropertyTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension], arguments: {active: %checkModelProperties%}}, {class: Larastan\\Larastan\\Types\\CollectionOf\\CollectionOfTypeNodeResolverExtension, tags: [phpstan.phpDoc.typeNodeResolverExtension]}, {class: Larastan\\Larastan\\Properties\\MigrationHelper, arguments: {databaseMigrationPath: %databaseMigrationsPath%, disableMigrationScan: %disableMigrationScan%, parser: @migrationsParser, reflectionProvider: @reflectionProvider}}, iamcalSqlParser: {class: Larastan\\Larastan\\SQL\\IamcalSqlParser, autowired: false}, sqlParserFactory: {class: Larastan\\Larastan\\SQL\\SqlParserFactory, arguments: {iamcalSqlParser: @iamcalSqlParser}}, sqlParser: {type: Larastan\\Larastan\\SQL\\SqlParser, factory: [@sqlParserFactory, create]}, {class: Larastan\\Larastan\\Properties\\SquashedMigrationHelper, arguments: {schemaPaths: %squashedMigrationsPath%, disableSchemaScan: %disableSchemaScan%}}, {class: Larastan\\Larastan\\Properties\\ModelCastHelper, arguments: {parser: @currentPhpVersionSimpleDirectParser, parseModelCastsMethod: %parseModelCastsMethod%}}, {class: Larastan\\Larastan\\Properties\\MigrationCache, arguments: {cacheDirectory: %tmpDir%, enabled: %enableMigrationCache%}}, {class: Larastan\\Larastan\\Properties\\ModelPropertyHelper}, {class: Larastan\\Larastan\\Rules\\ModelRuleHelper}, {class: Larastan\\Larastan\\Methods\\BuilderHelper, arguments: {checkProperties: %checkModelProperties%}}, {class: Larastan\\Larastan\\Rules\\RelationExistenceRule, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Rules\\CheckDispatchArgumentTypesCompatibleWithClassConstructorRule, arguments: {dispatchableClass: Illuminate\\Foundation\\Bus\\Dispatchable}, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Rules\\CheckDispatchArgumentTypesCompatibleWithClassConstructorRule, arguments: {dispatchableClass: Illuminate\\Foundation\\Events\\Dispatchable}, tags: [phpstan.rules.rule]}, {class: Larastan\\Larastan\\Properties\\Schema\\MySqlDataTypeToPhpTypeConverter}, {class: Larastan\\Larastan\\LarastanStubFilesExtension, tags: [phpstan.stubFilesExtension]}, {class: Larastan\\Larastan\\Rules\\UnusedViewsRule}, {class: Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedEmailViewCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewMakeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewFacadeMakeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedRouteFacadeViewCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedViewInAnotherViewCollector}, {class: Larastan\\Larastan\\Support\\ViewFileHelper, arguments: {viewDirectories: %viewDirectories%}}, {class: Larastan\\Larastan\\Support\\ViewParser, arguments: {parser: @currentPhpVersionSimpleDirectParser}}, {class: Larastan\\Larastan\\Rules\\NoMissingTranslationsRule, arguments: {translationDirectories: %translationDirectories%}}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationFunctionCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationTranslatorCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationFacadeCollector, tags: [phpstan.collector]}, {class: Larastan\\Larastan\\Collectors\\UsedTranslationViewCollector}, {class: Larastan\\Larastan\\ReturnTypes\\ApplicationMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ContainerMakeDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\ArgumentDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\HasArgumentDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\OptionDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\ConsoleCommand\\HasOptionDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TranslatorGetReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\LangGetReturnTypeExtension, tags: [phpstan.broker.dynamicStaticMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\TransHelperReturnTypeExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\DoubleUnderscoreHelperReturnTypeExtension, tags: [phpstan.broker.dynamicFunctionReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\AppMakeHelper}, {class: Larastan\\Larastan\\Internal\\ConsoleApplicationResolver}, {class: Larastan\\Larastan\\Internal\\ConsoleApplicationHelper}, {class: Larastan\\Larastan\\Support\\HigherOrderCollectionProxyHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\ConfigFunctionDynamicFunctionReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\ConfigRepositoryDynamicMethodReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\ConfigFacadeCollectionDynamicStaticMethodReturnTypeExtension}, {class: Larastan\\Larastan\\Support\\ConfigParser, arguments: {parser: @currentPhpVersionSimpleDirectParser, configPaths: %configDirectories%, treatPhpDocTypesAsCertain: %treatPhpDocTypesAsCertain%}}, {class: Larastan\\Larastan\\Internal\\ConfigHelper}, {class: Larastan\\Larastan\\ReturnTypes\\Helpers\\EnvFunctionDynamicFunctionReturnTypeExtension}, {class: Larastan\\Larastan\\ReturnTypes\\FormRequestSafeDynamicMethodReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\ReturnTypes\\EloquentCollectionMapDynamicReturnTypeExtension, tags: [phpstan.broker.dynamicMethodReturnTypeExtension]}, {class: Larastan\\Larastan\\Rules\\NoAuthFacadeInRequestScopeRule}, {class: Larastan\\Larastan\\Rules\\NoAuthHelperInRequestScopeRule}, {class: Larastan\\Larastan\\Rules\\ConfigCollectionRule}, {class: Illuminate\\Filesystem\\Filesystem, autowired: self}, migrationsParser: {class: PHPStan\\Parser\\CachedParser, arguments: {originalParser: @currentPhpVersionSimpleDirectParser, cachedNodesByStringCountMax: %cache.nodesByStringCountMax%}, autowired: false}}}',
   'analysedPaths' => 
   array (
-    0 => 'D:\\Projects\\pest-contol\\src',
+    0 => '/home/nick/pest-control.pro/backend/src',
   ),
   'scannedFiles' => 
   array (
   ),
   'composerLocks' => 
   array (
-    'D:/Projects/pest-contol/composer.lock' => 'fcccf0b32218d93ba7a3e053e032ff1738ba3a87',
+    '/home/nick/pest-control.pro/backend/composer.lock' => '441864626572d1ae8ac079e4303471e25fef8f5ee153ced0400579a62b85fcac',
   ),
   'composerInstalled' => 
   array (
-    'D:/Projects/pest-contol/vendor/composer/installed.php' => 
+    '/home/nick/pest-control.pro/backend/vendor/composer/installed.php' => 
     array (
       'versions' => 
       array (
         'brianium/paratest' => 
         array (
-          'pretty_version' => 'v7.16.1',
-          'version' => '7.16.1.0',
-          'reference' => 'f0fdfd8e654e0d38bc2ba756a6cabe7be287390b',
+          'pretty_version' => 'v7.20.0',
+          'version' => '7.20.0.0',
+          'reference' => '81c80677c9ec0ed4ef16b246167f11dec81a6e3d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../brianium/paratest',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../brianium/paratest',
           'aliases' => 
           array (
           ),
@@ -41,11 +42,11 @@ return [
         ),
         'brick/math' => 
         array (
-          'pretty_version' => '0.14.1',
-          'version' => '0.14.1.0',
-          'reference' => 'f05858549e5f9d7bb45875a75583240a38a281d0',
+          'pretty_version' => '0.14.8',
+          'version' => '0.14.8.0',
+          'reference' => '63422359a44b7f06cae63c3b429b59e8efcc0629',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../brick/math',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../brick/math',
           'aliases' => 
           array (
           ),
@@ -57,11 +58,59 @@ return [
           'version' => '3.2.0.0',
           'reference' => '18ba5ddfec8976260ead6e866180bd5d2f71aa1d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../carbonphp/carbon-doctrine-types',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../carbonphp/carbon-doctrine-types',
           'aliases' => 
           array (
           ),
           'dev_requirement' => false,
+        ),
+        'clue/redis-protocol' => 
+        array (
+          'pretty_version' => 'v0.3.2',
+          'version' => '0.3.2.0',
+          'reference' => '6f565332f5531b7722d1e9c445314b91862f6d6c',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../clue/redis-protocol',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'clue/redis-react' => 
+        array (
+          'pretty_version' => 'v2.8.0',
+          'version' => '2.8.0.0',
+          'reference' => '84569198dfd5564977d2ae6a32de4beb5a24bdca',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../clue/redis-react',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'composer/pcre' => 
+        array (
+          'pretty_version' => '3.3.2',
+          'version' => '3.3.2.0',
+          'reference' => 'b2bed4734f0cc156ee1fe9c0da2550420d99a21e',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/./pcre',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => true,
+        ),
+        'composer/xdebug-handler' => 
+        array (
+          'pretty_version' => '3.0.5',
+          'version' => '3.0.5.0',
+          'reference' => '6c1925561632e83d60a44492e0b344cf48ab85ef',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/./xdebug-handler',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => true,
         ),
         'cordoval/hamcrest-php' => 
         array (
@@ -77,7 +126,7 @@ return [
           'version' => '8.6.5.0',
           'reference' => '4cf2b3faae9e9cffd05e4eb6e066741bf56f0a85',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../darkaonline/l5-swagger',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../darkaonline/l5-swagger',
           'aliases' => 
           array (
           ),
@@ -97,7 +146,7 @@ return [
           'version' => '3.0.3.0',
           'reference' => 'a23a2bf4f31d3518f3ecb38660c95715dfead60f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../dflydev/dot-access-data',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../dflydev/dot-access-data',
           'aliases' => 
           array (
           ),
@@ -109,7 +158,7 @@ return [
           'version' => '2.0.2.0',
           'reference' => '901c2ee5d26eb64ff43c47976e114bf00843acf7',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../doctrine/annotations',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../doctrine/annotations',
           'aliases' => 
           array (
           ),
@@ -117,11 +166,11 @@ return [
         ),
         'doctrine/deprecations' => 
         array (
-          'pretty_version' => '1.1.5',
-          'version' => '1.1.5.0',
-          'reference' => '459c2f5dd3d6a4633d3b5f46ee2b1c40f57d3f38',
+          'pretty_version' => '1.1.6',
+          'version' => '1.1.6.0',
+          'reference' => 'd4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../doctrine/deprecations',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../doctrine/deprecations',
           'aliases' => 
           array (
           ),
@@ -133,7 +182,7 @@ return [
           'version' => '2.1.0.0',
           'reference' => '6d6c96277ea252fc1304627204c3d5e6e15faa3b',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../doctrine/inflector',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../doctrine/inflector',
           'aliases' => 
           array (
           ),
@@ -145,7 +194,7 @@ return [
           'version' => '3.0.1.0',
           'reference' => '31ad66abc0fc9e1a1f2d9bc6a42668d2fbbcd6dd',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../doctrine/lexer',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../doctrine/lexer',
           'aliases' => 
           array (
           ),
@@ -157,7 +206,7 @@ return [
           'version' => '3.6.0.0',
           'reference' => 'd61a8a9604ec1f8c3d150d09db6ce98b32675013',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../dragonmantank/cron-expression',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../dragonmantank/cron-expression',
           'aliases' => 
           array (
           ),
@@ -169,7 +218,31 @@ return [
           'version' => '4.0.4.0',
           'reference' => 'd42c8731f0624ad6bdc8d3e5e9a4524f68801cfa',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../egulias/email-validator',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../egulias/email-validator',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'evenement/evenement' => 
+        array (
+          'pretty_version' => 'v3.0.2',
+          'version' => '3.0.2.0',
+          'reference' => '0a16b0d71ab13284339abb99d9d2bd813640efbc',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../evenement/evenement',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'fakerphp/faker' => 
+        array (
+          'pretty_version' => 'v1.24.1',
+          'version' => '1.24.1.0',
+          'reference' => 'e0ee18eb1e6dc3cda3ce9fd97e5a0689a88a64b5',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../fakerphp/faker',
           'aliases' => 
           array (
           ),
@@ -181,7 +254,7 @@ return [
           'version' => '1.3.0.0',
           'reference' => 'db9508f7b1474469d9d3c53b86f817e344732678',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../fidry/cpu-core-counter',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../fidry/cpu-core-counter',
           'aliases' => 
           array (
           ),
@@ -193,7 +266,7 @@ return [
           'version' => '2.18.4.0',
           'reference' => 'd2102955e48b9fd9ab24280a7ad12ed552752c4d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../filp/whoops',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../filp/whoops',
           'aliases' => 
           array (
           ),
@@ -205,7 +278,7 @@ return [
           'version' => '1.4.0.0',
           'reference' => '38aaa6c3fd4c157ffe2a4d10aa8b9b16ba8de379',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../fruitcake/php-cors',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../fruitcake/php-cors',
           'aliases' => 
           array (
           ),
@@ -217,7 +290,7 @@ return [
           'version' => '1.1.4.0',
           'reference' => 'e01f4a821471308ba86aa202fed6698b6b695e3b',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../graham-campbell/result-type',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../graham-campbell/result-type',
           'aliases' => 
           array (
           ),
@@ -229,7 +302,7 @@ return [
           'version' => '7.10.0.0',
           'reference' => 'b51ac707cfa420b7bfd4e4d5e510ba8008e822b4',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../guzzlehttp/guzzle',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../guzzlehttp/guzzle',
           'aliases' => 
           array (
           ),
@@ -241,7 +314,7 @@ return [
           'version' => '2.3.0.0',
           'reference' => '481557b130ef3790cf82b713667b43030dc9c957',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../guzzlehttp/promises',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../guzzlehttp/promises',
           'aliases' => 
           array (
           ),
@@ -249,11 +322,11 @@ return [
         ),
         'guzzlehttp/psr7' => 
         array (
-          'pretty_version' => '2.8.0',
-          'version' => '2.8.0.0',
-          'reference' => '21dc724a0583619cd1652f673303492272778051',
+          'pretty_version' => '2.9.0',
+          'version' => '2.9.0.0',
+          'reference' => '7d0ed42f28e42d61352a7a79de682e5e67fec884',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../guzzlehttp/psr7',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../guzzlehttp/psr7',
           'aliases' => 
           array (
           ),
@@ -265,7 +338,7 @@ return [
           'version' => '1.0.5.0',
           'reference' => '4f4bbd4e7172148801e76e3decc1e559bdee34e1',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../guzzlehttp/uri-template',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../guzzlehttp/uri-template',
           'aliases' => 
           array (
           ),
@@ -277,7 +350,7 @@ return [
           'version' => '2.1.1.0',
           'reference' => 'f8b1c0173b22fa6ec77a81fe63e5b01eba7e6487',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../hamcrest/hamcrest-php',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../hamcrest/hamcrest-php',
           'aliases' => 
           array (
           ),
@@ -285,11 +358,11 @@ return [
         ),
         'iamcal/sql-parser' => 
         array (
-          'pretty_version' => 'v0.6',
-          'version' => '0.6.0.0',
-          'reference' => '947083e2dca211a6f12fb1beb67a01e387de9b62',
+          'pretty_version' => 'v0.7',
+          'version' => '0.7.0.0',
+          'reference' => '610392f38de49a44dab08dc1659960a29874c4b8',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../iamcal/sql-parser',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../iamcal/sql-parser',
           'aliases' => 
           array (
           ),
@@ -300,7 +373,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/broadcasting' => 
@@ -308,7 +381,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/bus' => 
@@ -316,7 +389,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/cache' => 
@@ -324,7 +397,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/collections' => 
@@ -332,7 +405,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/concurrency' => 
@@ -340,7 +413,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/conditionable' => 
@@ -348,7 +421,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/config' => 
@@ -356,7 +429,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/console' => 
@@ -364,7 +437,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/container' => 
@@ -372,7 +445,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/contracts' => 
@@ -380,7 +453,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/cookie' => 
@@ -388,7 +461,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/database' => 
@@ -396,7 +469,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/encryption' => 
@@ -404,7 +477,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/events' => 
@@ -412,7 +485,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/filesystem' => 
@@ -420,7 +493,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/hashing' => 
@@ -428,7 +501,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/http' => 
@@ -436,7 +509,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/json-schema' => 
@@ -444,7 +517,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/log' => 
@@ -452,7 +525,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/macroable' => 
@@ -460,7 +533,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/mail' => 
@@ -468,7 +541,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/notifications' => 
@@ -476,7 +549,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/pagination' => 
@@ -484,7 +557,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/pipeline' => 
@@ -492,7 +565,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/process' => 
@@ -500,7 +573,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/queue' => 
@@ -508,7 +581,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/redis' => 
@@ -516,7 +589,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/reflection' => 
@@ -524,7 +597,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/routing' => 
@@ -532,7 +605,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/session' => 
@@ -540,7 +613,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/support' => 
@@ -548,7 +621,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/testing' => 
@@ -556,7 +629,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/translation' => 
@@ -564,7 +637,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/validation' => 
@@ -572,7 +645,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'illuminate/view' => 
@@ -580,7 +653,7 @@ return [
           'dev_requirement' => false,
           'replaced' => 
           array (
-            0 => 'v12.46.0',
+            0 => 'v12.59.0',
           ),
         ),
         'jean85/pretty-package-versions' => 
@@ -589,7 +662,7 @@ return [
           'version' => '2.1.1.0',
           'reference' => '4d7aa5dab42e2a76d99559706022885de0e18e1a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../jean85/pretty-package-versions',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../jean85/pretty-package-versions',
           'aliases' => 
           array (
           ),
@@ -605,11 +678,11 @@ return [
         ),
         'larastan/larastan' => 
         array (
-          'pretty_version' => 'v3.8.1',
-          'version' => '3.8.1.0',
-          'reference' => 'ff3725291bc4c7e6032b5a54776e3e5104c86db9',
+          'pretty_version' => 'v3.9.6',
+          'version' => '3.9.6.0',
+          'reference' => '9ad17e83e96b63536cb6ac39c3d40d29ff9cf636',
           'type' => 'phpstan-extension',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../larastan/larastan',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../larastan/larastan',
           'aliases' => 
           array (
           ),
@@ -617,11 +690,11 @@ return [
         ),
         'laravel/framework' => 
         array (
-          'pretty_version' => 'v12.46.0',
-          'version' => '12.46.0.0',
-          'reference' => '9dcff48d25a632c1fadb713024c952fec489c4ae',
+          'pretty_version' => 'v12.59.0',
+          'version' => '12.59.0.0',
+          'reference' => '70a838b1a6f12abaf5bebb76ea4f28fbd37451fa',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../laravel/framework',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../laravel/framework',
           'aliases' => 
           array (
           ),
@@ -629,11 +702,11 @@ return [
         ),
         'laravel/pint' => 
         array (
-          'pretty_version' => 'v1.27.0',
-          'version' => '1.27.0.0',
-          'reference' => 'c67b4195b75491e4dfc6b00b1c78b68d86f54c90',
+          'pretty_version' => 'v1.29.1',
+          'version' => '1.29.1.0',
+          'reference' => '0770e9b7fafd50d4586881d456d6eb41c9247a80',
           'type' => 'project',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../laravel/pint',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../laravel/pint',
           'aliases' => 
           array (
           ),
@@ -641,11 +714,23 @@ return [
         ),
         'laravel/prompts' => 
         array (
-          'pretty_version' => 'v0.3.8',
-          'version' => '0.3.8.0',
-          'reference' => '096748cdfb81988f60090bbb839ce3205ace0d35',
+          'pretty_version' => 'v0.3.17',
+          'version' => '0.3.17.0',
+          'reference' => '6a82ac19a28b916ae0885828795dbd4c59d9a818',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../laravel/prompts',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../laravel/prompts',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'laravel/reverb' => 
+        array (
+          'pretty_version' => 'v1.10.2',
+          'version' => '1.10.2.0',
+          'reference' => '43a5c0a99b1aaba33dc32f97fcf51f182dd8c8ac',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../laravel/reverb',
           'aliases' => 
           array (
           ),
@@ -653,11 +738,11 @@ return [
         ),
         'laravel/serializable-closure' => 
         array (
-          'pretty_version' => 'v2.0.7',
-          'version' => '2.0.7.0',
-          'reference' => 'cb291e4c998ac50637c7eeb58189c14f5de5b9dd',
+          'pretty_version' => 'v2.0.13',
+          'version' => '2.0.13.0',
+          'reference' => 'b566ee0dd251f3c4078bed003a7ce015f5ea6dce',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../laravel/serializable-closure',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../laravel/serializable-closure',
           'aliases' => 
           array (
           ),
@@ -665,11 +750,11 @@ return [
         ),
         'league/commonmark' => 
         array (
-          'pretty_version' => '2.8.0',
-          'version' => '2.8.0.0',
-          'reference' => '4efa10c1e56488e658d10adf7b7b7dcd19940bfb',
+          'pretty_version' => '2.8.2',
+          'version' => '2.8.2.0',
+          'reference' => '59fb075d2101740c337c7216e3f32b36c204218b',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/commonmark',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/commonmark',
           'aliases' => 
           array (
           ),
@@ -681,7 +766,7 @@ return [
           'version' => '1.2.0.0',
           'reference' => '754b3604fb2984c71f4af4a9cbe7b57f346ec1f3',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/config',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/config',
           'aliases' => 
           array (
           ),
@@ -689,11 +774,11 @@ return [
         ),
         'league/flysystem' => 
         array (
-          'pretty_version' => '3.30.2',
-          'version' => '3.30.2.0',
-          'reference' => '5966a8ba23e62bdb518dd9e0e665c2dbd4b5b277',
+          'pretty_version' => '3.34.0',
+          'version' => '3.34.0.0',
+          'reference' => '2daaac3b0d4c83ea7ed5d8586e786f5d00f3540e',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/flysystem',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/flysystem',
           'aliases' => 
           array (
           ),
@@ -701,11 +786,11 @@ return [
         ),
         'league/flysystem-local' => 
         array (
-          'pretty_version' => '3.30.2',
-          'version' => '3.30.2.0',
-          'reference' => 'ab4f9d0d672f601b102936aa728801dd1a11968d',
+          'pretty_version' => '3.31.0',
+          'version' => '3.31.0.0',
+          'reference' => '2f669db18a4c20c755c2bb7d3a7b0b2340488079',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/flysystem-local',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/flysystem-local',
           'aliases' => 
           array (
           ),
@@ -717,7 +802,7 @@ return [
           'version' => '1.16.0.0',
           'reference' => '2d6702ff215bf922936ccc1ad31007edc76451b9',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/mime-type-detection',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/mime-type-detection',
           'aliases' => 
           array (
           ),
@@ -725,11 +810,11 @@ return [
         ),
         'league/uri' => 
         array (
-          'pretty_version' => '7.7.0',
-          'version' => '7.7.0.0',
-          'reference' => '8d587cddee53490f9b82bf203d3a9aa7ea4f9807',
+          'pretty_version' => '7.8.1',
+          'version' => '7.8.1.0',
+          'reference' => '08cf38e3924d4f56238125547b5720496fac8fd4',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/uri',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/uri',
           'aliases' => 
           array (
           ),
@@ -737,11 +822,11 @@ return [
         ),
         'league/uri-interfaces' => 
         array (
-          'pretty_version' => '7.7.0',
-          'version' => '7.7.0.0',
-          'reference' => '62ccc1a0435e1c54e10ee6022df28d6c04c2946c',
+          'pretty_version' => '7.8.1',
+          'version' => '7.8.1.0',
+          'reference' => '85d5c77c5d6d3af6c54db4a78246364908f3c928',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../league/uri-interfaces',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../league/uri-interfaces',
           'aliases' => 
           array (
           ),
@@ -753,7 +838,7 @@ return [
           'version' => '1.6.12.0',
           'reference' => '1f4efdd7d3beafe9807b08156dfcb176d18f1699',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../mockery/mockery',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../mockery/mockery',
           'aliases' => 
           array (
           ),
@@ -765,7 +850,7 @@ return [
           'version' => '3.10.0.0',
           'reference' => 'b321dd6749f0bf7189444158a3ce785cc16d69b0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../monolog/monolog',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../monolog/monolog',
           'aliases' => 
           array (
           ),
@@ -785,7 +870,7 @@ return [
           'version' => '1.13.4.0',
           'reference' => '07d290f0c47959fd5eed98c95ee5602db07e0b6a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../myclabs/deep-copy',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../myclabs/deep-copy',
           'aliases' => 
           array (
           ),
@@ -793,11 +878,11 @@ return [
         ),
         'nesbot/carbon' => 
         array (
-          'pretty_version' => '3.11.0',
-          'version' => '3.11.0.0',
-          'reference' => 'bdb375400dcd162624531666db4799b36b64e4a1',
+          'pretty_version' => '3.11.4',
+          'version' => '3.11.4.0',
+          'reference' => 'e890471a3494740f7d9326d72ce6a8c559ffee60',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nesbot/carbon',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nesbot/carbon',
           'aliases' => 
           array (
           ),
@@ -805,11 +890,11 @@ return [
         ),
         'nette/schema' => 
         array (
-          'pretty_version' => 'v1.3.3',
-          'version' => '1.3.3.0',
-          'reference' => '2befc2f42d7c715fd9d95efc31b1081e5d765004',
+          'pretty_version' => 'v1.3.5',
+          'version' => '1.3.5.0',
+          'reference' => 'f0ab1a3cda782dbc5da270d28545236aa80c4002',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nette/schema',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nette/schema',
           'aliases' => 
           array (
           ),
@@ -817,11 +902,11 @@ return [
         ),
         'nette/utils' => 
         array (
-          'pretty_version' => 'v4.1.1',
-          'version' => '4.1.1.0',
-          'reference' => 'c99059c0315591f1a0db7ad6002000288ab8dc72',
+          'pretty_version' => 'v4.1.4',
+          'version' => '4.1.4.0',
+          'reference' => '7da6c396d7ebe142bc857c20479d5e70a5e1aac7',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nette/utils',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nette/utils',
           'aliases' => 
           array (
           ),
@@ -833,7 +918,7 @@ return [
           'version' => '5.7.0.0',
           'reference' => 'dca41cd15c2ac9d055ad70dbfd011130757d1f82',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nikic/php-parser',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nikic/php-parser',
           'aliases' => 
           array (
           ),
@@ -841,11 +926,11 @@ return [
         ),
         'nunomaduro/collision' => 
         array (
-          'pretty_version' => 'v8.8.3',
-          'version' => '8.8.3.0',
-          'reference' => '1dc9e88d105699d0fee8bb18890f41b274f6b4c4',
+          'pretty_version' => 'v8.9.4',
+          'version' => '8.9.4.0',
+          'reference' => '716af8f95a470e9094cfca09ed897b023be191a5',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nunomaduro/collision',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nunomaduro/collision',
           'aliases' => 
           array (
           ),
@@ -853,11 +938,47 @@ return [
         ),
         'nunomaduro/termwind' => 
         array (
-          'pretty_version' => 'v2.3.3',
-          'version' => '2.3.3.0',
-          'reference' => '6fb2a640ff502caace8e05fd7be3b503a7e1c017',
+          'pretty_version' => 'v2.4.0',
+          'version' => '2.4.0.0',
+          'reference' => '712a31b768f5daea284c2169a7d227031001b9a8',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../nunomaduro/termwind',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../nunomaduro/termwind',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'paragonie/constant_time_encoding' => 
+        array (
+          'pretty_version' => 'v3.1.3',
+          'version' => '3.1.3.0',
+          'reference' => 'd5b01a39b3415c2cd581d3bd3a3575c1ebbd8e77',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../paragonie/constant_time_encoding',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'paragonie/random_compat' => 
+        array (
+          'pretty_version' => 'v9.99.100',
+          'version' => '9.99.100.0',
+          'reference' => '996434e5492cb4c3edcb9168db6fbb1359ef965a',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../paragonie/random_compat',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'paragonie/sodium_compat' => 
+        array (
+          'pretty_version' => 'v2.5.0',
+          'version' => '2.5.0.0',
+          'reference' => '4714da6efdc782c06690bc72ce34fae7941c2d9f',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../paragonie/sodium_compat',
           'aliases' => 
           array (
           ),
@@ -865,11 +986,11 @@ return [
         ),
         'pestphp/pest' => 
         array (
-          'pretty_version' => 'v4.3.1',
-          'version' => '4.3.1.0',
-          'reference' => 'bc57a84e77afd4544ff9643a6858f68d05aeab96',
+          'pretty_version' => 'v4.7.0',
+          'version' => '4.7.0.0',
+          'reference' => '2fc75cfcf03c041c804778fa894282234adc3c66',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest',
           'aliases' => 
           array (
           ),
@@ -881,7 +1002,7 @@ return [
           'version' => '4.0.0.0',
           'reference' => '9d4b93d7f73d3f9c3189bb22c220fef271cdf568',
           'type' => 'composer-plugin',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest-plugin',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest-plugin',
           'aliases' => 
           array (
           ),
@@ -889,11 +1010,11 @@ return [
         ),
         'pestphp/pest-plugin-arch' => 
         array (
-          'pretty_version' => 'v4.0.0',
-          'version' => '4.0.0.0',
-          'reference' => '25bb17e37920ccc35cbbcda3b00d596aadf3e58d',
+          'pretty_version' => 'v4.0.2',
+          'version' => '4.0.2.0',
+          'reference' => '3fb0d02a91b9da504b139dc7ab2a31efb7c3215c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest-plugin-arch',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest-plugin-arch',
           'aliases' => 
           array (
           ),
@@ -901,11 +1022,11 @@ return [
         ),
         'pestphp/pest-plugin-laravel' => 
         array (
-          'pretty_version' => 'v4.0.0',
-          'version' => '4.0.0.0',
-          'reference' => 'e12a07046b826a40b1c8632fd7b80d6b8d7b628e',
+          'pretty_version' => 'v4.1.0',
+          'version' => '4.1.0.0',
+          'reference' => '3057a36669ff11416cc0dc2b521b3aec58c488d0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest-plugin-laravel',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest-plugin-laravel',
           'aliases' => 
           array (
           ),
@@ -917,7 +1038,7 @@ return [
           'version' => '4.0.1.0',
           'reference' => 'd9b32b60b2385e1688a68cc227594738ec26d96c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest-plugin-mutate',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest-plugin-mutate',
           'aliases' => 
           array (
           ),
@@ -929,7 +1050,7 @@ return [
           'version' => '4.2.1.0',
           'reference' => '343cfa6f3564b7e35df0ebb77b7fa97039f72b27',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../pestphp/pest-plugin-profanity',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pestphp/pest-plugin-profanity',
           'aliases' => 
           array (
           ),
@@ -941,7 +1062,7 @@ return [
           'version' => '2.0.4.0',
           'reference' => '54750ef60c58e43759730615a392c31c80e23176',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phar-io/manifest',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phar-io/manifest',
           'aliases' => 
           array (
           ),
@@ -953,11 +1074,23 @@ return [
           'version' => '3.2.1.0',
           'reference' => '4f7fd7836c6f332bb2933569e566a0d6c4cbed74',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phar-io/version',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phar-io/version',
           'aliases' => 
           array (
           ),
           'dev_requirement' => true,
+        ),
+        'php-amqplib/php-amqplib' => 
+        array (
+          'pretty_version' => 'v3.7.4',
+          'version' => '3.7.4.0',
+          'reference' => '381b6f7c600e0e0c7463cdd7f7a1a3bc6268e5fd',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../php-amqplib/php-amqplib',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
         ),
         'phpdocumentor/reflection-common' => 
         array (
@@ -965,7 +1098,7 @@ return [
           'version' => '2.2.0.0',
           'reference' => '1d01c49d4ed62f25aa84a747ad35d5a16924662b',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpdocumentor/reflection-common',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpdocumentor/reflection-common',
           'aliases' => 
           array (
           ),
@@ -973,11 +1106,11 @@ return [
         ),
         'phpdocumentor/reflection-docblock' => 
         array (
-          'pretty_version' => '5.6.6',
-          'version' => '5.6.6.0',
-          'reference' => '5cee1d3dfc2d2aa6599834520911d246f656bcb8',
+          'pretty_version' => '6.0.3',
+          'version' => '6.0.3.0',
+          'reference' => '7bae67520aa9f5ecc506d646810bd40d9da54582',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpdocumentor/reflection-docblock',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpdocumentor/reflection-docblock',
           'aliases' => 
           array (
           ),
@@ -985,11 +1118,11 @@ return [
         ),
         'phpdocumentor/type-resolver' => 
         array (
-          'pretty_version' => '1.12.0',
-          'version' => '1.12.0.0',
-          'reference' => '92a98ada2b93d9b201a613cb5a33584dde25f195',
+          'pretty_version' => '2.0.0',
+          'version' => '2.0.0.0',
+          'reference' => '327a05bbee54120d4786a0dc67aad30226ad4cf9',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpdocumentor/type-resolver',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpdocumentor/type-resolver',
           'aliases' => 
           array (
           ),
@@ -1001,7 +1134,19 @@ return [
           'version' => '1.9.5.0',
           'reference' => '75365b91986c2405cf5e1e012c5595cd487a98be',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpoption/phpoption',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpoption/phpoption',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'phpseclib/phpseclib' => 
+        array (
+          'pretty_version' => '3.0.52',
+          'version' => '3.0.52.0',
+          'reference' => '2adaefc83df2ec548558307690f376dd7d4f4fce',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpseclib/phpseclib',
           'aliases' => 
           array (
           ),
@@ -1009,11 +1154,11 @@ return [
         ),
         'phpstan/phpdoc-parser' => 
         array (
-          'pretty_version' => '2.3.0',
-          'version' => '2.3.0.0',
-          'reference' => '1e0cd5370df5dd2e556a36b9c62f62e555870495',
+          'pretty_version' => '2.3.2',
+          'version' => '2.3.2.0',
+          'reference' => 'a004701b11273a26cd7955a61d67a7f1e525a45a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpstan/phpdoc-parser',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpstan/phpdoc-parser',
           'aliases' => 
           array (
           ),
@@ -1021,11 +1166,11 @@ return [
         ),
         'phpstan/phpstan' => 
         array (
-          'pretty_version' => '2.1.33',
-          'version' => '2.1.33.0',
-          'reference' => '9e800e6bee7d5bd02784d4c6069b48032d16224f',
+          'pretty_version' => '2.1.54',
+          'version' => '2.1.54.0',
+          'reference' => '8be50c3992107dc837b17da4d140fbbdf9a5c5bd',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpstan/phpstan',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpstan/phpstan',
           'aliases' => 
           array (
           ),
@@ -1033,11 +1178,11 @@ return [
         ),
         'phpunit/php-code-coverage' => 
         array (
-          'pretty_version' => '12.5.2',
-          'version' => '12.5.2.0',
-          'reference' => '4a9739b51cbcb355f6e95659612f92e282a7077b',
+          'pretty_version' => '12.5.6',
+          'version' => '12.5.6.0',
+          'reference' => '876099a072646c7745f673d7aeab5382c4439691',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/php-code-coverage',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/php-code-coverage',
           'aliases' => 
           array (
           ),
@@ -1045,11 +1190,11 @@ return [
         ),
         'phpunit/php-file-iterator' => 
         array (
-          'pretty_version' => '6.0.0',
-          'version' => '6.0.0.0',
-          'reference' => '961bc913d42fe24a257bfff826a5068079ac7782',
+          'pretty_version' => '6.0.1',
+          'version' => '6.0.1.0',
+          'reference' => '3d1cd096ef6bea4bf2762ba586e35dbd317cbfd5',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/php-file-iterator',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/php-file-iterator',
           'aliases' => 
           array (
           ),
@@ -1061,7 +1206,7 @@ return [
           'version' => '6.0.0.0',
           'reference' => '12b54e689b07a25a9b41e57736dfab6ec9ae5406',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/php-invoker',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/php-invoker',
           'aliases' => 
           array (
           ),
@@ -1073,7 +1218,7 @@ return [
           'version' => '5.0.0.0',
           'reference' => 'e1367a453f0eda562eedb4f659e13aa900d66c53',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/php-text-template',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/php-text-template',
           'aliases' => 
           array (
           ),
@@ -1085,7 +1230,7 @@ return [
           'version' => '8.0.0.0',
           'reference' => 'f258ce36aa457f3aa3339f9ed4c81fc66dc8c2cc',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/php-timer',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/php-timer',
           'aliases' => 
           array (
           ),
@@ -1093,15 +1238,27 @@ return [
         ),
         'phpunit/phpunit' => 
         array (
-          'pretty_version' => '12.5.4',
-          'version' => '12.5.4.0',
-          'reference' => '4ba0e923f9d3fc655de22f9547c01d15a41fc93a',
+          'pretty_version' => '12.5.24',
+          'version' => '12.5.24.0',
+          'reference' => 'd75dd30597caa80e72fad2ef7904601a30ef1046',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../phpunit/phpunit',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../phpunit/phpunit',
           'aliases' => 
           array (
           ),
           'dev_requirement' => true,
+        ),
+        'predis/predis' => 
+        array (
+          'pretty_version' => 'v3.4.2',
+          'version' => '3.4.2.0',
+          'reference' => '2033429520d8997a7815a2485f56abe6d2d0e075',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../predis/predis',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
         ),
         'psr/cache' => 
         array (
@@ -1109,7 +1266,7 @@ return [
           'version' => '3.0.0.0',
           'reference' => 'aa5030cfa5405eccfdcb1083ce040c2cb8d253bf',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/cache',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/cache',
           'aliases' => 
           array (
           ),
@@ -1121,7 +1278,7 @@ return [
           'version' => '1.0.0.0',
           'reference' => 'e41a24703d4560fd0acb709162f73b8adfc3aa0d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/clock',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/clock',
           'aliases' => 
           array (
           ),
@@ -1141,7 +1298,7 @@ return [
           'version' => '2.0.2.0',
           'reference' => 'c71ecc56dfe541dbd90c5360474fbc405f8d5963',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/container',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/container',
           'aliases' => 
           array (
           ),
@@ -1161,7 +1318,7 @@ return [
           'version' => '1.0.0.0',
           'reference' => 'dbefd12671e8a14ec7f180cab83036ed26714bb0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/event-dispatcher',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/event-dispatcher',
           'aliases' => 
           array (
           ),
@@ -1181,7 +1338,7 @@ return [
           'version' => '1.0.3.0',
           'reference' => 'bb5906edc1c324c9a05aa0873d40117941e5fa90',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/http-client',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/http-client',
           'aliases' => 
           array (
           ),
@@ -1201,7 +1358,7 @@ return [
           'version' => '1.1.0.0',
           'reference' => '2b4765fddfe3b508ac62f829e852b1501d3f6e8a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/http-factory',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/http-factory',
           'aliases' => 
           array (
           ),
@@ -1221,7 +1378,7 @@ return [
           'version' => '2.0.0.0',
           'reference' => '402d35bcb92c70c026d1a6a9883f06b2ead23d71',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/http-message',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/http-message',
           'aliases' => 
           array (
           ),
@@ -1241,7 +1398,7 @@ return [
           'version' => '3.0.2.0',
           'reference' => 'f16e1d5863e37f8d8c2a01719f5b34baa2b714d3',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/log',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/log',
           'aliases' => 
           array (
           ),
@@ -1262,7 +1419,7 @@ return [
           'version' => '3.0.0.0',
           'reference' => '764e0b3939f5ca87cb904f570ef9be2d78a07865',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../psr/simple-cache',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../psr/simple-cache',
           'aliases' => 
           array (
           ),
@@ -1276,13 +1433,25 @@ return [
             0 => '1.0|2.0|3.0',
           ),
         ),
+        'pusher/pusher-php-server' => 
+        array (
+          'pretty_version' => '7.2.7',
+          'version' => '7.2.7.0',
+          'reference' => '148b0b5100d000ed57195acdf548a2b1b38ee3f7',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../pusher/pusher-php-server',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
         'ralouphie/getallheaders' => 
         array (
           'pretty_version' => '3.0.3',
           'version' => '3.0.3.0',
           'reference' => '120b605dfeb996808c31b6477290a714d356e822',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../ralouphie/getallheaders',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../ralouphie/getallheaders',
           'aliases' => 
           array (
           ),
@@ -1294,7 +1463,7 @@ return [
           'version' => '2.1.1.0',
           'reference' => '344572933ad0181accbf4ba763e85a0306a8c5e2',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../ramsey/collection',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../ramsey/collection',
           'aliases' => 
           array (
           ),
@@ -1306,7 +1475,103 @@ return [
           'version' => '4.9.2.0',
           'reference' => '8429c78ca35a09f27565311b98101e2826affde0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../ramsey/uuid',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../ramsey/uuid',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'ratchet/rfc6455' => 
+        array (
+          'pretty_version' => 'v0.4.0',
+          'version' => '0.4.0.0',
+          'reference' => '859d95f85dda0912c6d5b936d036d044e3af47ef',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../ratchet/rfc6455',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/cache' => 
+        array (
+          'pretty_version' => 'v1.2.0',
+          'version' => '1.2.0.0',
+          'reference' => 'd47c472b64aa5608225f47965a484b75c7817d5b',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/cache',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/dns' => 
+        array (
+          'pretty_version' => 'v1.14.0',
+          'version' => '1.14.0.0',
+          'reference' => '7562c05391f42701c1fccf189c8225fece1cd7c3',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/dns',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/event-loop' => 
+        array (
+          'pretty_version' => 'v1.6.0',
+          'version' => '1.6.0.0',
+          'reference' => 'ba276bda6083df7e0050fd9b33f66ad7a4ac747a',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/event-loop',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/promise' => 
+        array (
+          'pretty_version' => 'v3.3.0',
+          'version' => '3.3.0.0',
+          'reference' => '23444f53a813a3296c1368bb104793ce8d88f04a',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/promise',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/promise-timer' => 
+        array (
+          'pretty_version' => 'v1.11.0',
+          'version' => '1.11.0.0',
+          'reference' => '4f70306ed66b8b44768941ca7f142092600fafc1',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/promise-timer',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/socket' => 
+        array (
+          'pretty_version' => 'v1.17.0',
+          'version' => '1.17.0.0',
+          'reference' => 'ef5b17b81f6f60504c539313f94f2d826c5faa08',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/socket',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'react/stream' => 
+        array (
+          'pretty_version' => 'v1.4.0',
+          'version' => '1.4.0.0',
+          'reference' => '1e5b0acb8fe55143b5b426817155190eb6f5b18d',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../react/stream',
           'aliases' => 
           array (
           ),
@@ -1326,7 +1591,7 @@ return [
           'version' => '4.2.0.0',
           'reference' => '90f41072d220e5c40df6e8635f5dafba2d9d4d04',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/cli-parser',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/cli-parser',
           'aliases' => 
           array (
           ),
@@ -1334,11 +1599,11 @@ return [
         ),
         'sebastian/comparator' => 
         array (
-          'pretty_version' => '7.1.3',
-          'version' => '7.1.3.0',
-          'reference' => 'dc904b4bb3ab070865fa4068cd84f3da8b945148',
+          'pretty_version' => '7.1.6',
+          'version' => '7.1.6.0',
+          'reference' => 'c769009dee98f494e0edc3fd4f4087501688f11e',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/comparator',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/comparator',
           'aliases' => 
           array (
           ),
@@ -1350,7 +1615,7 @@ return [
           'version' => '5.0.0.0',
           'reference' => 'bad4316aba5303d0221f43f8cee37eb58d384bbb',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/complexity',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/complexity',
           'aliases' => 
           array (
           ),
@@ -1362,7 +1627,7 @@ return [
           'version' => '7.0.0.0',
           'reference' => '7ab1ea946c012266ca32390913653d844ecd085f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/diff',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/diff',
           'aliases' => 
           array (
           ),
@@ -1370,11 +1635,11 @@ return [
         ),
         'sebastian/environment' => 
         array (
-          'pretty_version' => '8.0.3',
-          'version' => '8.0.3.0',
-          'reference' => '24a711b5c916efc6d6e62aa65aa2ec98fef77f68',
+          'pretty_version' => '8.1.0',
+          'version' => '8.1.0.0',
+          'reference' => 'b121608b28a13f721e76ffbbd386d08eff58f3f6',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/environment',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/environment',
           'aliases' => 
           array (
           ),
@@ -1386,7 +1651,7 @@ return [
           'version' => '7.0.2.0',
           'reference' => '016951ae10980765e4e7aee491eb288c64e505b7',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/exporter',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/exporter',
           'aliases' => 
           array (
           ),
@@ -1398,7 +1663,7 @@ return [
           'version' => '8.0.2.0',
           'reference' => 'ef1377171613d09edd25b7816f05be8313f9115d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/global-state',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/global-state',
           'aliases' => 
           array (
           ),
@@ -1410,7 +1675,7 @@ return [
           'version' => '4.0.0.0',
           'reference' => '97ffee3bcfb5805568d6af7f0f893678fc076d2f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/lines-of-code',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/lines-of-code',
           'aliases' => 
           array (
           ),
@@ -1422,7 +1687,7 @@ return [
           'version' => '7.0.0.0',
           'reference' => '1effe8e9b8e068e9ae228e542d5d11b5d16db894',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/object-enumerator',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/object-enumerator',
           'aliases' => 
           array (
           ),
@@ -1434,7 +1699,7 @@ return [
           'version' => '5.0.0.0',
           'reference' => '4bfa827c969c98be1e527abd576533293c634f6a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/object-reflector',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/object-reflector',
           'aliases' => 
           array (
           ),
@@ -1446,7 +1711,7 @@ return [
           'version' => '7.0.1.0',
           'reference' => '0b01998a7d5b1f122911a66bebcb8d46f0c82d8c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/recursion-context',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/recursion-context',
           'aliases' => 
           array (
           ),
@@ -1458,7 +1723,7 @@ return [
           'version' => '6.0.3.0',
           'reference' => 'e549163b9760b8f71f191651d22acf32d56d6d4d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/type',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/type',
           'aliases' => 
           array (
           ),
@@ -1470,7 +1735,7 @@ return [
           'version' => '6.0.0.0',
           'reference' => '3e6ccf7657d4f0a59200564b08cead899313b53c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../sebastian/version',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../sebastian/version',
           'aliases' => 
           array (
           ),
@@ -1490,7 +1755,7 @@ return [
           'version' => '1.0.5.0',
           'reference' => 'd8334211a140ce329c13726d4a715adbddd0a163',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../staabm/side-effects-detector',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../staabm/side-effects-detector',
           'aliases' => 
           array (
           ),
@@ -1498,11 +1763,11 @@ return [
         ),
         'swagger-api/swagger-ui' => 
         array (
-          'pretty_version' => 'v5.31.0',
-          'version' => '5.31.0.0',
-          'reference' => '61dddd44389bf25922639afd682f50b8a0fb5cf4',
+          'pretty_version' => 'v5.32.6',
+          'version' => '5.32.6.0',
+          'reference' => 'dcdca62c8b64a0a54e4decd4e1a6c3c712fdcc60',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../swagger-api/swagger-ui',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../swagger-api/swagger-ui',
           'aliases' => 
           array (
           ),
@@ -1510,11 +1775,11 @@ return [
         ),
         'symfony/clock' => 
         array (
-          'pretty_version' => 'v8.0.0',
-          'version' => '8.0.0.0',
-          'reference' => '832119f9b8dbc6c8e6f65f30c5969eca1e88764f',
+          'pretty_version' => 'v8.0.8',
+          'version' => '8.0.8.0',
+          'reference' => 'b55a638b189a6faa875e0ccdb00908fb87af95b3',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/clock',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/clock',
           'aliases' => 
           array (
           ),
@@ -1522,11 +1787,11 @@ return [
         ),
         'symfony/console' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => '732a9ca6cd9dfd940c639062d5edbde2f6727fb6',
+          'pretty_version' => 'v7.4.11',
+          'version' => '7.4.11.0',
+          'reference' => 'ed0107e43ab452aa77ae99e005b95e56b556e075',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/console',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/console',
           'aliases' => 
           array (
           ),
@@ -1534,11 +1799,11 @@ return [
         ),
         'symfony/css-selector' => 
         array (
-          'pretty_version' => 'v8.0.0',
-          'version' => '8.0.0.0',
-          'reference' => '6225bd458c53ecdee056214cb4a2ffaf58bd592b',
+          'pretty_version' => 'v8.0.9',
+          'version' => '8.0.9.0',
+          'reference' => '3665cfade90565430909b906394c73c8739e57d0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/css-selector',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/css-selector',
           'aliases' => 
           array (
           ),
@@ -1546,11 +1811,11 @@ return [
         ),
         'symfony/deprecation-contracts' => 
         array (
-          'pretty_version' => 'v3.6.0',
-          'version' => '3.6.0.0',
-          'reference' => '63afe740e99a13ba87ec199bb07bbdee937a5b62',
+          'pretty_version' => 'v3.7.0',
+          'version' => '3.7.0.0',
+          'reference' => '50f59d1f3ca46d41ac911f97a78626b6756af35b',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/deprecation-contracts',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/deprecation-contracts',
           'aliases' => 
           array (
           ),
@@ -1558,11 +1823,11 @@ return [
         ),
         'symfony/error-handler' => 
         array (
-          'pretty_version' => 'v7.4.0',
-          'version' => '7.4.0.0',
-          'reference' => '48be2b0653594eea32dcef130cca1c811dcf25c2',
+          'pretty_version' => 'v7.4.8',
+          'version' => '7.4.8.0',
+          'reference' => '8dd79d8af777ee6cba2fd4d98da6ffb839f3c0fa',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/error-handler',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/error-handler',
           'aliases' => 
           array (
           ),
@@ -1570,11 +1835,11 @@ return [
         ),
         'symfony/event-dispatcher' => 
         array (
-          'pretty_version' => 'v8.0.0',
-          'version' => '8.0.0.0',
-          'reference' => '573f95783a2ec6e38752979db139f09fec033f03',
+          'pretty_version' => 'v8.0.9',
+          'version' => '8.0.9.0',
+          'reference' => '0c3c1a17604c4dbbec4b93fe162c538482096e1f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/event-dispatcher',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/event-dispatcher',
           'aliases' => 
           array (
           ),
@@ -1582,11 +1847,11 @@ return [
         ),
         'symfony/event-dispatcher-contracts' => 
         array (
-          'pretty_version' => 'v3.6.0',
-          'version' => '3.6.0.0',
-          'reference' => '59eb412e93815df44f05f342958efa9f46b1e586',
+          'pretty_version' => 'v3.7.0',
+          'version' => '3.7.0.0',
+          'reference' => 'ccba7060602b7fed0b03c85bf025257f76d9ef32',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/event-dispatcher-contracts',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/event-dispatcher-contracts',
           'aliases' => 
           array (
           ),
@@ -1602,11 +1867,11 @@ return [
         ),
         'symfony/finder' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => 'fffe05569336549b20a1be64250b40516d6e8d06',
+          'pretty_version' => 'v7.4.8',
+          'version' => '7.4.8.0',
+          'reference' => 'e0be088d22278583a82da281886e8c3592fbf149',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/finder',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/finder',
           'aliases' => 
           array (
           ),
@@ -1614,11 +1879,11 @@ return [
         ),
         'symfony/http-foundation' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => 'a70c745d4cea48dbd609f4075e5f5cbce453bd52',
+          'pretty_version' => 'v7.4.8',
+          'version' => '7.4.8.0',
+          'reference' => '9381209597ec66c25be154cbf2289076e64d1eab',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/http-foundation',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/http-foundation',
           'aliases' => 
           array (
           ),
@@ -1626,11 +1891,11 @@ return [
         ),
         'symfony/http-kernel' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => '885211d4bed3f857b8c964011923528a55702aa5',
+          'pretty_version' => 'v7.4.11',
+          'version' => '7.4.11.0',
+          'reference' => 'eb9d68199af3fcfb3fb4d2e227367b68f8c1bb88',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/http-kernel',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/http-kernel',
           'aliases' => 
           array (
           ),
@@ -1638,11 +1903,11 @@ return [
         ),
         'symfony/mailer' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => 'e472d35e230108231ccb7f51eb6b2100cac02ee4',
+          'pretty_version' => 'v7.4.8',
+          'version' => '7.4.8.0',
+          'reference' => 'f6ea532250b476bfc1b56699b388a1bdbf168f62',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/mailer',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/mailer',
           'aliases' => 
           array (
           ),
@@ -1650,11 +1915,11 @@ return [
         ),
         'symfony/mime' => 
         array (
-          'pretty_version' => 'v7.4.0',
-          'version' => '7.4.0.0',
-          'reference' => 'bdb02729471be5d047a3ac4a69068748f1a6be7a',
+          'pretty_version' => 'v7.4.9',
+          'version' => '7.4.9.0',
+          'reference' => '2d550c4758ba4c47519a6667c36553d535705b0c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/mime',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/mime',
           'aliases' => 
           array (
           ),
@@ -1662,11 +1927,11 @@ return [
         ),
         'symfony/polyfill-ctype' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => 'a3cc8b044a6ea513310cbd48ef7333b384945638',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '141046a8f9477948ff284fa65be2095baafb94f2',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-ctype',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-ctype',
           'aliases' => 
           array (
           ),
@@ -1674,11 +1939,11 @@ return [
         ),
         'symfony/polyfill-intl-grapheme' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => '380872130d3a5dd3ace2f4010d95125fde5d5c70',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '4864388bfbd3001ce88e234fab652acd91fdc57e',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-intl-grapheme',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-intl-grapheme',
           'aliases' => 
           array (
           ),
@@ -1686,11 +1951,11 @@ return [
         ),
         'symfony/polyfill-intl-idn' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
           'reference' => '9614ac4d8061dc257ecc64cba1b140873dce8ad3',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-intl-idn',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-intl-idn',
           'aliases' => 
           array (
           ),
@@ -1698,11 +1963,11 @@ return [
         ),
         'symfony/polyfill-intl-normalizer' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
           'reference' => '3833d7255cc303546435cb650316bff708a1c75c',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-intl-normalizer',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-intl-normalizer',
           'aliases' => 
           array (
           ),
@@ -1710,11 +1975,11 @@ return [
         ),
         'symfony/polyfill-mbstring' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => '6d857f4d76bd4b343eac26d6b539585d2bc56493',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '6a21eb99c6973357967f6ce3708cd55a6bec6315',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-mbstring',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-mbstring',
           'aliases' => 
           array (
           ),
@@ -1722,11 +1987,11 @@ return [
         ),
         'symfony/polyfill-php80' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => '0cc9dd0f17f61d8131e7df6b84bd344899fe2608',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => 'dfb55726c3a76ea3b6459fcfda1ec2d80a682411',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-php80',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-php80',
           'aliases' => 
           array (
           ),
@@ -1734,11 +1999,11 @@ return [
         ),
         'symfony/polyfill-php83' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => '17f6f9a6b1735c0f163024d959f700cfbc5155e5',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '3600c2cb22399e25bb226e4a135ce91eeb2a6149',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-php83',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-php83',
           'aliases' => 
           array (
           ),
@@ -1746,11 +2011,11 @@ return [
         ),
         'symfony/polyfill-php84' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => 'd8ced4d875142b6a7426000426b8abc631d6b191',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '88486db2c389b290bf87ff1de7ebc1e13e42bb06',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-php84',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-php84',
           'aliases' => 
           array (
           ),
@@ -1758,11 +2023,11 @@ return [
         ),
         'symfony/polyfill-php85' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => 'd4e5fcd4ab3d998ab16c0db48e6cbb9a01993f91',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => 'fcfa4973a9917cef23f2e38774da74a2b7d115ee',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-php85',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-php85',
           'aliases' => 
           array (
           ),
@@ -1770,11 +2035,11 @@ return [
         ),
         'symfony/polyfill-uuid' => 
         array (
-          'pretty_version' => 'v1.33.0',
-          'version' => '1.33.0.0',
-          'reference' => '21533be36c24be3f4b1669c4725c7d1d2bab4ae2',
+          'pretty_version' => 'v1.37.0',
+          'version' => '1.37.0.0',
+          'reference' => '26dfec253c4cf3e51b541b52ddf7e42cb0908e94',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/polyfill-uuid',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/polyfill-uuid',
           'aliases' => 
           array (
           ),
@@ -1782,11 +2047,11 @@ return [
         ),
         'symfony/process' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => '2f8e1a6cdf590ca63715da4d3a7a3327404a523f',
+          'pretty_version' => 'v7.4.11',
+          'version' => '7.4.11.0',
+          'reference' => 'd9593c9efa40499eb078b81144de42cbc28a31f0',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/process',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/process',
           'aliases' => 
           array (
           ),
@@ -1794,11 +2059,11 @@ return [
         ),
         'symfony/routing' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => '5d3fd7adf8896c2fdb54e2f0f35b1bcbd9e45090',
+          'pretty_version' => 'v7.4.9',
+          'version' => '7.4.9.0',
+          'reference' => '287771d8bc86eacb30678dd10eda6c64a859951f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/routing',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/routing',
           'aliases' => 
           array (
           ),
@@ -1806,11 +2071,11 @@ return [
         ),
         'symfony/service-contracts' => 
         array (
-          'pretty_version' => 'v3.6.1',
-          'version' => '3.6.1.0',
-          'reference' => '45112560a3ba2d715666a509a0bc9521d10b6c43',
+          'pretty_version' => 'v3.7.0',
+          'version' => '3.7.0.0',
+          'reference' => 'd25d82433a80eba6aa0e6c24b61d7370d99e444a',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/service-contracts',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/service-contracts',
           'aliases' => 
           array (
           ),
@@ -1818,11 +2083,11 @@ return [
         ),
         'symfony/string' => 
         array (
-          'pretty_version' => 'v8.0.1',
-          'version' => '8.0.1.0',
-          'reference' => 'ba65a969ac918ce0cc3edfac6cdde847eba231dc',
+          'pretty_version' => 'v8.0.11',
+          'version' => '8.0.11.0',
+          'reference' => '39be2ad058a3c0bd558edca23e65f009865d75ff',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/string',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/string',
           'aliases' => 
           array (
           ),
@@ -1830,11 +2095,11 @@ return [
         ),
         'symfony/translation' => 
         array (
-          'pretty_version' => 'v8.0.3',
-          'version' => '8.0.3.0',
-          'reference' => '60a8f11f0e15c48f2cc47c4da53873bb5b62135d',
+          'pretty_version' => 'v8.0.10',
+          'version' => '8.0.10.0',
+          'reference' => 'f63e9342e12646a57c91ef8a366a4f9d8e557b67',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/translation',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/translation',
           'aliases' => 
           array (
           ),
@@ -1842,11 +2107,11 @@ return [
         ),
         'symfony/translation-contracts' => 
         array (
-          'pretty_version' => 'v3.6.1',
-          'version' => '3.6.1.0',
-          'reference' => '65a8bc82080447fae78373aa10f8d13b38338977',
+          'pretty_version' => 'v3.7.0',
+          'version' => '3.7.0.0',
+          'reference' => '0ab302977a952b42fd51475c4ebac81f8da0a95d',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/translation-contracts',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/translation-contracts',
           'aliases' => 
           array (
           ),
@@ -1862,11 +2127,11 @@ return [
         ),
         'symfony/uid' => 
         array (
-          'pretty_version' => 'v7.4.0',
-          'version' => '7.4.0.0',
-          'reference' => '2498e9f81b7baa206f44de583f2f48350b90142c',
+          'pretty_version' => 'v7.4.9',
+          'version' => '7.4.9.0',
+          'reference' => '2676b524340abcfe4d6151ec698463cebafee439',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/uid',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/uid',
           'aliases' => 
           array (
           ),
@@ -1874,11 +2139,11 @@ return [
         ),
         'symfony/var-dumper' => 
         array (
-          'pretty_version' => 'v7.4.3',
-          'version' => '7.4.3.0',
-          'reference' => '7e99bebcb3f90d8721890f2963463280848cba92',
+          'pretty_version' => 'v7.4.8',
+          'version' => '7.4.8.0',
+          'reference' => '9510c3966f749a1d1ff0059e1eabef6cc621e7fd',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/var-dumper',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/var-dumper',
           'aliases' => 
           array (
           ),
@@ -1886,11 +2151,11 @@ return [
         ),
         'symfony/yaml' => 
         array (
-          'pretty_version' => 'v7.4.1',
-          'version' => '7.4.1.0',
-          'reference' => '24dd4de28d2e3988b311751ac49e684d783e2345',
+          'pretty_version' => 'v7.4.11',
+          'version' => '7.4.11.0',
+          'reference' => 'e2eb64a57763815ccae07ac1c7653d6cc1c326fd',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../symfony/yaml',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../symfony/yaml',
           'aliases' => 
           array (
           ),
@@ -1898,11 +2163,11 @@ return [
         ),
         'ta-tikoma/phpunit-architecture-test' => 
         array (
-          'pretty_version' => '0.8.5',
-          'version' => '0.8.5.0',
-          'reference' => 'cf6fb197b676ba716837c886baca842e4db29005',
+          'pretty_version' => '0.8.7',
+          'version' => '0.8.7.0',
+          'reference' => '1248f3f506ca9641d4f68cebcd538fa489754db8',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../ta-tikoma/phpunit-architecture-test',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../ta-tikoma/phpunit-architecture-test',
           'aliases' => 
           array (
           ),
@@ -1914,7 +2179,7 @@ return [
           'version' => '2.0.1.0',
           'reference' => '7989e43bf381af0eac72e4f0ca5bcbfa81658be4',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../theseer/tokenizer',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../theseer/tokenizer',
           'aliases' => 
           array (
           ),
@@ -1926,7 +2191,27 @@ return [
           'version' => '2.4.0.0',
           'reference' => 'f0292ccf0ec75843d65027214426b6b163b48b41',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../tijsverkoyen/css-to-inline-styles',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../tijsverkoyen/css-to-inline-styles',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
+        ),
+        'videlalvaro/php-amqplib' => 
+        array (
+          'dev_requirement' => false,
+          'replaced' => 
+          array (
+            0 => 'v3.7.4',
+          ),
+        ),
+        'vladimir-yuldashev/laravel-queue-rabbitmq' => 
+        array (
+          'pretty_version' => 'v14.5.3',
+          'version' => '14.5.3.0',
+          'reference' => '63e5c375fa383cd3778a32c7ccf84b98764613c8',
+          'type' => 'library',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../vladimir-yuldashev/laravel-queue-rabbitmq',
           'aliases' => 
           array (
           ),
@@ -1938,7 +2223,7 @@ return [
           'version' => '5.6.3.0',
           'reference' => '955e7815d677a3eaa7075231212f2110983adecc',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../vlucas/phpdotenv',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../vlucas/phpdotenv',
           'aliases' => 
           array (
           ),
@@ -1946,11 +2231,11 @@ return [
         ),
         'voku/portable-ascii' => 
         array (
-          'pretty_version' => '2.0.3',
-          'version' => '2.0.3.0',
-          'reference' => 'b1d923f88091c6bf09699efcd7c8a1b1bfd7351d',
+          'pretty_version' => '2.1.1',
+          'version' => '2.1.1.0',
+          'reference' => '8e1051fe39379367aecf014f41744ce7539a856f',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../voku/portable-ascii',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../voku/portable-ascii',
           'aliases' => 
           array (
           ),
@@ -1958,11 +2243,11 @@ return [
         ),
         'webmozart/assert' => 
         array (
-          'pretty_version' => '2.1.1',
-          'version' => '2.1.1.0',
-          'reference' => 'bdbabc199a7ba9965484e4725d66170e5711323b',
+          'pretty_version' => '2.3.0',
+          'version' => '2.3.0.0',
+          'reference' => 'eb0d790f735ba6cff25c683a85a1da0eadeff9e4',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../webmozart/assert',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../webmozart/assert',
           'aliases' => 
           array (
           ),
@@ -1974,7 +2259,7 @@ return [
           'version' => '4.11.1.0',
           'reference' => '7df10e8ec47db07c031db317a25bef962b4e5de1',
           'type' => 'library',
-          'install_path' => 'D:\\Projects\\pest-contol\\vendor\\composer/../zircote/swagger-php',
+          'install_path' => '/home/nick/pest-control.pro/backend/vendor/composer/../zircote/swagger-php',
           'aliases' => 
           array (
           ),
@@ -1985,56 +2270,62 @@ return [
   ),
   'executedFilesHashes' => 
   array (
-    'D:\\Projects\\pest-contol\\vendor\\larastan\\larastan\\bootstrap.php' => '28392079817075879815f110287690e80398fe5e',
-    'phar://D:\\Projects\\pest-contol\\vendor\\phpstan\\phpstan\\phpstan.phar\\stubs\\runtime\\Attribute85.php' => '123dcd45f03f2463904087a66bfe2bc139760df0',
-    'phar://D:\\Projects\\pest-contol\\vendor\\phpstan\\phpstan\\phpstan.phar\\stubs\\runtime\\ReflectionAttribute.php' => '0b4b78277eb6545955d2ce5e09bff28f1f8052c8',
-    'phar://D:\\Projects\\pest-contol\\vendor\\phpstan\\phpstan\\phpstan.phar\\stubs\\runtime\\ReflectionIntersectionType.php' => 'a3e6299b87ee5d407dae7651758edfa11a74cb11',
-    'phar://D:\\Projects\\pest-contol\\vendor\\phpstan\\phpstan\\phpstan.phar\\stubs\\runtime\\ReflectionUnionType.php' => '1b349aa997a834faeafe05fa21bc31cae22bf2e2',
+    '/home/nick/pest-control.pro/backend/vendor/larastan/larastan/bootstrap.php' => '5a3eacbf63b3e41659adfee92facededf8e020a932800f93c9a8b0e67f235805',
+    'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php' => 'cb8b31e82c61ce197871c9e8a6f122256751f2ab606dd2be90846d4fa5f8933e',
+    'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php' => 'c0068e383717870a304781d462f7e2afe1c6f24e9133851852a2aca96b4fa26f',
+    'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php' => '65fe0a8bc6fe285d8ddc8798ab5b9299920af70db5ad74596bc08df823e7c5d9',
+    'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php' => '1e2fe940e4ba4e00d9ee6adb2af3ee1bf333e6f8afe61c61deb038886d293427',
   ),
   'phpExtensions' => 
   array (
     0 => 'Core',
-    1 => 'PDO',
-    2 => 'Phar',
-    3 => 'Reflection',
-    4 => 'SPL',
-    5 => 'SimpleXML',
-    6 => 'Zend OPcache',
-    7 => 'bcmath',
-    8 => 'calendar',
-    9 => 'ctype',
-    10 => 'curl',
-    11 => 'date',
-    12 => 'dom',
-    13 => 'fileinfo',
-    14 => 'filter',
-    15 => 'hash',
-    16 => 'iconv',
-    17 => 'json',
-    18 => 'lexbor',
-    19 => 'libxml',
-    20 => 'mbstring',
-    21 => 'mysqli',
-    22 => 'mysqlnd',
-    23 => 'openssl',
-    24 => 'pcre',
-    25 => 'pdo_mysql',
-    26 => 'pdo_pgsql',
-    27 => 'pdo_sqlite',
-    28 => 'pgsql',
-    29 => 'random',
-    30 => 'readline',
-    31 => 'session',
-    32 => 'sodium',
-    33 => 'sqlite3',
-    34 => 'standard',
-    35 => 'tokenizer',
-    36 => 'uri',
-    37 => 'xml',
-    38 => 'xmlreader',
-    39 => 'xmlwriter',
-    40 => 'zip',
-    41 => 'zlib',
+    1 => 'FFI',
+    2 => 'PDO',
+    3 => 'Phar',
+    4 => 'Reflection',
+    5 => 'SPL',
+    6 => 'SimpleXML',
+    7 => 'Zend OPcache',
+    8 => 'bcmath',
+    9 => 'calendar',
+    10 => 'ctype',
+    11 => 'curl',
+    12 => 'date',
+    13 => 'dom',
+    14 => 'exif',
+    15 => 'fileinfo',
+    16 => 'filter',
+    17 => 'ftp',
+    18 => 'gettext',
+    19 => 'hash',
+    20 => 'iconv',
+    21 => 'intl',
+    22 => 'json',
+    23 => 'libxml',
+    24 => 'mbstring',
+    25 => 'openssl',
+    26 => 'pcntl',
+    27 => 'pcre',
+    28 => 'pdo_pgsql',
+    29 => 'pgsql',
+    30 => 'posix',
+    31 => 'random',
+    32 => 'readline',
+    33 => 'session',
+    34 => 'shmop',
+    35 => 'sockets',
+    36 => 'sodium',
+    37 => 'standard',
+    38 => 'sysvmsg',
+    39 => 'sysvsem',
+    40 => 'sysvshm',
+    41 => 'tokenizer',
+    42 => 'xml',
+    43 => 'xmlreader',
+    44 => 'xmlwriter',
+    45 => 'xsl',
+    46 => 'zip',
+    47 => 'zlib',
   ),
   'stubFiles' => 
   array (
@@ -2046,478 +2337,73 @@ return [
 	'errorsCallback' => static function (): array { return array (
 ); },
 	'locallyIgnoredErrorsCallback' => static function (): array { return array (
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer::$id (int) does not accept string.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'line' => 38,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 38,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer::$created_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'line' => 50,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 50,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer::$updated_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'line' => 52,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 52,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    3 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer::$deleted_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable|null.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'line' => 54,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 54,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility::$id (int) does not accept string.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'line' => 39,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 39,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility::$created_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'line' => 52,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 52,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility::$updated_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'line' => 54,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 54,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    3 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility::$deleted_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable|null.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'line' => 56,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 56,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway::$id (int) does not accept string.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'line' => 36,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 36,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway::$last_seen_at (Carbon\\Carbon) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'line' => 46,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 46,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway::$created_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'line' => 48,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 48,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    3 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway::$updated_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'line' => 50,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 50,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent::$id (int) does not accept string.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'line' => 30,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 30,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent::$caught_at (Carbon\\Carbon) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'line' => 35,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 35,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent::$created_at (Carbon\\Carbon|string) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'line' => 40,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 40,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap::$id (int) does not accept string.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'line' => 36,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 36,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    1 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap::$last_event_at (Carbon\\Carbon|null) does not accept DateTimeImmutable|null.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'line' => 48,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 48,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    2 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap::$created_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'line' => 50,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 50,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    3 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap::$updated_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'line' => 52,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 52,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-    4 => 
-    \PHPStan\Analyser\Error::__set_state(array(
-       'message' => 'Property App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap::$deleted_at (Carbon\\Carbon|string|null) does not accept DateTimeImmutable|null.',
-       'file' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'line' => 54,
-       'canBeIgnored' => true,
-       'filePath' => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-       'traitFilePath' => NULL,
-       'tip' => NULL,
-       'nodeLine' => 54,
-       'nodeType' => 'PHPStan\\Node\\PropertyAssignNode',
-       'identifier' => 'assign.propertyType',
-       'metadata' => 
-      array (
-      ),
-       'fixedErrorDiff' => NULL,
-    )),
-  ),
 ); },
 	'linesToIgnore' => array (
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php' => 
-  array (
-    'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php' => 
-    array (
-      38 => NULL,
-      50 => NULL,
-      52 => NULL,
-      54 => NULL,
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php' => 
-  array (
-    'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php' => 
-    array (
-      39 => NULL,
-      52 => NULL,
-      54 => NULL,
-      56 => NULL,
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php' => 
-  array (
-    'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php' => 
-    array (
-      36 => NULL,
-      46 => NULL,
-      48 => NULL,
-      50 => NULL,
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php' => 
-  array (
-    'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php' => 
-    array (
-      30 => NULL,
-      35 => NULL,
-      40 => NULL,
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php' => 
-  array (
-    'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php' => 
-    array (
-      36 => NULL,
-      48 => NULL,
-      50 => NULL,
-      52 => NULL,
-      54 => NULL,
-    ),
-  ),
 ),
 	'unmatchedLineIgnores' => array (
 ),
 	'collectedDataCallback' => static function (): array { return array (
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateCustomerDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\CreateCustomerDTO',
+      0 => 'App\\DTOs\\CreateCustomerDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateFacilityDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\CreateFacilityDTO',
+      0 => 'App\\DTOs\\CreateFacilityDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateGatewayDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateGatewayDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\CreateGatewayDTO',
+      0 => 'App\\DTOs\\CreateGatewayDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateTrapDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateTrapDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\CreateTrapDTO',
+      0 => 'App\\DTOs\\CreateTrapDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\TrapEventDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/TrapEventDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\TrapEventDTO',
+      0 => 'App\\DTOs\\TrapEventDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateCustomerDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\UpdateCustomerDTO',
+      0 => 'App\\DTOs\\UpdateCustomerDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateFacilityDTO.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\DTOs\\UpdateFacilityDTO',
+      0 => 'App\\DTOs\\UpdateFacilityDTO',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Controllers\\Api\\V1\\CustomerController',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\CustomerController',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Controllers\\Api\\V1\\FacilityController',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\FacilityController',
     ),
     'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
     array (
@@ -2533,155 +2419,170 @@ return [
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Controllers\\Api\\V1\\GatewayController',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\GatewayController',
     ),
     'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
     array (
       0 => 
       array (
         0 => 'abort',
-        1 => 105,
+        1 => 102,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Controllers\\Api\\V1\\TrapController',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\TrapController',
     ),
     'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
     array (
       0 => 
       array (
         0 => 'abort',
-        1 => 129,
+        1 => 130,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\TrapEventController',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Middleware\\ValidateGatewaySignature.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Http\\Middleware\\ValidateGatewaySignature',
+      0 => 'App\\Http\\Controllers\\Api\\V1\\TrapPhotoController',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateCustomerRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\CreateCustomerRequest',
+        0 => 'App\\Http\\Requests\\CreateCustomerRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\CreateCustomerRequest',
+        2 => 'App\\Http\\Requests\\CreateCustomerRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateFacilityRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\CreateFacilityRequest',
+        0 => 'App\\Http\\Requests\\CreateFacilityRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\CreateFacilityRequest',
+        2 => 'App\\Http\\Requests\\CreateFacilityRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateGatewayRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateGatewayRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\CreateGatewayRequest',
+        0 => 'App\\Http\\Requests\\CreateGatewayRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\CreateGatewayRequest',
+        2 => 'App\\Http\\Requests\\CreateGatewayRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateTrapRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateTrapRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\CreateTrapRequest',
+        0 => 'App\\Http\\Requests\\CreateTrapRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\CreateTrapRequest',
+        2 => 'App\\Http\\Requests\\CreateTrapRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\RegisterTrapEventRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/RegisterTrapEventRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+        0 => 'App\\Http\\Requests\\RegisterTrapEventRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+        2 => 'App\\Http\\Requests\\RegisterTrapEventRequest',
       ),
       1 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+        0 => 'App\\Http\\Requests\\RegisterTrapEventRequest',
         1 => 'rules',
-        2 => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+        2 => 'App\\Http\\Requests\\RegisterTrapEventRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateCustomerRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\UpdateCustomerRequest',
+        0 => 'App\\Http\\Requests\\UpdateCustomerRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\UpdateCustomerRequest',
+        2 => 'App\\Http\\Requests\\UpdateCustomerRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateFacilityRequest.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Application\\Http\\Requests\\UpdateFacilityRequest',
+        0 => 'App\\Http\\Requests\\UpdateFacilityRequest',
         1 => 'authorize',
-        2 => 'App\\Application\\Http\\Requests\\UpdateFacilityRequest',
+        2 => 'App\\Http\\Requests\\UpdateFacilityRequest',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/CheckBatteryLevel.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase',
+      0 => 'App\\Listeners\\CheckBatteryLevel',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'event',
+        1 => 34,
+      ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendLowBatteryNotification.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
     array (
-      0 => 'App\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase',
+      0 => 'App\\Listeners\\SendLowBatteryNotification',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendTrapTriggeredNotification.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 'App\\Listeners\\SendTrapTriggeredNotification',
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
     array (
@@ -2692,7 +2593,7 @@ return [
           0 => 'Illuminate\\Database\\Eloquent\\Model',
         ),
         1 => 'delete',
-        2 => 66,
+        2 => 52,
       ),
     ),
     'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
@@ -2705,11 +2606,34 @@ return [
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
     array (
-      0 => 'App\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase',
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'update',
+        2 => 23,
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/DeleteFacilityUseCase.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'delete',
+        2 => 25,
+      ),
     ),
     'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
     array (
@@ -2717,1688 +2641,1265 @@ return [
       array (
         0 => 'Illuminate\\Database\\Connection',
         1 => 'transaction',
-        2 => 20,
+        2 => 16,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Application\\UseCases\\CreateGatewayUseCase',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Application\\UseCases\\CreateTrapUseCase',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Application\\UseCases\\RegisterTrapEventUseCase',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-    ),
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'id',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      1 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'name',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      2 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'email',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      3 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'phone',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      4 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'type',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      5 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'billingAddress',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      6 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'taxNumber',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      7 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'notes',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      8 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'status',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      9 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'createdAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      10 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'updatedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-      ),
-      11 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Customer',
-        1 => 'deletedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Customer',
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'update',
+        2 => 23,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/DeleteTrapUseCase.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-    ),
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'id',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      1 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'name',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      2 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'address',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      3 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'contactPerson',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      4 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'contactPhone',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      5 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'type',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      6 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'area',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      7 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'description',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      8 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'status',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      9 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'createdAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      10 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'updatedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      11 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'deletedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-      ),
-      12 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Facility',
-        1 => 'customerId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Facility',
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'delete',
+        2 => 21,
       ),
     ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-    ),
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'id',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      1 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'hardwareId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      2 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'apiKey',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      3 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'name',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      4 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'location',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      5 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'status',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      6 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'lastSeenAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      7 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'createdAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      8 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'updatedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-      ),
-      9 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-        1 => 'facilityId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Gateway',
+        0 => 'Illuminate\\Database\\Connection',
+        1 => 'transaction',
+        2 => 15,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-    ),
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureFuncCallCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'id',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      1 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'hardwareId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      2 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'gatewayId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      3 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'name',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      4 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'type',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      5 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'status',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      6 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'location',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      7 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'batteryLevel',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      8 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'totalCatches',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      9 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'lastEventAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      10 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'createdAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      11 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'updatedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-      ),
-      12 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\Trap',
-        1 => 'deletedAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\Trap',
+        0 => 'event',
+        1 => 34,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\TrapEvent.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/UploadTrapPhotoUseCase.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
-    array (
-      0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-    ),
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'id',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      1 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'trapId',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      2 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'caughtAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      3 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'batteryLevel',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      4 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'signalStrength',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      5 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'metadata',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-      ),
-      6 => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-        1 => 'createdAt',
-        2 => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
+        0 => 'Illuminate\\Contracts\\Filesystem\\Filesystem',
+        1 => 'put',
+        2 => 24,
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerStatus.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+        0 => 'Domain\\Monitoring\\Enums\\CustomerStatus',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+        2 => 'Domain\\Monitoring\\Enums\\CustomerStatus',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+        0 => 'Domain\\Monitoring\\Enums\\CustomerStatus',
         1 => 'isActive',
-        2 => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+        2 => 'Domain\\Monitoring\\Enums\\CustomerStatus',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerType.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
+        0 => 'Domain\\Monitoring\\Enums\\CustomerType',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
+        2 => 'Domain\\Monitoring\\Enums\\CustomerType',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityStatus.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+        0 => 'Domain\\Monitoring\\Enums\\FacilityStatus',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+        2 => 'Domain\\Monitoring\\Enums\\FacilityStatus',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+        0 => 'Domain\\Monitoring\\Enums\\FacilityStatus',
         1 => 'isActive',
-        2 => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+        2 => 'Domain\\Monitoring\\Enums\\FacilityStatus',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityType.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
+        0 => 'Domain\\Monitoring\\Enums\\FacilityType',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
+        2 => 'Domain\\Monitoring\\Enums\\FacilityType',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\GatewayStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/GatewayStatus.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+        0 => 'Domain\\Monitoring\\Enums\\GatewayStatus',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+        2 => 'Domain\\Monitoring\\Enums\\GatewayStatus',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+        0 => 'Domain\\Monitoring\\Enums\\GatewayStatus',
         1 => 'isAvailable',
-        2 => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+        2 => 'Domain\\Monitoring\\Enums\\GatewayStatus',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapStatus.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+        0 => 'Domain\\Monitoring\\Enums\\TrapStatus',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+        2 => 'Domain\\Monitoring\\Enums\\TrapStatus',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+        0 => 'Domain\\Monitoring\\Enums\\TrapStatus',
         1 => 'isOperational',
-        2 => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+        2 => 'Domain\\Monitoring\\Enums\\TrapStatus',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapType.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Enums\\TrapType',
+        0 => 'Domain\\Monitoring\\Enums\\TrapType',
         1 => 'label',
-        2 => 'App\\Domain\\Monitoring\\Enums\\TrapType',
+        2 => 'Domain\\Monitoring\\Enums\\TrapType',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Address.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/LowBatteryDetected.php' => 
   array (
-    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-        1 => 'street',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Illuminate\\Foundation\\Events\\Dispatchable',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-        1 => 'city',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Illuminate\\Broadcasting\\InteractsWithSockets',
       ),
       2 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Illuminate\\Queue\\SerializesModels',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/TrapTriggered.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 'Domain\\Monitoring\\Events\\TrapTriggered',
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Domain\\Monitoring\\Events\\TrapTriggered',
+        1 => 'broadcastAs',
+        2 => 'Domain\\Monitoring\\Events\\TrapTriggered',
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Foundation\\Events\\Dispatchable',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Broadcasting\\InteractsWithSockets',
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Queue\\SerializesModels',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 57,
+      ),
+      1 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 63,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 62,
+      ),
+      1 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 68,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 59,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Domain\\Monitoring\\Models\\Trap',
+        1 => 'isLowBattery',
+        2 => 'Domain\\Monitoring\\Models\\Trap',
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 
+        array (
+          0 => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+        1 => 'save',
+        2 => 62,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapEvent.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Domain\\Monitoring\\Models\\TrapEvent',
+        1 => 'hasWeakSignal',
+        2 => 'Domain\\Monitoring\\Models\\TrapEvent',
+      ),
+      1 => 
+      array (
+        0 => 'Domain\\Monitoring\\Models\\TrapEvent',
+        1 => 'signalQuality',
+        2 => 'Domain\\Monitoring\\Models\\TrapEvent',
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapPhoto.php' => 
+  array (
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Address.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
+        1 => 'street',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
+      ),
+      1 => 
+      array (
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
+        1 => 'city',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
+      ),
+      2 => 
+      array (
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
         1 => 'postalCode',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
       ),
       3 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
         1 => 'country',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
       ),
       4 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
         1 => 'toArray',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
       ),
       5 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
         1 => 'fullAddress',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
       ),
       6 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Address',
         1 => 'equals',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Address',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\BatteryLevel.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/BatteryLevel.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        0 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
         1 => 'value',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        2 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        0 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
         1 => 'isLow',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        2 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
       ),
       2 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        0 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
         1 => 'isCritical',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
+        2 => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\HardwareId.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/FacilityId.php' => 
   array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
+    ),
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
+        0 => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
         1 => 'value',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
+        2 => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
+        0 => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
+        1 => '__toString',
+        2 => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
+      ),
+    ),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/HardwareId.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
+        1 => 'value',
+        2 => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
+      ),
+      1 => 
+      array (
+        0 => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
         1 => 'equals',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
+        2 => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Location.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Location.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Location',
         1 => 'latitude',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Location',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Location',
         1 => 'longitude',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Location',
       ),
       2 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        0 => 'Domain\\Monitoring\\ValueObjects\\Location',
         1 => 'toArray',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
+        2 => 'Domain\\Monitoring\\ValueObjects\\Location',
       ),
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\SignalStrength.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/SignalStrength.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
     array (
       0 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
+        0 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
         1 => 'rssi',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
+        2 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
       ),
       1 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
+        0 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
         1 => 'isWeak',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
+        2 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
       ),
       2 => 
       array (
-        0 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
+        0 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
         1 => 'quality',
-        2 => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php' => 
-  array (
-    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      ),
-      1 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
-      ),
-      2 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php' => 
-  array (
-    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      ),
-      1 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
-      ),
-      2 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php' => 
-  array (
-    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      ),
-      1 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php' => 
-  array (
-    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      ),
-      1 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
-      ),
-      2 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\SoftDeletes',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent.php' => 
-  array (
-    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      ),
-      1 => 
-      array (
-        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 
-        array (
-          0 => 'Illuminate\\Database\\Eloquent\\Model',
-        ),
-        1 => 'save',
-        2 => 21,
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 
-        array (
-          0 => 'Illuminate\\Database\\Eloquent\\Model',
-        ),
-        1 => 'save',
-        2 => 21,
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 
-        array (
-          0 => 'Illuminate\\Database\\Eloquent\\Model',
-        ),
-        1 => 'save',
-        2 => 20,
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 
-        array (
-          0 => 'Illuminate\\Database\\Eloquent\\Model',
-        ),
-        1 => 'save',
-        2 => 19,
-      ),
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php' => 
-  array (
-    'PHPStan\\Rules\\DeadCode\\PossiblyPureMethodCallCollector' => 
-    array (
-      0 => 
-      array (
-        0 => 
-        array (
-          0 => 'Illuminate\\Database\\Eloquent\\Model',
-        ),
-        1 => 'save',
-        2 => 21,
+        2 => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
       ),
     ),
   ),
 ); },
 	'dependencies' => array (
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateCustomerDTO.php' => 
   array (
-    'fileHash' => '9870d5926aa7d345ef1b434472a992ebc138bd56',
+    'fileHash' => 'a3c64623e088b2d6d912a59961c2bb3bd66a214fd4c3049a4d84811b0350767e',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateFacilityDTO.php' => 
   array (
-    'fileHash' => 'ef9b86d6aabf955c78ef1ad658d5999ceb1033ea',
+    'fileHash' => 'ef21c8e9706062276a546e1a4ae4ea9297e342d479bd0f6a9c967d2abd0fede0',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateGatewayDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateGatewayDTO.php' => 
   array (
-    'fileHash' => '55054e897a23cadfb72fc7fa342955d54fa2412d',
+    'fileHash' => 'd2c7bc11d454760defb6f5d2a69845be7a94854508708c676a8c4c73947061dd',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Gateways/CreateGatewayUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateTrapDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateTrapDTO.php' => 
   array (
-    'fileHash' => '1223510569838cdf17391091fb28716e7dc7a522',
+    'fileHash' => '7dc1d379b0329b0e28ef423fbfc2ffc13464a7bb3acc363dfc2a38219f52e3ae',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\TrapEventDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/TrapEventDTO.php' => 
   array (
-    'fileHash' => '405d6270921b56a30a482287825025c2482c1e8c',
+    'fileHash' => 'db5134897651ff8ff2d38659bf23b3b51338b17857bf919897dac310d3af8286',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateCustomerDTO.php' => 
   array (
-    'fileHash' => 'cabc7cbdaf59e6ff4a94bfdd54bd23fa2f9bccec',
+    'fileHash' => '91e47fea9397a526666f05e483d5a24e7164572be88b178f06d96e9bbf9e3930',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateFacilityDTO.php' => 
   array (
-    'fileHash' => '4d93c43312e004c02c02a0eb84ffb737028a3663',
+    'fileHash' => '3697c5bc65e35429dbb63713f1ca6c73eff3095821abeb439b67e6267ab440a8',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\OpenApiSpec.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/OpenApiSpec.php' => 
   array (
-    'fileHash' => '46b96120c018a637bd77392d463e058d6d4ebcaa',
+    'fileHash' => 'fb92efc1bad2a3706b1fbf7ea8552f9e73f44321eb8b7aa1fe4596dc51e5b78b',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php' => 
   array (
-    'fileHash' => 'f1b0aac7f31cfe0b02c28aa2057cbf8706f1f3db',
+    'fileHash' => '00946e3e51d1c67f72ad1096bf3a2761c12b7cb1e9b867ca3f96d34fd9d701bd',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php' => 
   array (
-    'fileHash' => 'c62e5d087793dca49957fa4210c28e9b7138615f',
+    'fileHash' => '35ee25a1199d6e5997ee5d21cbff0eac432c6551ed2569fef4c1b7a8d9fde04b',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php' => 
   array (
-    'fileHash' => '94aa8dfaa1be4603faacd480bff17438a696b052',
+    'fileHash' => '815207a40138b506f0ca18d5a89f1ddf0dfc93de42aa18e5fd77af0fa6de4cc4',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php' => 
   array (
-    'fileHash' => 'a620c1de135a058129480335c86deff63d62f932',
+    'fileHash' => 'e20ca6f681fd8e5deacbfcee002f80c7b76fdeab039e829826963ff0a76b8f7a',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php' => 
   array (
-    'fileHash' => '592e7f7d78c3fa986ac2c480a21f4e636ad55152',
+    'fileHash' => '5b25fd9d08887298cffe59bf683c8fa035293478cc4f962e589bdc65d1501cf4',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Middleware\\ValidateGatewaySignature.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php' => 
   array (
-    'fileHash' => '3fa9ab3f0be48706999f9c43623f767e1745ad26',
+    'fileHash' => 'e16c088c51808448dcb5551aff3d123644a54cf5bec76aa7a3badf29e9bc3c04',
     'dependentFiles' => 
     array (
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Middleware/ValidateGatewaySignature.php' => 
   array (
-    'fileHash' => '24d821f1e53bfa798421600109825495be1f570f',
+    'fileHash' => '07633f8f2b0400c4aacb097746bb5a710d8fa62e22ec2bc68f2b96a4089b3125',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateCustomerRequest.php' => 
   array (
-    'fileHash' => 'f0fb45f6865166b415d2ccb4db85384fc4edfea9',
+    'fileHash' => '03ca05e950d799c1005937277d7c2fb12fabf5babec8f041e4bb98b779f17ad7',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateGatewayRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateFacilityRequest.php' => 
   array (
-    'fileHash' => '5de5b9bea8f6c0bb97a7b07d7e488a2b36a74d15',
+    'fileHash' => '595c6e530fe05f9ed102f6a8cfd7dfecf8b73e78a09080f15eea8892b66af60d',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateTrapRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateGatewayRequest.php' => 
   array (
-    'fileHash' => '9ed7958b2f9a175502cde2cc3e426e3f721e02ba',
+    'fileHash' => '600c85d6305d64245495ce767601ea3ffefb63df52347d3f5b4a65732d559d6a',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\RegisterTrapEventRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateTrapRequest.php' => 
   array (
-    'fileHash' => '53e7995b8649d078d5e692c6b039588d76c7f931',
+    'fileHash' => 'ada23ca937643e719959f1a35adfdd0288961cd001ae55d0ccf950e32167a867',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/RegisterTrapEventRequest.php' => 
   array (
-    'fileHash' => 'f967f68c18d6cd20429c59b3a0a383c3872fc04b',
+    'fileHash' => '2c927f259e155613edff66f44d8a64148d031d65cbea4d5fdfa453f4a3b47238',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateCustomerRequest.php' => 
   array (
-    'fileHash' => 'c7af461cdeb08f91d33bc21d97649d39963c3afc',
+    'fileHash' => '3ade09e9acc490eea2c961966ad58a878cf797e8a744f97e55876aa302bdfdb6',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateFacilityRequest.php' => 
   array (
-    'fileHash' => 'c924db3a3114168f37c7fafbe792f422f3305c11',
+    'fileHash' => '2cf4343c89b3fef44e81cfb2ba91b18b64fbd4cc62175bf3f211718fb1114555',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerResource.php' => 
   array (
-    'fileHash' => '73c7591992163b10dcf226b67cffbee3f4e408e6',
+    'fileHash' => '3d574bdcad2da48c6add7cfb6221d9e68a54551679164628786b628b2005e26b',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php' => 
   array (
-    'fileHash' => 'a452de54585b5bf7506044dd4a714429ba0bc91a',
+    'fileHash' => '1161eb4ba2a9956239020be83b73e31f284cfd8e06211c1d69cfc39eb7738f2f',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityResource.php' => 
   array (
-    'fileHash' => '27703ff2907c5e6396ba40fed0682ed4324a70ae',
+    'fileHash' => 'adad050f2ac8b5d98bc7c265e2ea930bc9efde891b4ac93c26408939bcaa90d1',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php' => 
   array (
-    'fileHash' => '012cd33803cd0acbb8649f2da8bd9e84e3f18746',
+    'fileHash' => 'cff8462985e76df964652c7286d1b536c5d6648615abad70675511bdf0320fff',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapEventResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/GatewayResource.php' => 
   array (
-    'fileHash' => 'd6464eccc23e5dd6e94fd3491b76bb24b7b269d4',
+    'fileHash' => '31aa382d14e7ecd36c9352a371c1aea177d16290e827e3d34026c2614d352871',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapEventResource.php' => 
   array (
-    'fileHash' => '65d998f7647ad7e60d7c1a4657c7de688c03fd8c',
+    'fileHash' => '5a8465a533694e605756cef191c51bb4cbd95549affd11b0b10ba19ac7f7cfdb',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetCustomerQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapPhotoResource.php' => 
   array (
-    'fileHash' => '47b7462931b034c2059486e72f2207c89f1393ae',
+    'fileHash' => 'fd12390fd5b01746d4c3ab769260ce06eae67d8bbfca361e5c53d8c433ac7ddf',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetFacilityQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapResource.php' => 
   array (
-    'fileHash' => '481128a3fb9da9dc04a1cdb31197fdae323dee80',
+    'fileHash' => '5ca027b15a43118bf313d320a70fc09a80834f21c949b955101e6df56b4fc941',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListCustomersQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/CheckBatteryLevel.php' => 
   array (
-    'fileHash' => '68c7aba0d3e35a4d90507fc37fbc29b62790bbc1',
+    'fileHash' => '52c8cf6621515ad3da8da2f5315e5fe20dfa825d377c8cfb49d52286814a55cb',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListFacilitiesQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendLowBatteryNotification.php' => 
   array (
-    'fileHash' => 'dc75e4633d9bca449e7f38a36e0483c2bac594fb',
+    'fileHash' => '1ba1dcb300075044d0d9d5b281a1967d362a764c7f9d768b388130a1318a5891',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendTrapTriggeredNotification.php' => 
   array (
-    'fileHash' => 'df0b1f72f27969518d0ba0b376d1edaa75d778c6',
+    'fileHash' => 'd6def1d2b957cc2159265ef4df96fcbfd31f53ec1e23a7024add3eb2caea2d00',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetCustomerQuery.php' => 
   array (
-    'fileHash' => 'a550ef4b87ccdd9c52670067d43c0b97679a2395',
+    'fileHash' => 'f2482e084cad32aa621361bf558d31d02a23fb5bdedb6e9d5ae791fd7b96e8d3',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetFacilityQuery.php' => 
   array (
-    'fileHash' => '1bdacb57348b16ad9bb57425e335c5bc809e85ff',
+    'fileHash' => 'dbe7b60ee5c989068575a2197548a81425654d5929cec78ec574f03baa9858ea',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListCustomersQuery.php' => 
   array (
-    'fileHash' => 'f64e048b33737b24e46b06911d083df58dcde908',
+    'fileHash' => 'b4a2b431c1e7580c34a40e6ceabde3d84e14d6cd41413064eaf21e27bc3723a4',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListFacilitiesQuery.php' => 
   array (
-    'fileHash' => '49d91114bc6bdcece7b5084894eefa25c5c1dc2a',
+    'fileHash' => 'c3bc965d004d5e6141486ce20e99ca71451137baf9a09a471733611ce3be9b44',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php' => 
   array (
-    'fileHash' => '26ab573bd8ddbd9691f17d9dea8a163a348fa5f6',
+    'fileHash' => '30ffd9be90f8634ebe0e2ed001eecb18f93daf5d2eb713bf7d11eae15a15049a',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php' => 
   array (
-    'fileHash' => 'bb7d215d524b42b4110725d170c49f0186595396',
+    'fileHash' => '78bf2d9f208625ece5936f473a028f657c281110798e59b918d8d21fe0eb0809',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php' => 
   array (
-    'fileHash' => '756a8b5dd706b25427d24c9609519479d174a178',
+    'fileHash' => '2f7562cd2ad7e9d1688506b1ec3714ba1f53670169ed3a509f5040a67a7c121a',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php' => 
   array (
-    'fileHash' => '46b388841345e1ecafcf0fc49b537608180af417',
+    'fileHash' => 'e1531da828a6a5301a8d2a4e7730e462b5b951b4a0b2d89387814ab23bb6baee',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/DeleteFacilityUseCase.php' => 
   array (
-    'fileHash' => 'fb995568162b23a146394cbc529e8655a0aae70d',
+    'fileHash' => 'f1994cb94ddce7344cecf19d2dbb8500404f444b0c07f890267e0928cf7f66d7',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php' => 
   array (
-    'fileHash' => '3d35a8d987f18e784b85a81527b0615e8c9cd76f',
+    'fileHash' => '40c8c9846892aa43252bfe27f15aad97831f38f892b635807a57a7d90e472f0e',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Gateways/CreateGatewayUseCase.php' => 
   array (
-    'fileHash' => 'd8cb2a6b3e8cc5ecc93f30bc193573a820807c19',
+    'fileHash' => '7f48c97c7d5d5bd9f71e960d0d99a5e95529106a87db3a14527d0e05089c09f8',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Middleware\\ValidateGatewaySignature.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php' => 
   array (
-    'fileHash' => '6ecbe7aea117476b9aafce64acc8e243a734e68c',
+    'fileHash' => '22af674c666ffe99ca37ca9eed7080a27acd040bdb751f441047d7e24c96888e',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\TrapEvent.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/DeleteTrapUseCase.php' => 
   array (
-    'fileHash' => '5bef30f10b2dd6108763573b40d6dbc703fa6bfa',
+    'fileHash' => '5a946857782d2d102947a54c4edb7127f0e697e6ddf8fa5d8847652689012cc6',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapEventResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php' => 
   array (
-    'fileHash' => 'e3007a137b12177e157aa31182e598ac53ffb4a1',
+    'fileHash' => '89eec26e3a4f0efd5b5c06faf9a9330d42f1a535a086374996c591fd7cbdd826',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateCustomerDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateCustomerDTO.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateCustomerRequest.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateCustomerRequest.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListCustomersQuery.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface.php',
-      11 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-      12 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php',
-      13 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/UploadTrapPhotoUseCase.php' => 
   array (
-    'fileHash' => '8160030f8905aa931e71b84ee6dd630f11f6260a',
+    'fileHash' => '24b52a5904266d398f3eca96b9e3a4f353be5b398993c3202c9ae3d38c56e3f3',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateCustomerDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateCustomerDTO.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateCustomerRequest.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateCustomerRequest.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListCustomersQuery.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface.php',
-      11 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-      12 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php',
-      13 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerStatus.php' => 
   array (
-    'fileHash' => '8cc9b9186885c70420e0ad1f9db03cf8b9fc00ce',
+    'fileHash' => '69ac38b80c49dd47e1ef74435b2c243e188f0bb8dba81258e0166afd9da6a93a',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateFacilityDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateFacilityDTO.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateFacilityRequest.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateFacilityRequest.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListFacilitiesQuery.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface.php',
-      11 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-      12 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php',
-      13 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateCustomerDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateCustomerDTO.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateCustomerRequest.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateCustomerRequest.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerResource.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListCustomersQuery.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerType.php' => 
   array (
-    'fileHash' => 'fec74133da799f1f984766071166984dca40a1bb',
+    'fileHash' => 'e1582d73be857fd96356d6c52cb10a00c72074d84e3a0ed8521c3a4037d4edf8',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateFacilityDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateFacilityDTO.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateFacilityRequest.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateFacilityRequest.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListFacilitiesQuery.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface.php',
-      11 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-      12 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php',
-      13 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateCustomerDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateCustomerDTO.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateCustomerRequest.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateCustomerRequest.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerResource.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListCustomersQuery.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\GatewayStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityStatus.php' => 
   array (
-    'fileHash' => '62ebe8256f1c6eef43a449974e1f4ca3c46ca0cd',
+    'fileHash' => '7a61cd05ec7d734f5533097daab88b21307f22ded98d510fa31683e5be8cc6af',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateGatewayDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateGatewayRequest.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateFacilityDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateFacilityDTO.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateFacilityRequest.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateFacilityRequest.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityResource.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListFacilitiesQuery.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityType.php' => 
   array (
-    'fileHash' => '5f8a02113150ce8e167ff765058811ba58db677a',
+    'fileHash' => 'e2a8d2a09dccd672f4f436628e67282dda206f164178490fc732038370fcd724',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateTrapDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateTrapRequest.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateFacilityDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateFacilityDTO.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateFacilityRequest.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateFacilityRequest.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityResource.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListFacilitiesQuery.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/GatewayStatus.php' => 
   array (
-    'fileHash' => '6330f1d97805b5af767806dc149cbb95fea6592c',
+    'fileHash' => '392908e83329ba89c7020e035ca56a07d2297abeeae5f4e8b1ca4a86a3ae751e',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateTrapDTO.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateTrapRequest.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateGatewayDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateGatewayRequest.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/GatewayResource.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Gateways/CreateGatewayUseCase.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapStatus.php' => 
   array (
-    'fileHash' => 'd6824d4f30efd1e9d394b6a59a5659703bcc8b37',
+    'fileHash' => '516dbb129cf464a8112ec9ae0f9a796b3d246294b20fce52852d934589e7bcc3',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateTrapDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateTrapRequest.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapResource.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapType.php' => 
   array (
-    'fileHash' => '5e4d840207e24a2b349652f4690601fd1b42a2d6',
+    'fileHash' => '1932221d909a91f009a55679fd9038fa8091220c233f0d1fb3f36983d299274a',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateTrapDTO.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateTrapRequest.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapResource.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/LowBatteryDetected.php' => 
   array (
-    'fileHash' => '1100d463a49fc22c9d5180c367e1cd05d76d86e2',
+    'fileHash' => '4024c0fb04fe146747056b1ab395284f23015630a120a60f8f6cbb8d657ed502',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Middleware\\ValidateGatewaySignature.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Listeners/CheckBatteryLevel.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendLowBatteryNotification.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/TrapTriggered.php' => 
   array (
-    'fileHash' => '6f762a4058a8352cd29df5b656cdbeb190f3187c',
+    'fileHash' => '9a99cd8cdce9e982a73647cd07997800c8e9774299e5440073435f04a687adb8',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Listeners/CheckBatteryLevel.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendTrapTriggeredNotification.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php' => 
   array (
-    'fileHash' => '9ddc4e072f185148386a8097f36675697e560fea',
+    'fileHash' => '6295edd6e2a75e111b2b5f262ec6a5d493b570372807da543ff681a54a741e15',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerResource.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetCustomerQuery.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListCustomersQuery.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Address.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php' => 
   array (
-    'fileHash' => 'b5b633ddbfcf6ea8783a1d2f6a4ada484ca4af9b',
+    'fileHash' => '8020603196df2f8ee587b76d73035604512b364e8ba55c3460cd3d91334fbddf',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityResource.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetFacilityQuery.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListFacilitiesQuery.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/DeleteFacilityUseCase.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php',
+      11 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php',
+      12 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\BatteryLevel.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php' => 
   array (
-    'fileHash' => 'f367291bdcefd1b1e835175af4802866a1ba9cd7',
+    'fileHash' => '5a5cd432fdfb91dc8ce774bbd9530c0d5772d2a975ffd4a75ef1fe98159d51db',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapEventResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\TrapEvent.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Middleware/ValidateGatewaySignature.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/GatewayResource.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/DeleteFacilityUseCase.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Gateways/CreateGatewayUseCase.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php',
+      10 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\HardwareId.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php' => 
   array (
-    'fileHash' => '1a51e27fe661915c678085b0371671ac7943f778',
+    'fileHash' => '943e7ee112f3a9857a7bf7a3f91d74ef2c274b9682eee4dc9fc7236a4eb67f4b',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapResource.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/DeleteTrapUseCase.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php',
+      6 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/UploadTrapPhotoUseCase.php',
+      7 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php',
+      8 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapEvent.php',
+      9 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapPhoto.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Location.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapEvent.php' => 
   array (
-    'fileHash' => '239ed98b734e62f7ed35a56937a3fa1362d43354',
+    'fileHash' => '8252d3049d82178ee49d9ebdad52229f052cbdee6c6db8ec94d4262987acb816',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapEventResource.php',
+      3 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php',
+      4 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/TrapTriggered.php',
+      5 => '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\SignalStrength.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapPhoto.php' => 
   array (
-    'fileHash' => '1e1d393b9ccb8b096eec1ff7b1d1ce69f55dee46',
+    'fileHash' => '8c2db10ed1b24ba52624373bb5604e155a4922a1e7f7f5a569de6a4057718d35',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapEventResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\TrapEvent.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
+      0 => '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php',
+      1 => '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapPhotoResource.php',
+      2 => '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/UploadTrapPhotoUseCase.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Address.php' => 
   array (
-    'fileHash' => 'd4e2e1ffb49ec3141eee058cee82c9c3f5f6b68c',
+    'fileHash' => 'b5a6f4594a8e208358baa77cfc4ca84caa03e3bbe980883c1a8777794e224885',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/BatteryLevel.php' => 
   array (
-    'fileHash' => 'cc3d6f4b1f8dbc4bf5d69b2b0a84ba870093d26a',
+    'fileHash' => 'e9d669bf055c76cb4412ae3f219af7d1c54e7a8d67d6d0b9dc985111b3dd36e1',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/FacilityId.php' => 
   array (
-    'fileHash' => '055624b98df875cb96e5493d3d3d3379d4f8fe63',
+    'fileHash' => '3c1a535eea6b665b80daedcffbc5d645ad139a4c7ebbf1d4e3ce8dd228dfed56',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/HardwareId.php' => 
   array (
-    'fileHash' => '80b5bd613b0f9716704054707e187f3646769875',
+    'fileHash' => '593162e562058aae24c04dfdebc8adb2a5b5c68e8245af983206ee69a9c9dbb6',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Location.php' => 
   array (
-    'fileHash' => 'ac85a4dc95da6f31a52ada8e26e1dd0c4055a1a5',
+    'fileHash' => '057d982f5cbd47adfbc82ddb609ce40b926973baea2dce546006b3967c600230',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/SignalStrength.php' => 
   array (
-    'fileHash' => 'd02ea57f8a3b9d39e1f19dda6efd8ea62d9bbf9d',
+    'fileHash' => 'f5e8b39b464a2df09d1fedf8ad252e1532d95cf52d40e0282401c0d78e68fb02',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetCustomerQuery.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListCustomersQuery.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php' => 
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/AppServiceProvider.php' => 
   array (
-    'fileHash' => '90e1a84ebae6f0e11e942822198ed1bbeba4a27f',
+    'fileHash' => 'd8a10011ab91b45a87cfabf2653cd4fda09222e71d75baf0236c46fd9c5bebc0',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetFacilityQuery.php',
-      6 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListFacilitiesQuery.php',
-      7 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      8 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php',
-      9 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php',
-      10 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php',
-      11 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php' => 
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/DomainServiceProvider.php' => 
   array (
-    'fileHash' => 'aa6c8fbc35044bd4cedb2cc14508144c54300f14',
+    'fileHash' => '00c6a84f48cbfe9b870e90e40c9b1c1ec0923e0b7103055b772324d5a1696750',
     'dependentFiles' => 
     array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php',
-      5 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php',
     ),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php' => 
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php' => 
   array (
-    'fileHash' => '81fc627e7fd9c5751ee1d468f062f84aa344023e',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php',
-      3 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent.php',
-      4 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent.php' => 
-  array (
-    'fileHash' => 'cba4cd15bf99fa10f7c9d2f65147da8fddf9dcca',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php',
-      1 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php',
-      2 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php' => 
-  array (
-    'fileHash' => '3d1af8c0f2c65985cec970075d8e69db9662f552',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php' => 
-  array (
-    'fileHash' => '63cf4a50f25aab19123012c154bb5c868755f84a',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php' => 
-  array (
-    'fileHash' => '9bf8031d1ba3a1b8319bb008a91b5adf71dcbc5e',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php' => 
-  array (
-    'fileHash' => '978f1f09d25b6d7bc41792984d4dc1be2f546482',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php' => 
-  array (
-    'fileHash' => 'ad432f5a0043c2ecb299aeeac480c26a6d81492e',
-    'dependentFiles' => 
-    array (
-      0 => 'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php',
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\AppServiceProvider.php' => 
-  array (
-    'fileHash' => '9caaab16d69dfdbd711e39c09a6c2f7fa6467eb3',
-    'dependentFiles' => 
-    array (
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php' => 
-  array (
-    'fileHash' => '8118a7e3c923843924053bf73af27ac03aef9555',
-    'dependentFiles' => 
-    array (
-    ),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\EventServiceProvider.php' => 
-  array (
-    'fileHash' => 'd029ecf78a126089020f9b7d6a3722391a944609',
+    'fileHash' => 'fe2b3d025511e6aec317abaae8d90e649e8a991fe86bbd7c4a95ad4557b222e8',
     'dependentFiles' => 
     array (
     ),
   ),
 ),
 	'exportedNodesCallback' => static function (): array { return array (
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateCustomerDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\CreateCustomerDTO',
+       'name' => 'App\\DTOs\\CreateCustomerDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -4437,6 +3938,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4448,6 +3951,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4459,17 +3964,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
+               'type' => 'Domain\\Monitoring\\Enums\\CustomerType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4481,6 +3990,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             5 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4492,6 +4003,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             6 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4503,17 +4016,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             7 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\CustomerStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -4543,6 +4060,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -4555,11 +4074,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateFacilityDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\CreateFacilityDTO',
+       'name' => 'App\\DTOs\\CreateFacilityDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -4598,6 +4117,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4609,6 +4130,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4620,6 +4143,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4631,17 +4156,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
+               'type' => 'Domain\\Monitoring\\Enums\\FacilityType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             5 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4653,6 +4182,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             6 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4664,17 +4195,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             7 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\FacilityStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             8 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4686,6 +4221,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -4715,6 +4252,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -4727,11 +4266,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateGatewayDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateGatewayDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\CreateGatewayDTO',
+       'name' => 'App\\DTOs\\CreateGatewayDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -4770,8 +4309,23 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'facilityId',
+               'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'name',
                'type' => 'string',
@@ -4781,8 +4335,10 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
-            2 => 
+            3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'location',
                'type' => 'array',
@@ -4792,17 +4348,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
-            3 => 
+            4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\GatewayStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -4832,6 +4392,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -4844,11 +4406,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\CreateTrapDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/CreateTrapDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\CreateTrapDTO',
+       'name' => 'App\\DTOs\\CreateTrapDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -4887,6 +4449,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4898,6 +4462,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4909,28 +4475,34 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
+               'type' => 'Domain\\Monitoring\\Enums\\TrapType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\TrapStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             5 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -4942,6 +4514,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -4971,6 +4545,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -4983,11 +4559,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\TrapEventDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/TrapEventDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\TrapEventDTO',
+       'name' => 'App\\DTOs\\TrapEventDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -5026,6 +4602,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5037,6 +4615,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5048,6 +4628,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5059,6 +4641,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5070,6 +4654,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -5099,6 +4685,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5111,11 +4699,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateCustomerDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateCustomerDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\UpdateCustomerDTO',
+       'name' => 'App\\DTOs\\UpdateCustomerDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -5154,6 +4742,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5165,6 +4755,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5176,6 +4768,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5187,17 +4781,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
+               'type' => 'Domain\\Monitoring\\Enums\\CustomerType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             5 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5209,6 +4807,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             6 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5220,6 +4820,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             7 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5231,17 +4833,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             8 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\CustomerStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -5271,6 +4877,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5282,6 +4890,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5294,11 +4904,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\DTOs\\UpdateFacilityDTO.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/DTOs/UpdateFacilityDTO.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\DTOs\\UpdateFacilityDTO',
+       'name' => 'App\\DTOs\\UpdateFacilityDTO',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -5337,6 +4947,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5348,6 +4960,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5359,6 +4973,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5370,6 +4986,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5381,17 +4999,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             5 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
+               'type' => 'Domain\\Monitoring\\Enums\\FacilityType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             6 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5403,6 +5025,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             7 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5414,17 +5038,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             8 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+               'type' => 'Domain\\Monitoring\\Enums\\FacilityStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -5454,6 +5082,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -5465,6 +5095,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5477,11 +5109,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\OpenApiSpec.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/OpenApiSpec.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\OpenApiSpec',
+       'name' => 'App\\Http\\Controllers\\Api\\OpenApiSpec',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => false,
@@ -5590,11 +5222,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\CustomerController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/CustomerController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\V1\\CustomerController',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\CustomerController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -5626,57 +5258,67 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'createCustomerUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Customers\\CreateCustomerUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'updateCustomerUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Customers\\UpdateCustomerUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'deleteCustomerUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Customers\\DeleteCustomerUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'getCustomerQuery',
-               'type' => 'App\\Application\\Monitoring\\Queries\\GetCustomerQuery',
+               'type' => 'App\\Monitoring\\Queries\\GetCustomerQuery',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'listCustomersQuery',
-               'type' => 'App\\Application\\Monitoring\\Queries\\ListCustomersQuery',
+               'type' => 'App\\Monitoring\\Queries\\ListCustomersQuery',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
           ),
            'attributes' => 
@@ -5706,6 +5348,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5715,7 +5359,7 @@ return [
                'name' => 'OpenApi\\Attributes\\Get',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers\'',
+                'path' => '\'/v1/customers\'',
                 'summary' => '\'List all customers\'',
                 'tags' => '[\'Customers\']',
                 'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'status\', in: \'query\', required: false, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', enum: [\'active\', \'inactive\'])), new \\OpenApi\\Attributes\\Parameter(name: \'type\', in: \'query\', required: false, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', enum: [\'individual\', \'company\']))]',
@@ -5734,7 +5378,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\CustomerWithFacilitiesResource|Illuminate\\Http\\JsonResponse',
+           'returnType' => 'App\\Http\\Resources\\CustomerWithFacilitiesResource|Illuminate\\Http\\JsonResponse',
            'parameters' => 
           array (
             0 => 
@@ -5747,6 +5391,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5756,7 +5402,7 @@ return [
                'name' => 'OpenApi\\Attributes\\Get',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers/{id}\'',
+                'path' => '\'/v1/customers/{id}\'',
                 'summary' => '\'Get customer by ID with facilities\'',
                 'tags' => '[\'Customers\']',
                 'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'id\', in: \'path\', required: true, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', format: \'uuid\'))]',
@@ -5781,13 +5427,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\CreateCustomerRequest',
+               'type' => 'App\\Http\\Requests\\CreateCustomerRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5797,10 +5445,10 @@ return [
                'name' => 'OpenApi\\Attributes\\Post',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers\'',
+                'path' => '\'/v1/customers\'',
                 'summary' => '\'Create a new customer\'',
-                'tags' => '[\'Customers\']',
                 'requestBody' => 'new \\OpenApi\\Attributes\\RequestBody(required: true, content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/CreateCustomerRequest\'))',
+                'tags' => '[\'Customers\']',
                 'responses' => '[new \\OpenApi\\Attributes\\Response(response: 201, description: \'Customer created successfully\', content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/CustomerResource\')), new \\OpenApi\\Attributes\\Response(response: 422, description: \'Validation error\')]',
               ),
             )),
@@ -5816,7 +5464,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\CustomerResource',
+           'returnType' => 'App\\Http\\Resources\\CustomerResource',
            'parameters' => 
           array (
             0 => 
@@ -5829,17 +5477,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\UpdateCustomerRequest',
+               'type' => 'App\\Http\\Requests\\UpdateCustomerRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5849,11 +5501,11 @@ return [
                'name' => 'OpenApi\\Attributes\\Put',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers/{id}\'',
+                'path' => '\'/v1/customers/{id}\'',
                 'summary' => '\'Update customer\'',
+                'requestBody' => 'new \\OpenApi\\Attributes\\RequestBody(required: true, content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/UpdateCustomerRequest\'))',
                 'tags' => '[\'Customers\']',
                 'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'id\', in: \'path\', required: true, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', format: \'uuid\'))]',
-                'requestBody' => 'new \\OpenApi\\Attributes\\RequestBody(required: true, content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/UpdateCustomerRequest\'))',
                 'responses' => '[new \\OpenApi\\Attributes\\Response(response: 200, description: \'Customer updated successfully\', content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/CustomerResource\')), new \\OpenApi\\Attributes\\Response(response: 404, description: \'Customer not found\'), new \\OpenApi\\Attributes\\Response(response: 422, description: \'Validation error\')]',
               ),
             )),
@@ -5882,6 +5534,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5891,9 +5545,9 @@ return [
                'name' => 'OpenApi\\Attributes\\Delete',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers/{id}\'',
-                'summary' => '\'Delete customer (soft delete with cascade)\'',
+                'path' => '\'/v1/customers/{id}\'',
                 'description' => '\'Soft deletes the customer, all its facilities, and sets all gateways and traps to IN_STOCK status\'',
+                'summary' => '\'Delete customer (soft delete with cascade)\'',
                 'tags' => '[\'Customers\']',
                 'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'id\', in: \'path\', required: true, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', format: \'uuid\'))]',
                 'responses' => '[new \\OpenApi\\Attributes\\Response(response: 204, description: \'Customer deleted successfully\'), new \\OpenApi\\Attributes\\Response(response: 404, description: \'Customer not found\')]',
@@ -5924,6 +5578,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -5933,7 +5589,7 @@ return [
                'name' => 'OpenApi\\Attributes\\Get',
                'args' => 
               array (
-                'path' => '\'/api/v1/customers/{id}/facilities\'',
+                'path' => '\'/v1/customers/{id}/facilities\'',
                 'summary' => '\'List all facilities for a customer\'',
                 'tags' => '[\'Customers\']',
                 'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'id\', in: \'path\', required: true, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', format: \'uuid\'))]',
@@ -5948,11 +5604,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\FacilityController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/FacilityController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\V1\\FacilityController',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\FacilityController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -5984,57 +5640,67 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'createFacilityUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Facilities\\CreateFacilityUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'updateFacilityUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Facilities\\UpdateFacilityUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'deleteFacilityUseCase',
-               'type' => 'App\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Facilities\\DeleteFacilityUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'listFacilitiesQuery',
-               'type' => 'App\\Application\\Monitoring\\Queries\\ListFacilitiesQuery',
+               'type' => 'App\\Monitoring\\Queries\\ListFacilitiesQuery',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
             4 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'getFacilityQuery',
-               'type' => 'App\\Application\\Monitoring\\Queries\\GetFacilityQuery',
+               'type' => 'App\\Monitoring\\Queries\\GetFacilityQuery',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
           ),
            'attributes' => 
@@ -6064,6 +5730,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6093,7 +5761,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\FacilityWithGatewaysResource',
+           'returnType' => 'App\\Http\\Resources\\FacilityWithGatewaysResource',
            'parameters' => 
           array (
             0 => 
@@ -6106,6 +5774,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6141,13 +5811,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\CreateFacilityRequest',
+               'type' => 'App\\Http\\Requests\\CreateFacilityRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6177,7 +5849,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\FacilityResource',
+           'returnType' => 'App\\Http\\Resources\\FacilityResource',
            'parameters' => 
           array (
             0 => 
@@ -6190,17 +5862,21 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\UpdateFacilityRequest',
+               'type' => 'App\\Http\\Requests\\UpdateFacilityRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6244,6 +5920,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6286,6 +5964,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6311,11 +5991,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\GatewayController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/GatewayController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\V1\\GatewayController',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\GatewayController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -6346,25 +6026,16 @@ return [
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'createGatewayUseCase',
-               'type' => 'App\\Application\\UseCases\\CreateGatewayUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Gateways\\CreateGatewayUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
           ),
            'attributes' => 
@@ -6394,6 +6065,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6424,7 +6097,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\GatewayResource',
+           'returnType' => 'App\\Http\\Resources\\GatewayResource',
            'parameters' => 
           array (
             0 => 
@@ -6437,6 +6110,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6473,13 +6148,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\CreateGatewayRequest',
+               'type' => 'App\\Http\\Requests\\CreateGatewayRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6506,11 +6183,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\V1\\TrapController',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\TrapController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -6541,25 +6218,42 @@ return [
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface',
+               'name' => 'createTrapUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Traps\\CreateTrapUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createTrapUseCase',
-               'type' => 'App\\Application\\UseCases\\CreateTrapUseCase',
+               'name' => 'registerTrapEventUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Traps\\RegisterTrapEventUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'deleteTrapUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Traps\\DeleteTrapUseCase',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
           ),
            'attributes' => 
@@ -6589,6 +6283,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6619,7 +6315,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Application\\Http\\Resources\\TrapResource',
+           'returnType' => 'App\\Http\\Resources\\TrapResource',
            'parameters' => 
           array (
             0 => 
@@ -6632,6 +6328,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6668,13 +6366,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\CreateTrapRequest',
+               'type' => 'App\\Http\\Requests\\CreateTrapRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6695,17 +6395,93 @@ return [
             )),
           ),
         )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'destroy',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'id',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'testTrigger',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'id',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedAttributeNode::__set_state(array(
+               'name' => 'OpenApi\\Attributes\\Post',
+               'args' => 
+              array (
+                'path' => '\'/v1/traps/{id}/test-trigger\'',
+                'operationId' => '\'testTriggerTrap\'',
+                'description' => '\'Тестовый endpoint для симуляции срабатывания ловушки без HMAC проверки.\'',
+                'summary' => '\'Тестовое срабатывание ловушки\'',
+                'tags' => '[\'Traps\']',
+                'parameters' => '[new \\OpenApi\\Attributes\\Parameter(name: \'id\', description: \'UUID ловушки\', in: \'path\', required: true, schema: new \\OpenApi\\Attributes\\Schema(type: \'string\', format: \'uuid\'))]',
+                'responses' => '[new \\OpenApi\\Attributes\\Response(response: 201, description: \'Событие успешно создано\', content: new \\OpenApi\\Attributes\\JsonContent(ref: \'#/components/schemas/TrapEventResource\')), new \\OpenApi\\Attributes\\Response(response: 404, description: \'Ловушка не найдена\', content: new \\OpenApi\\Attributes\\JsonContent(properties: [new \\OpenApi\\Attributes\\Property(property: \'message\', type: \'string\', example: \'Trap not found\')]))]',
+              ),
+            )),
+          ),
+        )),
       ),
        'attributes' => 
       array (
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapEventController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Controllers\\Api\\V1\\TrapEventController',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\TrapEventController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -6737,13 +6513,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'registerTrapEventUseCase',
-               'type' => 'App\\Application\\UseCases\\RegisterTrapEventUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Traps\\RegisterTrapEventUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
           ),
            'attributes' => 
@@ -6766,13 +6544,15 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'request',
-               'type' => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+               'type' => 'App\\Http\\Requests\\RegisterTrapEventRequest',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6794,21 +6574,52 @@ return [
             )),
           ),
         )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'index',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Resources\\Json\\AnonymousResourceCollection',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
       ),
        'attributes' => 
       array (
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Middleware\\ValidateGatewaySignature.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Controllers/Api/V1/TrapPhotoController.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Middleware\\ValidateGatewaySignature',
+       'name' => 'App\\Http\\Controllers\\Api\\V1\\TrapPhotoController',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
-       'extends' => NULL,
+       'extends' => 'Illuminate\\Routing\\Controller',
        'implements' => 
       array (
       ),
@@ -6835,14 +6646,16 @@ return [
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
+               'name' => 'uploadUseCase',
+               'type' => 'App\\Monitoring\\UseCases\\Traps\\UploadTrapPhotoUseCase',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 68,
             )),
           ),
            'attributes' => 
@@ -6850,6 +6663,146 @@ return [
           ),
         )),
         1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'store',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @throws \\DateMalformedStringException
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Api\\V1',
+             'uses' => 
+            array (
+              'trapphotoresource' => 'App\\Http\\Resources\\TrapPhotoResource',
+              'uploadtrapphotousecase' => 'App\\Monitoring\\UseCases\\Traps\\UploadTrapPhotoUseCase',
+              'trapphoto' => 'Domain\\Monitoring\\Models\\TrapPhoto',
+              'jsonresponse' => 'Illuminate\\Http\\JsonResponse',
+              'request' => 'Illuminate\\Http\\Request',
+              'anonymousresourcecollection' => 'Illuminate\\Http\\Resources\\Json\\AnonymousResourceCollection',
+              'controller' => 'Illuminate\\Routing\\Controller',
+              'storage' => 'Illuminate\\Support\\Facades\\Storage',
+              'streamedresponse' => 'Symfony\\Component\\HttpFoundation\\StreamedResponse',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'index',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Resources\\Json\\AnonymousResourceCollection',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trapId',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'serve',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Symfony\\Component\\HttpFoundation\\StreamedResponse|Illuminate\\Http\\JsonResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'id',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Middleware/ValidateGatewaySignature.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Middleware\\ValidateGatewaySignature',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'handle',
            'phpDoc' => NULL,
@@ -6872,6 +6825,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
@@ -6883,6 +6838,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -6895,11 +6852,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateCustomerRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\CreateCustomerRequest',
+       'name' => 'App\\Http\\Requests\\CreateCustomerRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -6967,11 +6924,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateFacilityRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\CreateFacilityRequest',
+       'name' => 'App\\Http\\Requests\\CreateFacilityRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7039,11 +6996,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateGatewayRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateGatewayRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\CreateGatewayRequest',
+       'name' => 'App\\Http\\Requests\\CreateGatewayRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7105,17 +7062,17 @@ return [
           array (
             'schema' => '\'CreateGatewayRequest\'',
             'required' => '[\'hardware_id\', \'name\']',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Уникальный идентификатор оборудования шлюза\', type: \'string\', maxLength: 255, example: \'GW-001-ABC123\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название шлюза\', type: \'string\', maxLength: 255, example: \'Gateway Floor 1\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус шлюза\', type: \'string\', enum: [\'online\', \'offline\', \'maintenance\'], nullable: true, example: \'online\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Географическое расположение шлюза\', type: \'object\', nullable: true, properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', minimum: -90, maximum: 90, example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', minimum: -180, maximum: 180, example: 30.5234)])]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Уникальный идентификатор оборудования шлюза\', type: \'string\', maxLength: 255, example: \'GW-001-ABC123\'), new \\OpenApi\\Attributes\\Property(property: \'facility_id\', description: \'UUID объекта, на котором устанавливается этот шлюз\', type: \'string\', format: \'uuid\', example: \'019bac36-54b6-70dc-94c3-cea624a51791\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название шлюза\', type: \'string\', maxLength: 255, example: \'Gateway Floor 1\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус шлюза\', type: \'string\', enum: [\'online\', \'offline\', \'maintenance\'], example: \'online\', nullable: true), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Географическое расположение шлюза\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', maximum: 90, minimum: -90, example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', maximum: 180, minimum: -180, example: 30.5234)], type: \'object\', nullable: true)]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\CreateTrapRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/CreateTrapRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\CreateTrapRequest',
+       'name' => 'App\\Http\\Requests\\CreateTrapRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7177,17 +7134,17 @@ return [
           array (
             'schema' => '\'CreateTrapRequest\'',
             'required' => '[\'hardware_id\', \'gateway_id\', \'name\', \'type\']',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Уникальный идентификатор оборудования ловушки\', type: \'string\', maxLength: 255, example: \'TRAP-001-XYZ789\'), new \\OpenApi\\Attributes\\Property(property: \'gateway_id\', description: \'UUID шлюза, к которому подключена ловушка\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название ловушки\', type: \'string\', maxLength: 255, example: \'Trap Kitchen Area\'), new \\OpenApi\\Attributes\\Property(property: \'type\', description: \'Тип ловушки\', type: \'string\', enum: [\'rat\', \'mouse\', \'insect\'], example: \'rat\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус ловушки\', type: \'string\', enum: [\'active\', \'inactive\', \'maintenance\', \'faulty\'], nullable: true, example: \'active\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Географическое расположение ловушки\', type: \'object\', nullable: true, properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', minimum: -90, maximum: 90, example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', minimum: -180, maximum: 180, example: 30.5234)])]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Уникальный идентификатор оборудования ловушки\', type: \'string\', maxLength: 255, example: \'TRAP-001-XYZ789\'), new \\OpenApi\\Attributes\\Property(property: \'gateway_id\', description: \'UUID шлюза, к которому подключена ловушка\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название ловушки\', type: \'string\', maxLength: 255, example: \'Trap Kitchen Area\'), new \\OpenApi\\Attributes\\Property(property: \'type\', description: \'Тип ловушки\', type: \'string\', enum: [\'rat\', \'mouse\', \'insect\'], example: \'rat\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус ловушки\', type: \'string\', enum: [\'active\', \'inactive\', \'maintenance\', \'faulty\'], example: \'active\', nullable: true), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Географическое расположение ловушки\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', maximum: 90, minimum: -90, example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', maximum: 180, minimum: -180, example: 30.5234)], type: \'object\', nullable: true)]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\RegisterTrapEventRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/RegisterTrapEventRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\RegisterTrapEventRequest',
+       'name' => 'App\\Http\\Requests\\RegisterTrapEventRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7249,17 +7206,17 @@ return [
           array (
             'schema' => '\'RegisterTrapEventRequest\'',
             'required' => '[\'trap_id\', \'timestamp\', \'metadata\']',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'trap_id\', description: \'UUID ловушки, которая сработала\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'timestamp\', description: \'Unix timestamp события срабатывания\', type: \'integer\', minimum: 0, example: 1704067200), new \\OpenApi\\Attributes\\Property(property: \'metadata\', description: \'Метаданные события\', type: \'object\', required: [\'battery_level\', \'rssi\'], properties: [new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи в процентах\', type: \'integer\', minimum: 0, maximum: 100, example: 85), new \\OpenApi\\Attributes\\Property(property: \'rssi\', description: \'Мощность сигнала в dBm\', type: \'integer\', minimum: -120, maximum: 0, example: -65)])]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'trap_id\', description: \'UUID ловушки, которая сработала\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'timestamp\', description: \'Unix timestamp события срабатывания\', type: \'integer\', minimum: 0, example: 1704067200), new \\OpenApi\\Attributes\\Property(property: \'metadata\', description: \'Метаданные события\', required: [\'battery_level\', \'rssi\'], properties: [new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи в процентах\', type: \'integer\', maximum: 100, minimum: 0, example: 85), new \\OpenApi\\Attributes\\Property(property: \'rssi\', description: \'Мощность сигнала в dBm\', type: \'integer\', maximum: 0, minimum: -120, example: -65)], type: \'object\')]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateCustomerRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateCustomerRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\UpdateCustomerRequest',
+       'name' => 'App\\Http\\Requests\\UpdateCustomerRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7326,11 +7283,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Requests\\UpdateFacilityRequest.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Requests/UpdateFacilityRequest.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Requests\\UpdateFacilityRequest',
+       'name' => 'App\\Http\\Requests\\UpdateFacilityRequest',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7397,23 +7354,21 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\CustomerResource',
+       'name' => 'App\\Http\\Resources\\CustomerResource',
        'phpDoc' => 
       \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
          'phpDocString' => '/**
- * @property Customer|EloquentCustomer $resource
+ * @property Customer $resource
  */',
-         'namespace' => 'App\\Application\\Http\\Resources',
+         'namespace' => 'App\\Http\\Resources',
          'uses' => 
         array (
-          'customer' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-          'customermapper' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper',
-          'eloquentcustomer' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer',
           'datetimeinterface' => 'DateTimeInterface',
+          'customer' => 'Domain\\Monitoring\\Models\\Customer',
           'request' => 'Illuminate\\Http\\Request',
           'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
           'oa' => 'OpenApi\\Attributes',
@@ -7459,6 +7414,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7480,12 +7437,29 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\CustomerWithFacilitiesResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/CustomerWithFacilitiesResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\CustomerWithFacilitiesResource',
-       'phpDoc' => NULL,
+       'name' => 'App\\Http\\Resources\\CustomerWithFacilitiesResource',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property array{customer: Customer, facilities: array, facilities_count: int} $resource
+ */',
+         'namespace' => 'App\\Http\\Resources',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'customer' => 'Domain\\Monitoring\\Models\\Customer',
+          'request' => 'Illuminate\\Http\\Request',
+          'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+          'oa' => 'OpenApi\\Attributes',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
        'abstract' => false,
        'final' => true,
        'extends' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
@@ -7523,6 +7497,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7538,29 +7514,27 @@ return [
            'args' => 
           array (
             'schema' => '\'CustomerWithFacilitiesResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'customer\', ref: \'#/components/schemas/CustomerResource\'), new \\OpenApi\\Attributes\\Property(property: \'facilities\', type: \'array\', items: new \\OpenApi\\Attributes\\Items(ref: \'#/components/schemas/FacilityResource\')), new \\OpenApi\\Attributes\\Property(property: \'facilities_count\', type: \'integer\')]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', type: \'string\', format: \'uuid\'), new \\OpenApi\\Attributes\\Property(property: \'name\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'email\', type: \'string\', format: \'email\'), new \\OpenApi\\Attributes\\Property(property: \'phone\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'type\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'billing_address\', type: \'object\', properties: [new \\OpenApi\\Attributes\\Property(property: \'street\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'city\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'postal_code\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'country\', type: \'string\')]), new \\OpenApi\\Attributes\\Property(property: \'tax_number\', type: \'string\', nullable: true), new \\OpenApi\\Attributes\\Property(property: \'notes\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'status\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'is_active\', type: \'boolean\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'facilities\', description: \'Объекты, принадлежащие клиенту\', type: \'array\', items: new \\OpenApi\\Attributes\\Items(ref: \'#/components/schemas/FacilityResource\')), new \\OpenApi\\Attributes\\Property(property: \'facilities_count\', description: \'Количество объектов\', type: \'integer\', example: 3)]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\FacilityResource',
+       'name' => 'App\\Http\\Resources\\FacilityResource',
        'phpDoc' => 
       \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
          'phpDocString' => '/**
- * @property Facility|EloquentFacility $resource
+ * @property Facility $resource
  */',
-         'namespace' => 'App\\Application\\Http\\Resources',
+         'namespace' => 'App\\Http\\Resources',
          'uses' => 
         array (
-          'facility' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-          'facilitymapper' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper',
-          'eloquentfacility' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility',
           'datetimeinterface' => 'DateTimeInterface',
+          'facility' => 'Domain\\Monitoring\\Models\\Facility',
           'request' => 'Illuminate\\Http\\Request',
           'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
           'oa' => 'OpenApi\\Attributes',
@@ -7606,6 +7580,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7621,18 +7597,35 @@ return [
            'args' => 
           array (
             'schema' => '\'FacilityResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', type: \'string\', format: \'uuid\'), new \\OpenApi\\Attributes\\Property(property: \'name\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'address\', type: \'object\', properties: [new \\OpenApi\\Attributes\\Property(property: \'street\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'city\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'postal_code\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'country\', type: \'string\')]), new \\OpenApi\\Attributes\\Property(property: \'contact_person\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'contact_phone\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'type\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'area\', type: \'number\', format: \'float\'), new \\OpenApi\\Attributes\\Property(property: \'description\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'status\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'is_active\', type: \'boolean\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', type: \'string\', format: \'date-time\')]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', type: \'string\', format: \'uuid\'), new \\OpenApi\\Attributes\\Property(property: \'name\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'address\', properties: [new \\OpenApi\\Attributes\\Property(property: \'street\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'city\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'postal_code\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'country\', type: \'string\')], type: \'object\'), new \\OpenApi\\Attributes\\Property(property: \'contact_person\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'contact_phone\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'type\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'area\', type: \'number\', format: \'float\'), new \\OpenApi\\Attributes\\Property(property: \'description\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'status\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'is_active\', type: \'boolean\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', type: \'string\', format: \'date-time\')]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\FacilityWithGatewaysResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/FacilityWithGatewaysResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\FacilityWithGatewaysResource',
-       'phpDoc' => NULL,
+       'name' => 'App\\Http\\Resources\\FacilityWithGatewaysResource',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property array{facility: Facility, gateways: array, gateway_count: int} $resource
+ */',
+         'namespace' => 'App\\Http\\Resources',
+         'uses' => 
+        array (
+          'datetimeinterface' => 'DateTimeInterface',
+          'facility' => 'Domain\\Monitoring\\Models\\Facility',
+          'request' => 'Illuminate\\Http\\Request',
+          'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+          'oa' => 'OpenApi\\Attributes',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
        'abstract' => false,
        'final' => true,
        'extends' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
@@ -7670,6 +7663,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7685,26 +7680,26 @@ return [
            'args' => 
           array (
             'schema' => '\'FacilityWithGatewaysResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'facility\', ref: \'#/components/schemas/FacilityResource\'), new \\OpenApi\\Attributes\\Property(property: \'gateways\', type: \'array\', items: new \\OpenApi\\Attributes\\Items(ref: \'#/components/schemas/GatewayResource\')), new \\OpenApi\\Attributes\\Property(property: \'gateway_count\', type: \'integer\')]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', type: \'string\', format: \'uuid\'), new \\OpenApi\\Attributes\\Property(property: \'name\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'address\', properties: [new \\OpenApi\\Attributes\\Property(property: \'street\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'city\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'postal_code\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'country\', type: \'string\')], type: \'object\'), new \\OpenApi\\Attributes\\Property(property: \'contact_person\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'contact_phone\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'type\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'area\', type: \'number\', format: \'float\'), new \\OpenApi\\Attributes\\Property(property: \'description\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'status\', type: \'string\'), new \\OpenApi\\Attributes\\Property(property: \'is_active\', type: \'boolean\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', type: \'string\', format: \'date-time\'), new \\OpenApi\\Attributes\\Property(property: \'gateways\', description: \'Шлюзы, установленные на объекте\', type: \'array\', items: new \\OpenApi\\Attributes\\Items(ref: \'#/components/schemas/GatewayResource\')), new \\OpenApi\\Attributes\\Property(property: \'gateway_count\', description: \'Количество шлюзов\', type: \'integer\', example: 5)]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\GatewayResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/GatewayResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\GatewayResource',
+       'name' => 'App\\Http\\Resources\\GatewayResource',
        'phpDoc' => 
       \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
          'phpDocString' => '/**
  * @property Gateway $resource
  */',
-         'namespace' => 'App\\Application\\Http\\Resources',
+         'namespace' => 'App\\Http\\Resources',
          'uses' => 
         array (
-          'gateway' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
+          'gateway' => 'Domain\\Monitoring\\Models\\Gateway',
           'request' => 'Illuminate\\Http\\Request',
           'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
           'oa' => 'OpenApi\\Attributes',
@@ -7750,6 +7745,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7765,26 +7762,26 @@ return [
            'args' => 
           array (
             'schema' => '\'GatewayResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID шлюза\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Идентификатор оборудования\', type: \'string\', example: \'GW-001-ABC123\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название шлюза\', type: \'string\', example: \'Gateway Floor 1\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Координаты расположения\', type: \'object\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', example: 30.5234)]), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус шлюза\', type: \'string\', enum: [\'online\', \'offline\', \'maintenance\'], example: \'online\'), new \\OpenApi\\Attributes\\Property(property: \'is_online\', description: \'Онлайн статус\', type: \'boolean\', example: true), new \\OpenApi\\Attributes\\Property(property: \'last_seen_at\', description: \'Время последней активности\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T10:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', description: \'Дата обновления\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\')]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID шлюза\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Идентификатор оборудования\', type: \'string\', example: \'GW-001-ABC123\'), new \\OpenApi\\Attributes\\Property(property: \'facility_id\', description: \'UUID объекта\', type: \'string\', format: \'uuid\', example: \'019bac36-54b6-70dc-94c3-cea624a51791\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название шлюза\', type: \'string\', example: \'Gateway Floor 1\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Координаты расположения\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', example: 30.5234)], type: \'object\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус шлюза\', type: \'string\', enum: [\'online\', \'offline\', \'maintenance\'], example: \'online\'), new \\OpenApi\\Attributes\\Property(property: \'is_online\', description: \'Онлайн статус\', type: \'boolean\', example: true), new \\OpenApi\\Attributes\\Property(property: \'last_seen_at\', description: \'Время последней активности\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T10:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', description: \'Дата обновления\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\')]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapEventResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapEventResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\TrapEventResource',
+       'name' => 'App\\Http\\Resources\\TrapEventResource',
        'phpDoc' => 
       \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
          'phpDocString' => '/**
  * @property TrapEvent $resource
  */',
-         'namespace' => 'App\\Application\\Http\\Resources',
+         'namespace' => 'App\\Http\\Resources',
          'uses' => 
         array (
-          'trapevent' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
+          'trapevent' => 'Domain\\Monitoring\\Models\\TrapEvent',
           'request' => 'Illuminate\\Http\\Request',
           'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
           'oa' => 'OpenApi\\Attributes',
@@ -7830,6 +7827,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7845,26 +7844,98 @@ return [
            'args' => 
           array (
             'schema' => '\'TrapEventResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID события\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'trap_id\', description: \'UUID ловушки\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'caught_at\', description: \'Время срабатывания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи (%)\', type: \'integer\', minimum: 0, maximum: 100, example: 85), new \\OpenApi\\Attributes\\Property(property: \'rssi\', description: \'Мощность сигнала (dBm)\', type: \'integer\', minimum: -120, maximum: 0, example: -65), new \\OpenApi\\Attributes\\Property(property: \'signal_quality\', description: \'Качество сигнала\', type: \'string\', enum: [\'excellent\', \'good\', \'fair\', \'weak\'], example: \'good\'), new \\OpenApi\\Attributes\\Property(property: \'has_weak_signal\', description: \'Слабый сигнал\', type: \'boolean\', example: false), new \\OpenApi\\Attributes\\Property(property: \'metadata\', description: \'Дополнительные метаданные\', type: \'object\', example: [\'battery_level\' => 85, \'rssi\' => -65]), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания записи\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:01+00:00\')]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID события\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'trap_id\', description: \'UUID ловушки\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'caught_at\', description: \'Время срабатывания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи (%)\', type: \'integer\', minimum: 0, maximum: 100, example: 85), new \\OpenApi\\Attributes\\Property(property: \'rssi\', description: \'Мощность сигнала (dBm)\', type: \'integer\', minimum: -120, maximum: 0, example: -65), new \\OpenApi\\Attributes\\Property(property: \'signal_quality\', description: \'Качество сигнала\', type: \'string\', enum: [\'excellent\', \'good\', \'fair\', \'poor\', \'very_poor\'], example: \'good\'), new \\OpenApi\\Attributes\\Property(property: \'has_weak_signal\', description: \'Слабый сигнал\', type: \'boolean\', example: false), new \\OpenApi\\Attributes\\Property(property: \'metadata\', description: \'Дополнительные метаданные\', type: \'object\', example: [\'battery_level\' => 85, \'rssi\' => -65]), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания записи\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:01+00:00\')]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Http\\Resources\\TrapResource.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapPhotoResource.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Http\\Resources\\TrapResource',
+       'name' => 'App\\Http\\Resources\\TrapPhotoResource',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property TrapPhoto $resource
+ */',
+         'namespace' => 'App\\Http\\Resources',
+         'uses' => 
+        array (
+          'trapphoto' => 'Domain\\Monitoring\\Models\\TrapPhoto',
+          'request' => 'Illuminate\\Http\\Request',
+          'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => true,
+       'extends' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'toArray',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Http/Resources/TrapResource.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Resources\\TrapResource',
        'phpDoc' => 
       \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
          'phpDocString' => '/**
  * @property Trap $resource
  */',
-         'namespace' => 'App\\Application\\Http\\Resources',
+         'namespace' => 'App\\Http\\Resources',
          'uses' => 
         array (
-          'trap' => 'App\\Domain\\Monitoring\\Entities\\Trap',
+          'trap' => 'Domain\\Monitoring\\Models\\Trap',
           'request' => 'Illuminate\\Http\\Request',
           'jsonresource' => 'Illuminate\\Http\\Resources\\Json\\JsonResource',
           'oa' => 'OpenApi\\Attributes',
@@ -7910,6 +7981,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7925,17 +7998,605 @@ return [
            'args' => 
           array (
             'schema' => '\'TrapResource\'',
-            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID ловушки\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Идентификатор оборудования\', type: \'string\', example: \'TRAP-001-XYZ789\'), new \\OpenApi\\Attributes\\Property(property: \'gateway_id\', description: \'UUID шлюза\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название ловушки\', type: \'string\', example: \'Trap Kitchen Area\'), new \\OpenApi\\Attributes\\Property(property: \'type\', description: \'Тип ловушки\', type: \'string\', enum: [\'rat\', \'mouse\', \'insect\'], example: \'rat\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус ловушки\', type: \'string\', enum: [\'active\', \'inactive\', \'maintenance\', \'faulty\'], example: \'active\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Координаты расположения\', type: \'object\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', example: 30.5234)]), new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи (%)\', type: \'integer\', minimum: 0, maximum: 100, example: 85), new \\OpenApi\\Attributes\\Property(property: \'is_low_battery\', description: \'Низкий заряд батареи\', type: \'boolean\', example: false), new \\OpenApi\\Attributes\\Property(property: \'is_operational\', description: \'Операционный статус\', type: \'boolean\', example: true), new \\OpenApi\\Attributes\\Property(property: \'total_catches\', description: \'Общее количество срабатываний\', type: \'integer\', minimum: 0, example: 42), new \\OpenApi\\Attributes\\Property(property: \'last_event_at\', description: \'Время последнего события\', type: \'string\', format: \'date-time\', nullable: true, example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T10:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', description: \'Дата обновления\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'deleted_at\', description: \'Дата удаления\', type: \'string\', format: \'date-time\', nullable: true, example: null)]',
+            'properties' => '[new \\OpenApi\\Attributes\\Property(property: \'id\', description: \'UUID ловушки\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'hardware_id\', description: \'Идентификатор оборудования\', type: \'string\', example: \'TRAP-001-XYZ789\'), new \\OpenApi\\Attributes\\Property(property: \'gateway_id\', description: \'UUID шлюза\', type: \'string\', format: \'uuid\', example: \'9d4e1c45-6b2a-4f8e-9c7d-3a1b5e8f4d2c\'), new \\OpenApi\\Attributes\\Property(property: \'name\', description: \'Название ловушки\', type: \'string\', example: \'Trap Kitchen Area\'), new \\OpenApi\\Attributes\\Property(property: \'type\', description: \'Тип ловушки\', type: \'string\', enum: [\'rat\', \'mouse\', \'insect\'], example: \'rat\'), new \\OpenApi\\Attributes\\Property(property: \'status\', description: \'Статус ловушки\', type: \'string\', enum: [\'active\', \'inactive\', \'maintenance\', \'faulty\'], example: \'active\'), new \\OpenApi\\Attributes\\Property(property: \'location\', description: \'Координаты расположения\', properties: [new \\OpenApi\\Attributes\\Property(property: \'latitude\', type: \'number\', format: \'float\', example: 50.4501), new \\OpenApi\\Attributes\\Property(property: \'longitude\', type: \'number\', format: \'float\', example: 30.5234)], type: \'object\'), new \\OpenApi\\Attributes\\Property(property: \'battery_level\', description: \'Уровень заряда батареи (%)\', type: \'integer\', minimum: 0, maximum: 100, example: 85), new \\OpenApi\\Attributes\\Property(property: \'is_low_battery\', description: \'Низкий заряд батареи\', type: \'boolean\', example: false), new \\OpenApi\\Attributes\\Property(property: \'is_operational\', description: \'Операционный статус\', type: \'boolean\', example: true), new \\OpenApi\\Attributes\\Property(property: \'total_catches\', description: \'Общее количество срабатываний\', type: \'integer\', minimum: 0, example: 42), new \\OpenApi\\Attributes\\Property(property: \'last_event_at\', description: \'Время последнего события\', type: \'string\', format: \'date-time\', nullable: true, example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'created_at\', description: \'Дата создания\', type: \'string\', format: \'date-time\', example: \'2024-01-01T10:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'updated_at\', description: \'Дата обновления\', type: \'string\', format: \'date-time\', example: \'2024-01-01T12:00:00+00:00\'), new \\OpenApi\\Attributes\\Property(property: \'deleted_at\', description: \'Дата удаления\', type: \'string\', format: \'date-time\', nullable: true, example: null)]',
           ),
         )),
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetCustomerQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/CheckBatteryLevel.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\Queries\\GetCustomerQuery',
+       'name' => 'App\\Listeners\\CheckBatteryLevel',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'queue',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The name of the queue the job should be sent to.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'string',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of times the job may be attempted.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'backoff',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of seconds to wait before retrying the job.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'event',
+               'type' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendLowBatteryNotification.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Listeners\\SendLowBatteryNotification',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'queue',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The name of the queue the job should be sent to.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'string',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of times the job may be attempted.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'backoff',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of seconds to wait before retrying the job.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'lowbatterydetected' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'event',
+               'type' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Listeners/SendTrapTriggeredNotification.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Listeners\\SendTrapTriggeredNotification',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'queue',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The name of the queue the job should be sent to.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'string',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of times the job may be attempted.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'backoff',
+          ),
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The number of seconds to wait before retrying the job.
+     */',
+             'namespace' => 'App\\Listeners',
+             'uses' => 
+            array (
+              'traptriggered' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'event',
+               'type' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetCustomerQuery.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Monitoring\\Queries\\GetCustomerQuery',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -7974,6 +8635,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -7986,11 +8649,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\GetFacilityQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/GetFacilityQuery.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\Queries\\GetFacilityQuery',
+       'name' => 'App\\Monitoring\\Queries\\GetFacilityQuery',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8029,6 +8692,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8041,11 +8706,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListCustomersQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListCustomersQuery.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\Queries\\ListCustomersQuery',
+       'name' => 'App\\Monitoring\\Queries\\ListCustomersQuery',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8071,30 +8736,34 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'array',
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Collection',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => '?App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+               'type' => '?Domain\\Monitoring\\Enums\\CustomerStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => '?App\\Domain\\Monitoring\\Enums\\CustomerType',
+               'type' => '?Domain\\Monitoring\\Enums\\CustomerType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8107,11 +8776,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\Queries\\ListFacilitiesQuery.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/Queries/ListFacilitiesQuery.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\Queries\\ListFacilitiesQuery',
+       'name' => 'App\\Monitoring\\Queries\\ListFacilitiesQuery',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8137,30 +8806,34 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'array',
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Collection',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'status',
-               'type' => '?App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+               'type' => '?Domain\\Monitoring\\Enums\\FacilityStatus',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'type',
-               'type' => '?App\\Domain\\Monitoring\\Enums\\FacilityType',
+               'type' => '?Domain\\Monitoring\\Enums\\FacilityType',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8173,11 +8846,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/CreateCustomerUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\CreateCustomerUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Customers\\CreateCustomerUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8195,35 +8868,6 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customerRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
@@ -8232,19 +8876,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Customer',
+           'returnType' => 'Domain\\Monitoring\\Models\\Customer',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\CreateCustomerDTO',
+               'type' => 'App\\DTOs\\CreateCustomerDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8257,95 +8903,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/DeleteCustomerUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\CreateFacilityUseCase',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facilityRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'execute',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\CreateFacilityDTO',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\DeleteCustomerUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Customers\\DeleteCustomerUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8384,6 +8946,8 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8396,11 +8960,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Customers/UpdateCustomerUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\DeleteFacilityUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Customers\\UpdateCustomerUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8418,35 +8982,6 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facilityRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
@@ -8455,103 +8990,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\UpdateCustomerUseCase',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customerRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'execute',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Customer',
+           'returnType' => 'Domain\\Monitoring\\Models\\Customer',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\UpdateCustomerDTO',
+               'type' => 'App\\DTOs\\UpdateCustomerDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8564,11 +9017,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/CreateFacilityUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\Monitoring\\UseCases\\UpdateFacilityUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Facilities\\CreateFacilityUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8585,35 +9038,6 @@ return [
        'statements' => 
       array (
         0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facilityRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
@@ -8623,19 +9047,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Facility',
+           'returnType' => 'Domain\\Monitoring\\Models\\Facility',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\UpdateFacilityDTO',
+               'type' => 'App\\DTOs\\CreateFacilityDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8648,11 +9074,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateGatewayUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/DeleteFacilityUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\UseCases\\CreateGatewayUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Facilities\\DeleteFacilityUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8669,35 +9095,6 @@ return [
        'statements' => 
       array (
         0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
@@ -8707,19 +9104,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
+           'returnType' => 'void',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\CreateGatewayDTO',
+               'name' => 'id',
+               'type' => 'string',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8732,11 +9131,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\CreateTrapUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Facilities/UpdateFacilityUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\UseCases\\CreateTrapUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Facilities\\UpdateFacilityUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8753,46 +9152,6 @@ return [
        'statements' => 
       array (
         0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
@@ -8802,19 +9161,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Trap',
+           'returnType' => 'Domain\\Monitoring\\Models\\Facility',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\CreateTrapDTO',
+               'type' => 'App\\DTOs\\UpdateFacilityDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8827,11 +9188,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Application\\UseCases\\RegisterTrapEventUseCase.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Gateways/CreateGatewayUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Application\\UseCases\\RegisterTrapEventUseCase',
+       'name' => 'App\\Monitoring\\UseCases\\Gateways\\CreateGatewayUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8848,46 +9209,6 @@ return [
        'statements' => 
       array (
         0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapEventRepository',
-               'type' => 'App\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'execute',
            'phpDoc' => NULL,
@@ -8897,19 +9218,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
+           'returnType' => 'Domain\\Monitoring\\Models\\Gateway',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'dto',
-               'type' => 'App\\Application\\DTOs\\TrapEventDTO',
+               'type' => 'App\\DTOs\\CreateGatewayDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -8922,11 +9245,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Customer.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/CreateTrapUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Entities\\Customer',
+       'name' => 'App\\Monitoring\\UseCases\\Traps\\CreateTrapUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -8944,620 +9267,30 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'create',
+           'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => true,
-           'returnType' => 'self',
+           'static' => false,
+           'returnType' => 'Domain\\Monitoring\\Models\\Trap',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
+               'name' => 'dto',
+               'type' => 'App\\DTOs\\CreateTrapDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'email',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'phone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'billingAddress',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'taxNumber',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'notes',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromPrimitives',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'email',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'phone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'billingAddress',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'taxNumber',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'notes',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            8 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            9 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createdAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            10 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'updatedAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            11 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'deletedAt',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'activate',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'deactivate',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'update',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'email',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'phone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'billingAddress',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'taxNumber',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'notes',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isActive',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'id',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'name',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'email',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'phone',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        10 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'type',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        11 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'billingAddress',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        12 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'taxNumber',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        13 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'notes',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        14 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'status',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        15 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'createdAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        16 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updatedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        17 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'deletedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?DateTimeImmutable',
-           'parameters' => 
-          array (
           ),
            'attributes' => 
           array (
@@ -9569,11 +9302,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Facility.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/DeleteTrapUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Entities\\Facility',
+       'name' => 'App\\Monitoring\\UseCases\\Traps\\DeleteTrapUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -9591,15 +9324,15 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'create',
+           'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => true,
-           'returnType' => 'self',
+           'static' => false,
+           'returnType' => 'void',
            'parameters' => 
           array (
             0 => 
@@ -9612,639 +9345,9 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'address',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPerson',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPhone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'area',
-               'type' => 'float',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'description',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-            8 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customerId',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromPrimitives',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'address',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPerson',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPhone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'area',
-               'type' => 'float',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'description',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            8 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            9 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createdAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            10 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'updatedAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            11 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'deletedAt',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-            12 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customerId',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'activate',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'deactivate',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'update',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'address',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPerson',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'contactPhone',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'area',
-               'type' => 'float',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'description',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isActive',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'id',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'name',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'address',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'contactPerson',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        10 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'contactPhone',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        11 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'type',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        12 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'area',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'float',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        13 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'description',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        14 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'status',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        15 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'createdAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        16 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updatedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        17 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'deletedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        18 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'customerId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?string',
-           'parameters' => 
-          array (
           ),
            'attributes' => 
           array (
@@ -10256,11 +9359,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Gateway.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/RegisterTrapEventUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
+       'name' => 'App\\Monitoring\\UseCases\\Traps\\RegisterTrapEventUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -10278,496 +9381,30 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'create',
+           'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => true,
-           'returnType' => 'self',
+           'static' => false,
+           'returnType' => 'Domain\\Monitoring\\Models\\TrapEvent',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
+               'name' => 'dto',
+               'type' => 'App\\DTOs\\TrapEventDTO',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'apiKey',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'location',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facilityId',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromPrimitives',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'apiKey',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'location',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'lastSeenAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createdAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            8 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'updatedAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            9 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facilityId',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'validateSignature',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'payload',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'signature',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updateLastSeen',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updateStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isOnline',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'id',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'hardwareId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'apiKey',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'name',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        10 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'location',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        11 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'status',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        12 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'lastSeenAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        13 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'createdAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        14 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updatedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        15 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'facilityId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?string',
-           'parameters' => 
-          array (
           ),
            'attributes' => 
           array (
@@ -10779,11 +9416,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\Trap.php' => 
+  '/home/nick/pest-control.pro/backend/src/Application/Monitoring/UseCases/Traps/UploadTrapPhotoUseCase.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Entities\\Trap',
+       'name' => 'App\\Monitoring\\UseCases\\Traps\\UploadTrapPhotoUseCase',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -10801,686 +9438,18 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'create',
+           'name' => 'execute',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => true,
-           'returnType' => 'self',
+           'static' => false,
+           'returnType' => 'Domain\\Monitoring\\Models\\TrapPhoto',
            'parameters' => 
           array (
             0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'location',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromPrimitives',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'name',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'location',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            7 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'batteryLevel',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            8 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'totalCatches',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            9 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'lastEventAt',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            10 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createdAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            11 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'updatedAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            12 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'deletedAt',
-               'type' => '?string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'trigger',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'at',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'batteryLevel',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updateStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updateBatteryLevel',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'batteryLevel',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isLowBattery',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isOperational',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'markAsDeleted',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'id',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'hardwareId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        10 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'gatewayId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        11 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'name',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        12 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'type',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        13 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'status',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        14 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'location',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        15 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'batteryLevel',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        16 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'totalCatches',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'int',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        17 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'lastEventAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        18 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'createdAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        19 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'updatedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        20 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'deletedAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Entities\\TrapEvent.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'create',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'trapId',
                'type' => 'string',
@@ -11490,83 +9459,12 @@ return [
                'attributes' => 
               array (
               ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'caughtAt',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'batteryLevel',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'signalStrength',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'metadata',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromPrimitives',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
+               'name' => 'imageData',
                'type' => 'string',
                'byRef' => false,
                'variadic' => false,
@@ -11574,206 +9472,22 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
             2 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'caughtAt',
-               'type' => 'string',
+               'name' => 'capturedAt',
+               'type' => 'DateTimeInterface',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
-            3 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'batteryLevel',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            4 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'rssi',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            5 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'metadata',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            6 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'createdAt',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'hasWeakSignal',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'id',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'trapId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'caughtAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'batteryLevel',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'signalStrength',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'metadata',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'createdAt',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'DateTimeImmutable',
-           'parameters' => 
-          array (
           ),
            'attributes' => 
           array (
@@ -11785,11 +9499,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerStatus.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
+       'name' => 'Domain\\Monitoring\\Enums\\CustomerStatus',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -11851,11 +9565,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\CustomerType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/CustomerType.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
+       'name' => 'Domain\\Monitoring\\Enums\\CustomerType',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -11899,11 +9613,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityStatus.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
+       'name' => 'Domain\\Monitoring\\Enums\\FacilityStatus',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -11965,11 +9679,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\FacilityType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/FacilityType.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
+       'name' => 'Domain\\Monitoring\\Enums\\FacilityType',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -12031,11 +9745,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\GatewayStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/GatewayStatus.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
+       'name' => 'Domain\\Monitoring\\Enums\\GatewayStatus',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -12109,11 +9823,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapStatus.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapStatus.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
+       'name' => 'Domain\\Monitoring\\Enums\\TrapStatus',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -12193,11 +9907,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Enums\\TrapType.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Enums/TrapType.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
+       'name' => 'Domain\\Monitoring\\Enums\\TrapType',
        'scalarType' => 'string',
        'phpDoc' => NULL,
        'implements' => 
@@ -12247,20 +9961,32 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/LowBatteryDetected.php' => 
   array (
     0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface',
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\Events\\LowBatteryDetected',
        'phpDoc' => NULL,
-       'extends' => 
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Foundation\\Events\\Dispatchable',
+        1 => 'Illuminate\\Broadcasting\\InteractsWithSockets',
+        2 => 'Illuminate\\Queue\\SerializesModels',
+      ),
+       'traitUseAdaptations' => 
       array (
       ),
        'statements' => 
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
+           'name' => '__construct',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -12268,724 +9994,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customer',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Customer',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => 
-          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
-             'phpDocString' => '/**
-     * @return array<Customer>
-     */',
-             'namespace' => 'App\\Domain\\Monitoring\\Repositories',
-             'uses' => 
-            array (
-              'customer' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-              'customerstatus' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-              'customertype' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-            ),
-             'constUses' => 
-            array (
-            ),
-          )),
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => 
-          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
-             'phpDocString' => '/**
-     * @return array<Customer>
-     */',
-             'namespace' => 'App\\Domain\\Monitoring\\Repositories',
-             'uses' => 
-            array (
-              'customer' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-              'customerstatus' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-              'customertype' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-            ),
-             'constUses' => 
-            array (
-            ),
-          )),
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => 
-          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
-             'phpDocString' => '/**
-     * @return array<Customer>
-     */',
-             'namespace' => 'App\\Domain\\Monitoring\\Repositories',
-             'uses' => 
-            array (
-              'customer' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-              'customerstatus' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-              'customertype' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-            ),
-             'constUses' => 
-            array (
-            ),
-          )),
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface',
-       'phpDoc' => NULL,
-       'extends' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facility',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Facility',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
-       'phpDoc' => NULL,
-       'extends' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gateway',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByHardwareId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByApiKey',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'apiKey',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface',
-       'phpDoc' => NULL,
-       'extends' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'event',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\TrapEvent',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByTrapId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
+           'returnType' => NULL,
            'parameters' => 
           array (
             0 => 
@@ -12998,39 +10007,12 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             1 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'limit',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByDateRange',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
+               'name' => 'trapName',
                'type' => 'string',
                'byRef' => false,
                'variadic' => false,
@@ -13038,225 +10020,10 @@ return [
                'attributes' => 
               array (
               ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'from',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'to',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findRecent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'limit',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'countByTrapId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'int',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface',
-       'phpDoc' => NULL,
-       'extends' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trap',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Trap',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Trap',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByHardwareId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Trap',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByGatewayId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'gatewayId',
                'type' => 'string',
@@ -13266,236 +10033,73 @@ return [
                'attributes' => 
               array (
               ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findLowBattery',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'threshold',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        9 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Address.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\ValueObjects\\Address',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'street',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'city',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'postalCode',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
             3 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'country',
+               'name' => 'batteryLevel',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Events/TrapTriggered.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\Events\\TrapTriggered',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Broadcasting\\ShouldBroadcast',
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Foundation\\Events\\Dispatchable',
+        1 => 'Illuminate\\Broadcasting\\InteractsWithSockets',
+        2 => 'Illuminate\\Queue\\SerializesModels',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trapId',
                'type' => 'string',
                'byRef' => false,
                'variadic' => false,
@@ -13503,6 +10107,99 @@ return [
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trapEventId',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trapName',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            3 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'gatewayId',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            4 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'batteryLevel',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            5 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'totalCatches',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            6 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'caughtAt',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+            7 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trapEvent',
+               'type' => '?Domain\\Monitoring\\Models\\TrapEvent',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
             )),
           ),
            'attributes' => 
@@ -13511,7 +10208,7 @@ return [
         )),
         1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'street',
+           'name' => 'broadcastOn',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -13519,7 +10216,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'string',
+           'returnType' => 'Illuminate\\Broadcasting\\Channel',
            'parameters' => 
           array (
           ),
@@ -13529,7 +10226,7 @@ return [
         )),
         2 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'city',
+           'name' => 'broadcastAs',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -13547,43 +10244,7 @@ return [
         )),
         3 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'postalCode',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'country',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toArray',
+           'name' => 'broadcastWith',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -13599,1037 +10260,17 @@ return [
           array (
           ),
         )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromArray',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'data',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fullAddress',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        8 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'equals',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'other',
-               'type' => 'self',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
       ),
        'attributes' => 
       array (
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\BatteryLevel.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Customer.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\ValueObjects\\BatteryLevel',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'value',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'value',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'int',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isLow',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isCritical',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\HardwareId.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'value',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'value',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'equals',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'other',
-               'type' => 'App\\Domain\\Monitoring\\ValueObjects\\HardwareId',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\Location.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\ValueObjects\\Location',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'latitude',
-               'type' => 'float',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'longitude',
-               'type' => 'float',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'latitude',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'float',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'longitude',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'float',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toArray',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'fromArray',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'self',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'data',
-               'type' => 'array',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Domain\\Monitoring\\ValueObjects\\SignalStrength.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Domain\\Monitoring\\ValueObjects\\SignalStrength',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => '__construct',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => NULL,
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'rssi',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'rssi',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'int',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'isWeak',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'bool',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'quality',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\CustomerMapper',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toDomain',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toEloquent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customer',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Customer',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => '?App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\FacilityMapper',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toDomain',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toEloquent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facility',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => '?App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\GatewayMapper',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toDomain',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toEloquent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gateway',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => '?App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapEventMapper',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toDomain',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toEloquent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'event',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => '?App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Mappers\\TrapMapper',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toDomain',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Domain\\Monitoring\\Entities\\Trap',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'toEloquent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trap',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Trap',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'eloquent',
-               'type' => '?App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentCustomer',
+       'name' => 'Domain\\Monitoring\\Models\\Customer',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -14742,6 +10383,60 @@ return [
           ),
         )),
         4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'activate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'deactivate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isActive',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'facilities',
            'phpDoc' => NULL,
@@ -14765,11 +10460,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Facility.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentFacility',
+       'name' => 'Domain\\Monitoring\\Models\\Facility',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -14789,6 +10484,31 @@ return [
        'statements' => 
       array (
         0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'id',
+          ),
+           'phpDoc' => NULL,
+           'type' => 'mixed',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
            'names' => 
           array (
@@ -14813,7 +10533,7 @@ return [
           array (
           ),
         )),
-        1 => 
+        2 => 
         \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
            'names' => 
           array (
@@ -14838,7 +10558,7 @@ return [
           array (
           ),
         )),
-        2 => 
+        3 => 
         \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
            'names' => 
           array (
@@ -14863,7 +10583,7 @@ return [
           array (
           ),
         )),
-        3 => 
+        4 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'newUniqueId',
            'phpDoc' => NULL,
@@ -14881,7 +10601,61 @@ return [
           array (
           ),
         )),
-        4 => 
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'activate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'deactivate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isActive',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'gateways',
            'phpDoc' => NULL,
@@ -14899,7 +10673,7 @@ return [
           array (
           ),
         )),
-        5 => 
+        9 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'customer',
            'phpDoc' => NULL,
@@ -14923,11 +10697,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Gateway.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentGateway',
+       'name' => 'Domain\\Monitoring\\Models\\Gateway',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -15065,6 +10839,86 @@ return [
         )),
         5 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'validateSignature',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'payload',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'signature',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'updateLastSeen',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isOnline',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'traps',
            'phpDoc' => NULL,
            'byRef' => false,
@@ -15081,7 +10935,7 @@ return [
           array (
           ),
         )),
-        6 => 
+        9 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'facility',
            'phpDoc' => NULL,
@@ -15099,35 +10953,17 @@ return [
           array (
           ),
         )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'newFactory',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => false,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => true,
-           'returnType' => 'Illuminate\\Database\\Eloquent\\Factories\\Factory',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
       ),
        'attributes' => 
       array (
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/Trap.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrap',
+       'name' => 'Domain\\Monitoring\\Models\\Trap',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -15241,6 +11077,86 @@ return [
         )),
         4 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'trigger',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'at',
+               'type' => 'DateTimeInterface',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'batteryLevel',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isLowBattery',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isOperational',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'gateway',
            'phpDoc' => NULL,
            'byRef' => false,
@@ -15257,7 +11173,7 @@ return [
           array (
           ),
         )),
-        5 => 
+        8 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'events',
            'phpDoc' => NULL,
@@ -15275,17 +11191,192 @@ return [
           array (
           ),
         )),
-        6 => 
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapEvent.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\Models\\TrapEvent',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+        1 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'table',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedClassConstantsNode::__set_state(array(
+           'constants' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedClassConstantNode::__set_state(array(
+               'name' => 'UPDATED_AT',
+               'value' => 'null',
+               'attributes' => 
+              array (
+              ),
+            )),
+          ),
+           'public' => true,
+           'private' => false,
+           'final' => false,
+           'phpDoc' => NULL,
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'casts',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        4 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'newFactory',
+           'name' => 'newUniqueId',
            'phpDoc' => NULL,
            'byRef' => false,
-           'public' => false,
+           'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => true,
-           'returnType' => 'Illuminate\\Database\\Eloquent\\Factories\\Factory',
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'hasWeakSignal',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'signalQuality',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'trap',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
            'parameters' => 
           array (
           ),
@@ -15299,11 +11390,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/Models/TrapPhoto.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Models\\EloquentTrapEvent',
+       'name' => 'Domain\\Monitoring\\Models\\TrapPhoto',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -15313,8 +11404,7 @@ return [
       ),
        'usedTraits' => 
       array (
-        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-        1 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
+        0 => 'Illuminate\\Database\\Eloquent\\Concerns\\HasUuids',
       ),
        'traitUseAdaptations' => 
       array (
@@ -15456,18 +11546,17 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Address.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentCustomerRepository',
+       'name' => 'Domain\\Monitoring\\ValueObjects\\Address',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
        'extends' => NULL,
        'implements' => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Repositories\\CustomerRepositoryInterface',
       ),
        'usedTraits' => 
       array (
@@ -15479,7 +11568,7 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
+           'name' => '__construct',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -15487,19 +11576,60 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'void',
+           'returnType' => NULL,
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'customer',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Customer',
+               'name' => 'street',
+               'type' => 'string',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'city',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'postalCode',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+            3 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'country',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
           ),
            'attributes' => 
@@ -15508,141 +11638,7 @@ return [
         )),
         1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Customer',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\CustomerType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
+           'name' => 'street',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -15658,199 +11654,9 @@ return [
           array (
           ),
         )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentFacilityRepository',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Repositories\\FacilityRepositoryInterface',
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'facility',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Facility',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Facility',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
         2 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\FacilityType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
+           'name' => 'city',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -15866,123 +11672,9 @@ return [
           array (
           ),
         )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentGatewayRepository',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Repositories\\GatewayRepositoryInterface',
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gateway',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Gateway',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByHardwareId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
         3 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByApiKey',
+           'name' => 'postalCode',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -15990,20 +11682,9 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Gateway',
+           'returnType' => 'string',
            'parameters' => 
           array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'apiKey',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
           ),
            'attributes' => 
           array (
@@ -16011,7 +11692,7 @@ return [
         )),
         4 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
+           'name' => 'country',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16019,7 +11700,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'array',
+           'returnType' => 'string',
            'parameters' => 
           array (
           ),
@@ -16029,7 +11710,7 @@ return [
         )),
         5 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
+           'name' => 'toArray',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16040,17 +11721,6 @@ return [
            'returnType' => 'array',
            'parameters' => 
           array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\GatewayStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
           ),
            'attributes' => 
           array (
@@ -16058,27 +11728,29 @@ return [
         )),
         6 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
+           'name' => 'fromArray',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
            'private' => false,
            'abstract' => false,
            'final' => false,
-           'static' => false,
-           'returnType' => 'void',
+           'static' => true,
+           'returnType' => 'self',
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
+               'name' => 'data',
+               'type' => 'array',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 0,
             )),
           ),
            'attributes' => 
@@ -16087,7 +11759,7 @@ return [
         )),
         7 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
+           'name' => 'fullAddress',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16103,24 +11775,54 @@ return [
           array (
           ),
         )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'equals',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'other',
+               'type' => 'self',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
       ),
        'attributes' => 
       array (
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/BatteryLevel.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapEventRepository',
+       'name' => 'Domain\\Monitoring\\ValueObjects\\BatteryLevel',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
        'extends' => NULL,
        'implements' => 
       array (
-        0 => 'App\\Domain\\Monitoring\\Repositories\\TrapEventRepositoryInterface',
       ),
        'usedTraits' => 
       array (
@@ -16132,7 +11834,7 @@ return [
       array (
         0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
+           'name' => '__construct',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16140,19 +11842,21 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'void',
+           'returnType' => NULL,
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'event',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\TrapEvent',
+               'name' => 'value',
+               'type' => 'int',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
           ),
            'attributes' => 
@@ -16161,156 +11865,7 @@ return [
         )),
         1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\TrapEvent',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        2 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByTrapId',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'limit',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        3 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByDateRange',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            1 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'from',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-            2 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'to',
-               'type' => 'DateTimeImmutable',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findRecent',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'limit',
-               'type' => 'int',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => true,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        5 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'countByTrapId',
+           'name' => 'value',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16321,120 +11876,6 @@ return [
            'returnType' => 'int',
            'parameters' => 
           array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trapId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'string',
-           'parameters' => 
-          array (
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-      ),
-       'attributes' => 
-      array (
-      ),
-    )),
-  ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository.php' => 
-  array (
-    0 => 
-    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Persistence\\Eloquent\\Repositories\\EloquentTrapRepository',
-       'phpDoc' => NULL,
-       'abstract' => false,
-       'final' => true,
-       'extends' => NULL,
-       'implements' => 
-      array (
-        0 => 'App\\Domain\\Monitoring\\Repositories\\TrapRepositoryInterface',
-      ),
-       'usedTraits' => 
-      array (
-      ),
-       'traitUseAdaptations' => 
-      array (
-      ),
-       'statements' => 
-      array (
-        0 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'save',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'void',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'trap',
-               'type' => 'App\\Domain\\Monitoring\\Entities\\Trap',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        1 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findById',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Trap',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
           ),
            'attributes' => 
           array (
@@ -16442,7 +11883,7 @@ return [
         )),
         2 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByHardwareId',
+           'name' => 'isLow',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16450,20 +11891,9 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => '?App\\Domain\\Monitoring\\Entities\\Trap',
+           'returnType' => 'bool',
            'parameters' => 
           array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'hardwareId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
           ),
            'attributes' => 
           array (
@@ -16471,7 +11901,7 @@ return [
         )),
         3 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByGatewayId',
+           'name' => 'isCritical',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16479,36 +11909,7 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'gatewayId',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        4 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findAll',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
+           'returnType' => 'bool',
            'parameters' => 
           array (
           ),
@@ -16516,9 +11917,35 @@ return [
           array (
           ),
         )),
-        5 => 
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/FacilityId.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\ValueObjects\\FacilityId',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByStatus',
+           'name' => '__construct',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16526,86 +11953,30 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'array',
+           'returnType' => NULL,
            'parameters' => 
           array (
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'status',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapStatus',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        6 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findByType',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'type',
-               'type' => 'App\\Domain\\Monitoring\\Enums\\TrapType',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
-          ),
-           'attributes' => 
-          array (
-          ),
-        )),
-        7 => 
-        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'findLowBattery',
-           'phpDoc' => NULL,
-           'byRef' => false,
-           'public' => true,
-           'private' => false,
-           'abstract' => false,
-           'final' => false,
-           'static' => false,
-           'returnType' => 'array',
-           'parameters' => 
-          array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'threshold',
-               'type' => 'int',
+               'name' => 'value',
+               'type' => '?string',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
                'attributes' => 
               array (
               ),
+               'phpDoc' => NULL,
+               'flags' => 4,
             )),
           ),
            'attributes' => 
           array (
           ),
         )),
-        8 => 
+        1 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'delete',
+           'name' => 'value',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16613,28 +11984,17 @@ return [
            'abstract' => false,
            'final' => false,
            'static' => false,
-           'returnType' => 'void',
+           'returnType' => '?string',
            'parameters' => 
           array (
-            0 => 
-            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
-               'name' => 'id',
-               'type' => 'string',
-               'byRef' => false,
-               'variadic' => false,
-               'hasDefault' => false,
-               'attributes' => 
-              array (
-              ),
-            )),
           ),
            'attributes' => 
           array (
           ),
         )),
-        9 => 
+        2 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
-           'name' => 'nextIdentity',
+           'name' => '__toString',
            'phpDoc' => NULL,
            'byRef' => false,
            'public' => true,
@@ -16656,11 +12016,383 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\AppServiceProvider.php' => 
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/HardwareId.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Providers\\AppServiceProvider',
+       'name' => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'value',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'value',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'equals',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'other',
+               'type' => 'Domain\\Monitoring\\ValueObjects\\HardwareId',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/Location.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\ValueObjects\\Location',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'latitude',
+               'type' => 'float',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'longitude',
+               'type' => 'float',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'latitude',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'float',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'longitude',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'float',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'toArray',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'fromArray',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => true,
+           'returnType' => 'self',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'data',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Domain/Monitoring/ValueObjects/SignalStrength.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Domain\\Monitoring\\ValueObjects\\SignalStrength',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => true,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'rssi',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 4,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'rssi',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'int',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isWeak',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'quality',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/AppServiceProvider.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'Infrastructure\\Providers\\AppServiceProvider',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -16718,11 +12450,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\DomainServiceProvider.php' => 
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/DomainServiceProvider.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Providers\\DomainServiceProvider',
+       'name' => 'Infrastructure\\Providers\\DomainServiceProvider',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
@@ -16780,11 +12512,11 @@ return [
       ),
     )),
   ),
-  'D:\\Projects\\pest-contol\\src\\Infrastructure\\Providers\\EventServiceProvider.php' => 
+  '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php' => 
   array (
     0 => 
     \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
-       'name' => 'App\\Infrastructure\\Providers\\EventServiceProvider',
+       'name' => 'Infrastructure\\Providers\\EventServiceProvider',
        'phpDoc' => NULL,
        'abstract' => false,
        'final' => true,
