@@ -37,7 +37,7 @@ test('it creates a trap successfully', function () {
         status: TrapStatus::ACTIVE,
     );
 
-    $trap = (new CreateTrapUseCase())->execute($dto);
+    $trap = new CreateTrapUseCase()->execute($dto);
 
     expect($trap)->toBeInstanceOf(Trap::class)
         ->and($trap->hardware_id)->toBe('TRAP001')
@@ -51,16 +51,17 @@ test('it creates a trap successfully', function () {
 });
 
 test('it throws exception when gateway not found', function () {
+    $nonExistentUuid = (string) Str::uuid();
     $dto = new CreateTrapDTO(
         hardwareId: 'TRAP001',
-        gatewayId: 'non-existent-gateway-id',
+        gatewayId: $nonExistentUuid,
         name: 'Test Trap',
         type: TrapType::RAT,
         location: ['latitude' => 40.7128, 'longitude' => -74.0060],
         status: TrapStatus::ACTIVE,
     );
 
-    expect(fn () => (new CreateTrapUseCase())->execute($dto))
+    expect(fn () => new CreateTrapUseCase()->execute($dto))
         ->toThrow(DomainException::class, 'Gateway not found');
 });
 

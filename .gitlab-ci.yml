@@ -1,16 +1,48 @@
 stages:
   - lint
+  - test
+
+# Шаблон для PHP задач, чтобы не дублировать установку
+.php-cache:
+  image: php:8.4-alpine
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}-composer
+    paths:
+      - backend/vendor/
+  before_script:
+    - cd backend
+    - apk add --no-cache linux-headers icu-dev libpq-dev
+    - docker-php-ext-install sockets pdo_pgsql
+    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+    - composer install --no-interaction --prefer-dist
 
 lint-php:
   stage: lint
-  image: php:8.3-alpine
-  before_script:
-  - cd backend
-  - apk add --no-cache linux-headers
-  - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-  - docker-php-ext-install sockets
-  - composer install --no-interaction --prefer-dist
+  extends: .php-cache
   script:
     - ./vendor/bin/pint --test
   only:
     - merge_requests
+
+test-php:
+  stage: test
+  extends: .php-cache
+  services:
+    - postgres:15-alpine
+  variables:
+    # Переменные для подключения к временной базе в CI
+    POSTGRES_DB: pcp_test
+    POSTGRES_USER: runner
+    POSTGRES_PASSWORD: password
+    DB_CONNECTION: pgsql
+    DB_HOST: postgres # Имя сервиса выше
+    DB_PORT: 5432
+    DB_DATABASE: pcp_test
+    DB_USERNAME: runner
+    DB_PASSWORD: password
+    APP_ENV: testing
+  script:
+    - php artisan test --parallel
+  only:
+    - merge_requests
+    - main

@@ -26,7 +26,7 @@ use OpenApi\Attributes as OA;
             description: 'Координаты расположения',
             properties: [
                 new OA\Property(property: 'latitude', type: 'number', format: 'float', example: 50.4501),
-                new OA\Property(property: 'longitude', type: 'number', format: 'float', example: 30.5234)
+                new OA\Property(property: 'longitude', type: 'number', format: 'float', example: 30.5234),
             ],
             type: 'object'
         ),
@@ -37,7 +37,7 @@ use OpenApi\Attributes as OA;
         new OA\Property(property: 'last_event_at', description: 'Время последнего события', type: 'string', format: 'date-time', nullable: true, example: '2024-01-01T12:00:00+00:00'),
         new OA\Property(property: 'created_at', description: 'Дата создания', type: 'string', format: 'date-time', example: '2024-01-01T10:00:00+00:00'),
         new OA\Property(property: 'updated_at', description: 'Дата обновления', type: 'string', format: 'date-time', example: '2024-01-01T12:00:00+00:00'),
-        new OA\Property(property: 'deleted_at', description: 'Дата удаления', type: 'string', format: 'date-time', nullable: true, example: null)
+        new OA\Property(property: 'deleted_at', description: 'Дата удаления', type: 'string', format: 'date-time', nullable: true, example: null),
     ]
 )]
 final class TrapResource extends JsonResource

@@ -28,7 +28,7 @@ use OpenApi\Attributes as OA;
             type: 'object',
             example: ['battery_level' => 85, 'rssi' => -65]
         ),
-        new OA\Property(property: 'created_at', description: 'Дата создания записи', type: 'string', format: 'date-time', example: '2024-01-01T12:00:01+00:00')
+        new OA\Property(property: 'created_at', description: 'Дата создания записи', type: 'string', format: 'date-time', example: '2024-01-01T12:00:01+00:00'),
     ]
 )]
 final class TrapEventResource extends JsonResource

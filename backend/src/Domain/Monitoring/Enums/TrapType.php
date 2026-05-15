@@ -12,7 +12,7 @@ enum TrapType: string
 
     public function label(): string
     {
-        return match($this) {
+        return match ($this) {
             self::RAT => 'Rat Trap',
             self::MOUSE => 'Mouse Trap',
             self::INSECT => 'Insect Trap',

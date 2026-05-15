@@ -21,6 +21,8 @@ final class Facility extends Model
     use HasUuids;
     use SoftDeletes;
 
+    public mixed $id;
+
     protected $table = 'facilities';
 
     protected $fillable = [

@@ -28,13 +28,13 @@ final class DeleteCustomerUseCase
                 ->pluck('id')
                 ->toArray();
 
-            if (!empty($facilityIds)) {
+            if (! empty($facilityIds)) {
                 $gatewayIds = Gateway::query()
                     ->whereIn('facility_id', $facilityIds)
                     ->pluck('id')
                     ->toArray();
 
-                if (!empty($gatewayIds)) {
+                if (! empty($gatewayIds)) {
                     Trap::query()
                         ->whereIn('gateway_id', $gatewayIds)
                         ->update(['status' => TrapStatus::IN_STOCK, 'gateway_id' => null]);

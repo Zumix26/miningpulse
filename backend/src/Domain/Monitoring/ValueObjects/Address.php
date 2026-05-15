@@ -31,7 +31,7 @@ final readonly class Address
         }
 
         // Basic postal code validation (alphanumeric + spaces/hyphens)
-        if (!preg_match('/^[A-Za-z0-9\s\-]+$/', $postalCode)) {
+        if (! preg_match('/^[A-Za-z0-9\s\-]+$/', $postalCode)) {
             throw new InvalidArgumentException('Invalid postal code format');
         }
     }
