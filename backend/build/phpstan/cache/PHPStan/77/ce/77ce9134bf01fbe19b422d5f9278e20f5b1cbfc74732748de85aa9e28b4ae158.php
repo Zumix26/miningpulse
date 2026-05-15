@@ -1,0 +1,135 @@
+<?php declare(strict_types = 1);
+
+// odsl-/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/AppServiceProvider.php-PHPStan\BetterReflection\Reflection\ReflectionClass-Infrastructure\Providers\AppServiceProvider
+return \PHPStan\Cache\CacheItem::__set_state(array(
+   'variableKey' => 'v2-6.70.0.0-8.4.21-d8a10011ab91b45a87cfabf2653cd4fda09222e71d75baf0236c46fd9c5bebc0',
+   'data' => 
+  array (
+    'locatedSource' => 
+    array (
+      'class' => 'PHPStan\\BetterReflection\\SourceLocator\\Located\\LocatedSource',
+      'data' => 
+      array (
+        'name' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'filename' => '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/AppServiceProvider.php',
+      ),
+    ),
+    'namespace' => 'Infrastructure\\Providers',
+    'name' => 'Infrastructure\\Providers\\AppServiceProvider',
+    'shortName' => 'AppServiceProvider',
+    'isInterface' => false,
+    'isTrait' => false,
+    'isEnum' => false,
+    'isBackedEnum' => false,
+    'modifiers' => 32,
+    'docComment' => NULL,
+    'attributes' => 
+    array (
+    ),
+    'startLine' => 11,
+    'endLine' => 28,
+    'startColumn' => 1,
+    'endColumn' => 1,
+    'parentClassName' => 'Illuminate\\Support\\ServiceProvider',
+    'implementsClassNames' => 
+    array (
+    ),
+    'traitClassNames' => 
+    array (
+    ),
+    'immediateConstants' => 
+    array (
+    ),
+    'immediateProperties' => 
+    array (
+    ),
+    'immediateMethods' => 
+    array (
+      'register' => 
+      array (
+        'name' => 'register',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'void',
+            'isIdentifier' => true,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => NULL,
+        'startLine' => 13,
+        'endLine' => 16,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'Infrastructure\\Providers',
+        'declaringClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'implementingClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'currentClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'aliasName' => NULL,
+      ),
+      'boot' => 
+      array (
+        'name' => 'boot',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'void',
+            'isIdentifier' => true,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => NULL,
+        'startLine' => 18,
+        'endLine' => 27,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'Infrastructure\\Providers',
+        'declaringClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'implementingClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'currentClassName' => 'Infrastructure\\Providers\\AppServiceProvider',
+        'aliasName' => NULL,
+      ),
+    ),
+    'traitsData' => 
+    array (
+      'aliases' => 
+      array (
+      ),
+      'modifiers' => 
+      array (
+      ),
+      'precedences' => 
+      array (
+      ),
+      'hashes' => 
+      array (
+      ),
+    ),
+  ),
+));

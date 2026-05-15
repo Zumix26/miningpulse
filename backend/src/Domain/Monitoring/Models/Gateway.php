@@ -63,8 +63,7 @@ final class Gateway extends Model
     {
         $fifteenMinutesAgo = now()->subMinutes(15);
 
-        return $this->last_seen_at !== null
-            && $this->last_seen_at->greaterThan($fifteenMinutesAgo)
+        return $this->last_seen_at->greaterThan($fifteenMinutesAgo)
             && $this->status->isAvailable();
     }
 

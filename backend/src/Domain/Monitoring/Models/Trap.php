@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Domain\Monitoring\Models;
 
+use Carbon\Carbon;
 use Domain\Monitoring\Enums\TrapStatus;
 use Domain\Monitoring\Enums\TrapType;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
@@ -41,6 +42,8 @@ final class Trap extends Model
         'battery_level' => 'integer',
         'total_catches' => 'integer',
         'last_event_at' => 'datetime',
+        'last_seen_at' => 'datetime',
+        'installed_at' => 'datetime',
         'created_at' => 'datetime',
         'updated_at' => 'datetime',
         'deleted_at' => 'datetime',
@@ -54,7 +57,7 @@ final class Trap extends Model
     public function trigger(\DateTimeInterface $at, int $batteryLevel): void
     {
         $this->total_catches++;
-        $this->last_event_at = $at;
+        $this->last_event_at = Carbon::instance($at);
         $this->battery_level = $batteryLevel;
         $this->save();
     }
