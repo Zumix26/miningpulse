@@ -139,14 +139,25 @@ deploy-to-server:
       - ssh-keyscan $SERVER_IP >> ~/.ssh/known_hosts
       - chmod 644 ~/.ssh/known_hosts
     script:
-      - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "
-        cd /var/www/projects/pest-control-pro &&
-        echo '$CI_REGISTRY_PASSWORD' | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin &&
-        export CI_REGISTRY_IMAGE='$CI_REGISTRY_IMAGE' &&
-        docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest &&
-        docker compose up -d --build --force-recreate frontend app &&
-        sudo systemctl reload nginx || true &&
-        docker compose exec -T app php artisan migrate --force &&
-        docker compose exec -T app php artisan config:cache &&
+      - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << 'EOF'
+        cd /var/www/projects/pest-control-pro
+        
+        # 1. Авторизация в Registry
+        echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
+        
+        # 2. Явно передаем окружение для Docker Compose (теперь это сработает железно)
+        export CI_REGISTRY_IMAGE="registry.gitlab.com/zumix26/pest-control-pro"
+        
+        # 3. Стягиваем свежий фронт
+        docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
+        
+        # 4. Перезапуск контейнеров с пересборкой бэка
+        docker compose up -d --build --force-recreate frontend app
+        
+        # 5. Мягкий ре reload nginx (если упадет — деплой не прервется)
+        sudo systemctl reload nginx || true
+        
+        # 6. Команды Laravel
+        docker compose exec -T app php artisan migrate --force
+        docker compose exec -T app php artisan config:cache
         docker compose exec -T app php artisan route:cache
-        "
