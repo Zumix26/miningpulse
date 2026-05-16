@@ -58,7 +58,8 @@ lint-analyze:
   before_script:
     - cd backend && composer install --prefer-dist --no-progress --no-interaction
   script:
-    - ./vendor/bin/phpstan analyse . --memory-limit=2G
+
+    - ./vendor/bin/phpstan analyse --memory-limit=2G
 
 # ==========================================
 # STAGE: TEST
