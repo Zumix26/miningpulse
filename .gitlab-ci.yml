@@ -84,7 +84,7 @@ test-php:
     DB_PASSWORD: password
     APP_ENV: testing
     before_script:
-      - cd backend && composer install --prefer-dist --no-progress --no-interaction
+      - cd backend && composer install --prefer-dist --no-progress --no-interaction && php artisan migrate --force
   script:
     - php artisan migrate --force
     - php artisan test --parallel
