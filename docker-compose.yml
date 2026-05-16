@@ -1,6 +1,7 @@
 services:
   # Бэкенд (Laravel)
   app:
+    image: ${CI_REGISTRY_IMAGE}/backend:latest # У вас тут скорее всего уже прописан ваш адрес, оставьте как было или укажите жестко путь к вашему registry
     build:
       context: ./backend
       dockerfile: Dockerfile
@@ -24,6 +25,8 @@ services:
 
   # Фронтенд (Vue)
   frontend:
+    image: registry.gitlab.com/zumix26/pest-control-pro/frontend
+
     build:
       context: ./frontend
       dockerfile: Dockerfile
