@@ -6,10 +6,8 @@ stages:
   - deploy
 
 variables:
-  # Путь к репозиторию образов внутри GitLab
   REGISTRY_IMAGE: $CI_REGISTRY_IMAGE/backend
   IMAGE_TAG: $CI_COMMIT_SHORT_SHA
-  # Настройки для Docker-в-Docker (DinD)
   DOCKER_TLS_CERTDIR: "/certs"
 
 # Правила: запускать проверки на Merge Requests и в ветке main
@@ -83,8 +81,10 @@ test-php:
     DB_USERNAME: runner
     DB_PASSWORD: password
     APP_ENV: testing
-    before_script:
-      - cd backend && composer install --prefer-dist --no-progress --no-interaction && php artisan migrate --force
+
+  before_script:
+    - cd backend && composer install --prefer-dist --no-progress --no-interaction
+
   script:
     - php artisan migrate --force
     - php artisan test --parallel
