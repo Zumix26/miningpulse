@@ -9,7 +9,7 @@
         Создать объект
       </button>
     </div>
-    <component-card title="Список объектовDAVAI">
+    <component-card title="Список объектовDAVAIKAWAI">
       <facilities-table
         :facilities="facilities"
         :gateways="gateways"
