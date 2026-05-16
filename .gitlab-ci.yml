@@ -122,5 +122,5 @@ deploy-to-server:
       docker compose pull app &&
       docker compose up -d app &&
       docker compose exec -T app php artisan migrate --force &&
-      docker compose exec -T app php artisan optimize
+      docker compose exec -T php artisan config:cache && php artisan route:cache
       "
