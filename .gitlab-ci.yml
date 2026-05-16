@@ -83,6 +83,8 @@ test-php:
     DB_USERNAME: runner
     DB_PASSWORD: password
     APP_ENV: testing
+    before_script:
+      - cd backend && composer install --prefer-dist --no-progress --no-interaction
   script:
     - php artisan migrate --force
     - php artisan test --parallel
