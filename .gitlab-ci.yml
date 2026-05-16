@@ -46,15 +46,19 @@ lint-style:
   stage: lint
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
+  before_script:
+    - composer install --prefer-dist --no-progress --no-interaction
   script:
-    - /app/vendor/bin/pint --test
+    - ./vendor/bin/pint --test
 
 lint-analyze:
   stage: lint
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
+  before_script:
+    - composer install --prefer-dist --no-progress --no-interaction
   script:
-    - /app/vendor/bin/phpstan analyse . --memory-limit=2G
+    - ./vendor/bin/phpstan analyse --memory-limit=2G
 
 # ==========================================
 # STAGE: TEST
