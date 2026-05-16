@@ -47,6 +47,7 @@ lint-style:
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
   before_script:
+    cd backend
     - composer install --prefer-dist --no-progress --no-interaction
   script:
     - ./vendor/bin/pint --test
@@ -56,6 +57,7 @@ lint-analyze:
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
   before_script:
+    cd backend
     - composer install --prefer-dist --no-progress --no-interaction
   script:
     - ./vendor/bin/phpstan analyse --memory-limit=2G
