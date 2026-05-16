@@ -141,9 +141,8 @@ deploy-to-server:
         docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
         docker compose pull app
       
-        # 2. Перезапускаем контейнеры с флагом --no-build. 
-        # Это запретит Docker Compose использовать локальную папку и собирать старье. Он возьмет стянутый образ.
-        docker compose up -d --no-build --force-recreate app frontend
+      
+        docker compose up -d --build --force-recreate frontend app
       
         # Ларка
         docker compose exec -T app php artisan migrate --force
