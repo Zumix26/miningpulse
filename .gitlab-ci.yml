@@ -116,9 +116,12 @@ deploy-to-server:
     - ssh-keyscan $SERVER_IP >> ~/.ssh/known_hosts
     - chmod 644 ~/.ssh/known_hosts
 script:
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && echo '$CI_REGISTRY_PASSWORD' | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin"
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && docker compose pull app"
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && docker compose up -d app"
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && docker compose exec -T app php artisan migrate --force"
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && docker compose exec -T app php artisan config:cache"
-  - ssh $SERVER_USER@$SERVER_IP "cd /var/www/projects/pest-control-pro && docker compose exec -T app php artisan route:cache"
+  - ssh $SERVER_USER@$SERVER_IP "
+    cd /var/www/projects/pest-control-pro &&
+    echo '$CI_REGISTRY_PASSWORD' | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin &&
+    docker compose pull app &&
+    docker compose up -d app &&
+    docker compose exec -T app php artisan migrate --force &&
+    docker compose exec -T app php artisan config:cache &&
+    docker compose exec -T app php artisan route:cache
+    "
