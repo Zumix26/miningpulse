@@ -24,16 +24,19 @@ services:
     depends_on:
       - db
 
-  # Фронтенд локальный
   frontend:
     build:
       context: ./frontend
-      dockerfile: Dockerfile
-      network: host
+      dockerfile: Dockerfile.dev
     container_name: pcp_frontend_local
     restart: always
     ports:
-      - "127.0.0.1:8081:80"
+      - "127.0.0.1:8081:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    # ОБХОД ОШИБКИ PERMISSION DENIED:
+    command: node node_modules/vite/bin/vite.js --host 0.0.0.0
     networks:
       - pcp-network-local
     depends_on:

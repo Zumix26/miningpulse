@@ -9,7 +9,7 @@
         Создать шлюз
       </button>
     </div>
-    <component-card title="Список шлюзов">
+    <component-card title="Список шлюзовы">
       <gateways-table
         :gateways="gateways"
         :facilities="facilities"

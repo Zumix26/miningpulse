@@ -1,5 +1,5 @@
 <template>
-  <component-card title="Распределение по типам вредителей">
+  <component-card title="Распределение по типам вредителеsй">
     <VueApexCharts
       type="donut"
       height="300"

@@ -170,7 +170,7 @@ final class TrapController extends Controller
         $dto = CreateTrapDTO::fromRequest($request);
         $trap = $this->createTrapUseCase->execute($dto);
 
-        return (new TrapResource($trap))
+        return new TrapResource($trap)
             ->response()
             ->setStatusCode(201);
     }
