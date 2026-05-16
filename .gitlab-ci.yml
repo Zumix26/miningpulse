@@ -122,41 +122,35 @@ deploy-to-server:
   stage: deploy
   extends: .deploy-rules
   image: alpine:latest
-  # ==========================================
-  # STAGE: DEPLOY
-  # ==========================================
-  deploy-to-server:
-    stage: deploy
-    extends: .deploy-rules
-    image: alpine:latest
-    before_script:
-      - apk add --no-cache openssh-client
-      - eval $(ssh-agent -s)
-      - chmod 400 $SSH_PRIVATE_KEY
-      - ssh-add $SSH_PRIVATE_KEY
-      - mkdir -p ~/.ssh
-      - chmod 700 ~/.ssh
-      - ssh-keyscan $SERVER_IP >> ~/.ssh/known_hosts
-      - chmod 644 ~/.ssh/known_hosts
-    script:
-      - ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << 'EOF'
+  before_script:
+    - apk add --no-cache openssh-client
+    - eval $(ssh-agent -s)
+    - chmod 400 $SSH_PRIVATE_KEY
+    - ssh-add $SSH_PRIVATE_KEY
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $SERVER_IP >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - |
+      ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << 'EOF'
         cd /var/www/projects/pest-control-pro
-        
+      
         # 1. Авторизация в Registry
         echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
-        
-        # 2. Явно передаем окружение для Docker Compose (теперь это сработает железно)
+      
+        # 2. Явно передаем окружение для Docker Compose
         export CI_REGISTRY_IMAGE="registry.gitlab.com/zumix26/pest-control-pro"
-        
+      
         # 3. Стягиваем свежий фронт
         docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
-        
+      
         # 4. Перезапуск контейнеров с пересборкой бэка
         docker compose up -d --build --force-recreate frontend app
-        
-        # 5. Мягкий ре reload nginx (если упадет — деплой не прервется)
+      
+        # 5. Мягкий reload nginx
         sudo systemctl reload nginx || true
-        
+      
         # 6. Команды Laravel
         docker compose exec -T app php artisan migrate --force
         docker compose exec -T app php artisan config:cache
