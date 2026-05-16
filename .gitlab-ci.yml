@@ -47,14 +47,14 @@ lint-style:
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
   script:
-    - ./vendor/bin/pint --test
+    - /app/vendor/bin/pint --test
 
 lint-analyze:
   stage: lint
   extends: .checks-rules
   image: $REGISTRY_IMAGE:src-testing
   script:
-    - ./vendor/bin/phpstan analyse --memory-limit=2G
+    - /app/vendor/bin/phpstan analyse . --memory-limit=2G
 
 # ==========================================
 # STAGE: TEST
