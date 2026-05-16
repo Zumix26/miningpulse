@@ -21,9 +21,9 @@ final class TrapFactory extends Factory
     public function definition(): array
     {
         return [
-            'hardware_id' => 'TRAP-' . strtoupper(Str::random(8)),
+            'hardware_id' => 'TRAP-'.strtoupper(Str::random(8)),
             'gateway_id' => Gateway::factory(),
-            'name' => $this->faker->word() . ' Trap #' . $this->faker->numberBetween(1, 999),
+            'name' => $this->faker->word().' Trap #'.$this->faker->numberBetween(1, 999),
             'type' => $this->faker->randomElement(TrapType::cases()),
             'status' => $this->faker->randomElement(TrapStatus::cases()),
             'location' => [

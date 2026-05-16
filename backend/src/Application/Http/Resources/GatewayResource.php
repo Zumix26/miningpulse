@@ -47,7 +47,7 @@ final class GatewayResource extends JsonResource
             'location' => $this->resource->location,
             'status' => $this->resource->status->value,
             'is_online' => $this->resource->isOnline(),
-            'last_seen_at' => $this->resource->last_seen_at?->format(\DateTimeInterface::ATOM),
+            'last_seen_at' => $this->resource->last_seen_at->format(\DateTimeInterface::ATOM),
             'created_at' => $this->resource->created_at->format(\DateTimeInterface::ATOM),
             'updated_at' => $this->resource->updated_at->format(\DateTimeInterface::ATOM),
         ];

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Http\Middleware;
 
-use Domain\Monitoring\Models\Gateway;
 use Closure;
+use Domain\Monitoring\Models\Gateway;
 use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
 

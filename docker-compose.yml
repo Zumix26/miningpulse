@@ -12,7 +12,6 @@ services:
       - "127.0.0.1:8080:9000"
     volumes:
       - ./backend:/var/www
-      - /var/www/vendor
     command: >
       sh -c "composer install --no-dev --optimize-autoloader && 
              chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache && 

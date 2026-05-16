@@ -1,13 +1,64 @@
 stages:
   - lint
+  - test
 
-lint-php:
-  stage: lint
-  image: php:8.3-alpine
+# Шаблон для PHP задач
+.php-cache:
+  image: php:8.4-alpine
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}-composer
+    paths:
+      - backend/vendor/
   before_script:
+    - cd backend
+    - apk add --no-cache linux-headers icu-dev libpq-dev libzip-dev zip unzip
+    - docker-php-ext-install sockets pdo_pgsql zip
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
     - composer install --no-interaction --prefer-dist
+
+# Проверка стиля кода (Pint)
+lint-style:
+  stage: lint
+  extends: .php-cache
   script:
     - ./vendor/bin/pint --test
   only:
     - merge_requests
+    - main
+
+# Статический анализ (Larastan)
+lint-analyze:
+  stage: lint
+  extends: .php-cache
+  script:
+    - ./vendor/bin/phpstan analyse --memory-limit=2G
+  only:
+    - merge_requests
+    - main
+
+# Функциональные тесты (Pest + Postgres)
+test-php:
+  stage: test
+  extends: .php-cache
+  services:
+    - postgres:15-alpine
+  variables:
+    POSTGRES_DB: pcp_test
+    POSTGRES_USER: runner
+    POSTGRES_PASSWORD: password
+    DB_CONNECTION: pgsql
+    DB_HOST: postgres
+    DB_PORT: 5432
+    DB_DATABASE: pcp_test
+    DB_USERNAME: runner
+    DB_PASSWORD: password
+    APP_ENV: testing
+  script:
+    # 1. Ждем готовности базы (на всякий случай)
+    # 2. Прогоняем миграции принудительно
+    - php artisan migrate --force
+    # 3. Запускаем тесты в параллели
+    - php artisan test --parallel
+  only:
+    - merge_requests
+    - main

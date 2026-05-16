@@ -9,7 +9,6 @@ use App\DTOs\TrapEventDTO;
 use App\Http\Requests\CreateTrapRequest;
 use App\Http\Resources\TrapEventResource;
 use App\Http\Resources\TrapResource;
-use App\Monitoring\UseCases\Facilities\DeleteFacilityUseCase;
 use App\Monitoring\UseCases\Traps\CreateTrapUseCase;
 use App\Monitoring\UseCases\Traps\DeleteTrapUseCase;
 use App\Monitoring\UseCases\Traps\RegisterTrapEventUseCase;
@@ -63,7 +62,7 @@ final class TrapController extends Controller
                 in: 'query',
                 required: false,
                 schema: new OA\Schema(type: 'string', format: 'uuid')
-            )
+            ),
         ],
         responses: [
             new OA\Response(
@@ -73,7 +72,7 @@ final class TrapController extends Controller
                     type: 'array',
                     items: new OA\Items(ref: '#/components/schemas/TrapResource')
                 )
-            )
+            ),
         ]
     )]
     public function index(Request $request): AnonymousResourceCollection
@@ -104,7 +103,7 @@ final class TrapController extends Controller
                 in: 'path',
                 required: true,
                 schema: new OA\Schema(type: 'string', format: 'uuid')
-            )
+            ),
         ],
         responses: [
             new OA\Response(
@@ -117,10 +116,10 @@ final class TrapController extends Controller
                 description: 'Ловушка не найдена',
                 content: new OA\JsonContent(
                     properties: [
-                        new OA\Property(property: 'message', type: 'string', example: 'Trap not found')
+                        new OA\Property(property: 'message', type: 'string', example: 'Trap not found'),
                     ]
                 )
-            )
+            ),
         ]
     )]
     public function show(string $id): TrapResource
@@ -160,10 +159,10 @@ final class TrapController extends Controller
                             property: 'errors',
                             type: 'object',
                             example: ['hardware_id' => ['The hardware id has already been taken.']]
-                        )
+                        ),
                     ]
                 )
-            )
+            ),
         ]
     )]
     public function store(CreateTrapRequest $request): JsonResponse
@@ -183,8 +182,6 @@ final class TrapController extends Controller
         return response()->json(null, 204);
     }
 
-
-
     #[OA\Post(
         path: '/v1/traps/{id}/test-trigger',
         operationId: 'testTriggerTrap',
@@ -198,7 +195,7 @@ final class TrapController extends Controller
                 in: 'path',
                 required: true,
                 schema: new OA\Schema(type: 'string', format: 'uuid')
-            )
+            ),
         ],
         responses: [
             new OA\Response(
@@ -211,13 +208,12 @@ final class TrapController extends Controller
                 description: 'Ловушка не найдена',
                 content: new OA\JsonContent(
                     properties: [
-                        new OA\Property(property: 'message', type: 'string', example: 'Trap not found')
+                        new OA\Property(property: 'message', type: 'string', example: 'Trap not found'),
                     ]
                 )
-            )
+            ),
         ]
     )]
-
     public function testTrigger(string $id): JsonResponse
     {
         $dto = new TrapEventDTO(

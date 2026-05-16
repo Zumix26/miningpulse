@@ -11,8 +11,6 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Support\Str;
-use Database\Factories\GatewayFactory;
-use Illuminate\Database\Eloquent\Factories\Factory;
 
 final class Gateway extends Model
 {
@@ -43,8 +41,6 @@ final class Gateway extends Model
         'updated_at' => 'datetime',
     ];
 
-
-
     public function newUniqueId(): string
     {
         return (string) Str::uuid7();
@@ -67,8 +63,7 @@ final class Gateway extends Model
     {
         $fifteenMinutesAgo = now()->subMinutes(15);
 
-        return $this->last_seen_at !== null
-            && $this->last_seen_at->greaterThan($fifteenMinutesAgo)
+        return $this->last_seen_at->greaterThan($fifteenMinutesAgo)
             && $this->status->isAvailable();
     }
 

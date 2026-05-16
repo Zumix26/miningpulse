@@ -19,9 +19,9 @@ final class GatewayFactory extends Factory
     public function definition(): array
     {
         return [
-            'hardware_id' => 'GW-' . strtoupper(Str::random(8)),
+            'hardware_id' => 'GW-'.strtoupper(Str::random(8)),
             'api_key' => Str::random(64),
-            'name' => $this->faker->city() . ' Gateway',
+            'name' => $this->faker->city().' Gateway',
             'location' => [
                 'latitude' => fake()->latitude(),
                 'longitude' => fake()->longitude(),
