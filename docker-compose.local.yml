@@ -1,0 +1,63 @@
+services:
+  # Бэкенд для локальной разработки
+  app:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: testing
+      network: host
+    container_name: pcp_backend_local
+    restart: always
+    environment:
+      - APP_ENV=local
+    ports:
+      - "127.0.0.1:8080:9000"
+    volumes:
+      - ./backend:/var/www # Локально папка ПУСТЬ пробрасывается, чтобы код обновлялся на лету
+    # Локально при старте один раз доставляем всё, если стерлась папка vendor
+    command: >
+      sh -c "composer install --no-interaction && 
+             chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache && 
+             php-fpm"
+    networks:
+      - pcp-network-local
+    depends_on:
+      - db
+
+  # Фронтенд локальный
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      network: host
+    container_name: pcp_frontend_local
+    restart: always
+    ports:
+      - "127.0.0.1:8081:80"
+    networks:
+      - pcp-network-local
+    depends_on:
+      - app
+
+  # Локальная база данных
+  db:
+    image: postgres:15-alpine
+    container_name: pcp_postgres_local
+    restart: always
+    environment:
+      POSTGRES_DB: pcp_local
+      POSTGRES_USER: runner
+      POSTGRES_PASSWORD: password
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pg_data_local:/var/lib/postgresql/data
+    networks:
+      - pcp-network-local
+
+networks:
+  pcp-network-local:
+    driver: bridge
+
+volumes:
+  pg_data_local:
