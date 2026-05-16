@@ -25,11 +25,7 @@ services:
 
   # Фронтенд (Vue)
   frontend:
-    image: registry.gitlab.com/zumix26/pest-control-pro/frontend
-
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
+    image: registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
     container_name: pcp_frontend
     restart: always
     ports:

@@ -132,13 +132,15 @@ deploy-to-server:
         cd /var/www/projects/pest-control-pro
         echo '$CI_REGISTRY_PASSWORD' | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
       
-        # Стягиваем оба образа
-        docker compose pull app frontend
+        # 1. Сначала принудительно стягиваем конкретный образ из registry, игнорируя то, что написано в compose файле
+        docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
+        docker compose pull app
       
-        # Перезапускаем оба контейнера
-        docker compose up -d app frontend
+        # 2. Перезапускаем контейнеры с флагом --no-build. 
+        # Это запретит Docker Compose использовать локальную папку и собирать старье. Он возьмет стянутый образ.
+        docker compose up -d --no-build --force-recreate app frontend
       
-        # Миграции и кэш бэкенда
+        # Ларка
         docker compose exec -T app php artisan migrate --force
         docker compose exec -T app php artisan config:cache
         docker compose exec -T app php artisan route:cache
