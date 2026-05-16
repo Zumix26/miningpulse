@@ -106,7 +106,12 @@ build-frontend:
     - docker:24.0.9-dind
   script:
     - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
-    - docker build -t $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG -t $REGISTRY_IMAGE_FRONTEND:latest -f frontend/Dockerfile ./frontend
+
+    # Жестко удаляем локальный дист и кэш во фронтенде перед сборкой, чтобы докер не сожрал старье
+    - rm -rf frontend/dist frontend/.vite frontend/.nuxt || true
+
+    # Собираем с флагом --no-cache, чтобы докер по-честному пересобрал каждый шаг
+    - docker build --no-cache -t $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG -t $REGISTRY_IMAGE_FRONTEND:latest -f frontend/Dockerfile ./frontend
     - docker push $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG
     - docker push $REGISTRY_IMAGE_FRONTEND:latest
 
