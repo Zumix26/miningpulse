@@ -1,51 +1,79 @@
 stages:
+  - prepare
   - lint
   - test
+  - build
+  - deploy
 
-# Шаблон для PHP задач
-.php-cache:
-  image: php:8.4-alpine
-  cache:
-    key: ${CI_COMMIT_REF_SLUG}-composer
-    paths:
-      - backend/vendor/
-  before_script:
-    - cd backend
-    - apk add --no-cache linux-headers icu-dev libpq-dev libzip-dev zip unzip
-    - docker-php-ext-install sockets pdo_pgsql zip
-    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-    - composer install --no-interaction --prefer-dist
+variables:
+  REGISTRY_IMAGE: $CI_REGISTRY_IMAGE/backend
+  IMAGE_TAG: $CI_COMMIT_SHORT_SHA
+  DOCKER_TLS_CERTDIR: "/certs"
 
-# Проверка стиля кода (Pint)
+# Правила: запускать проверки на Merge Requests и в ветке main
+.checks-rules:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+# Правила: сборка и деплой только при слиянии в main
+.deploy-rules:
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+# ==========================================
+# STAGE: PREPARE
+# ==========================================
+# Собираем тестовый образ один раз, чтобы не ставить зависимости на каждом шаге
+build-test-image:
+  stage: prepare
+  extends: .checks-rules
+  image: docker:24.0.9
+  services:
+    - docker:24.0.9-dind
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
+    # Собираем слой 'testing' из вашего Dockerfile
+    - docker build --target testing -t $REGISTRY_IMAGE:src-testing -f backend/Dockerfile ./backend
+    - docker push $REGISTRY_IMAGE:src-testing
+
+# ==========================================
+# STAGE: LINT
+# ==========================================
 lint-style:
   stage: lint
-  extends: .php-cache
+  extends: .checks-rules
+  image: $REGISTRY_IMAGE:src-testing
+  before_script:
+    - cd backend && composer install --prefer-dist --no-progress --no-interaction
   script:
     - ./vendor/bin/pint --test
-  only:
-    - merge_requests
-    - main
 
-# Статический анализ (Larastan)
 lint-analyze:
   stage: lint
-  extends: .php-cache
+  extends: .checks-rules
+  image: $REGISTRY_IMAGE:src-testing
+  before_script:
+    - cd backend && composer install --prefer-dist --no-progress --no-interaction
   script:
-    - ./vendor/bin/phpstan analyse --memory-limit=2G
-  only:
-    - merge_requests
-    - main
 
-# Функциональные тесты (Pest + Postgres)
+    - ./vendor/bin/phpstan analyse --memory-limit=2G
+
+# ==========================================
+# STAGE: TEST
+# ==========================================
 test-php:
   stage: test
-  extends: .php-cache
+  extends: .checks-rules
+  image: $REGISTRY_IMAGE:src-testing
   services:
     - postgres:15-alpine
   variables:
+    # Переменные для сервиса PostgreSQL
     POSTGRES_DB: pcp_test
     POSTGRES_USER: runner
     POSTGRES_PASSWORD: password
+    # Переменные для Laravel (подключение к сервису выше)
     DB_CONNECTION: pgsql
     DB_HOST: postgres
     DB_PORT: 5432
@@ -53,12 +81,52 @@ test-php:
     DB_USERNAME: runner
     DB_PASSWORD: password
     APP_ENV: testing
+
+  before_script:
+    - cd backend && composer install --prefer-dist --no-progress --no-interaction
+
   script:
-    # 1. Ждем готовности базы (на всякий случай)
-    # 2. Прогоняем миграции принудительно
     - php artisan migrate --force
-    # 3. Запускаем тесты в параллели
     - php artisan test --parallel
-  only:
-    - merge_requests
-    - main
+
+# ==========================================
+# STAGE: BUILD
+# ==========================================
+# Собираем легковесный продакшен-образ без dev-зависимостей
+build-image:
+  stage: build
+  extends: .deploy-rules
+  image: docker:24.0.9
+  services:
+    - docker:24.0.9-dind
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
+    # Собираем финальный слой 'production'
+    - docker build --target production -t $REGISTRY_IMAGE:$IMAGE_TAG -t $REGISTRY_IMAGE:latest -f backend/Dockerfile ./backend
+    - docker push $REGISTRY_IMAGE:$IMAGE_TAG
+    - docker push $REGISTRY_IMAGE:latest
+
+# ==========================================
+# STAGE: DEPLOY
+# ==========================================
+# Стучимся на ваш сервер по SSH и обновляем контейнер
+deploy-to-server:
+  stage: deploy
+  extends: .deploy-rules
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache openssh-client
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
+  script:
+    - ssh $SERVER_USER@$SERVER_IP "
+      cd ../var/www/projects/pest-control-pro &&
+      echo '$CI_REGISTRY_PASSWORD' | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin &&
+      docker compose pull app &&
+      docker compose up -d app &&
+      docker compose exec -T app php artisan migrate --force &&
+      docker compose exec -T app php artisan optimize
+      "

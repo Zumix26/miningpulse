@@ -2,6 +2,8 @@
 
 node_modules/
 vendor/
+.env.development
+backend/bootstrap/cache/*.php
 
 .idea/
 .vscode/
