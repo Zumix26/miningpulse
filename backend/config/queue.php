@@ -1,7 +1,6 @@
 <?php
 
 declare(strict_types=1);
-use VladimirYuldashev\LaravelQueueRabbitMQ\Queue\Connectors\RabbitMQConnector;
 
 return [
     'default' => env('QUEUE_CONNECTION', 'rabbitmq'),
@@ -28,7 +27,6 @@ return [
             'retry_after' => 90,
             'block_for' => null,
         ],
-
 
         'redis' => [
             'driver' => 'redis',

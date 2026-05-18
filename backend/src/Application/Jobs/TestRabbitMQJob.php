@@ -15,7 +15,9 @@ class TestRabbitMQJob implements ShouldQueue
     use Dispatchable, InteractsWithQueue, SerializesModels;
 
     private string $payload;
+
     public string $queue = 'telemetry_queue';
+
     public function __construct(string $payload = 'test')
     {
         $this->payload = $payload;
