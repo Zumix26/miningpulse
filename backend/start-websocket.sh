@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Load Laravel .env file
+# Load Laravel env.development file
 if [ -f .env ]; then
     export $(grep -v '^#' .env | grep -E '^(APP_NAME|REDIS_HOST|REDIS_PORT|REDIS_PASSWORD|REDIS_PREFIX|WS_PORT)=' | xargs)
 fi

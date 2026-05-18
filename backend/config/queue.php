@@ -13,37 +13,22 @@ return [
 
         'rabbitmq' => [
             'driver' => 'rabbitmq',
-            'dsn' => env('RABBITMQ_DSN', null),
-            'factory_class' => RabbitMQConnector::class,
-            'host' => env('RABBITMQ_HOST', '127.0.0.1'),
-            'port' => env('RABBITMQ_PORT', 5672),
-            'user' => env('RABBITMQ_USER', 'guest'),
-            'password' => env('RABBITMQ_PASSWORD', 'guest'),
-            'vhost' => env('RABBITMQ_VHOST', '/'),
-            'queue' => env('RABBITMQ_QUEUE', 'default'),
-            'options' => [
-                'exchange' => [
-                    'name' => env('RABBITMQ_EXCHANGE_NAME', 'pest-control'),
-                    'declare' => env('RABBITMQ_EXCHANGE_DECLARE', true),
-                    'type' => env('RABBITMQ_EXCHANGE_TYPE', 'topic'),
-                    'passive' => env('RABBITMQ_EXCHANGE_PASSIVE', false),
-                    'durable' => env('RABBITMQ_EXCHANGE_DURABLE', true),
-                    'auto_delete' => env('RABBITMQ_EXCHANGE_AUTODELETE', false),
-                    'arguments' => env('RABBITMQ_EXCHANGE_ARGUMENTS'),
-                ],
-                'queue' => [
-                    'declare' => env('RABBITMQ_QUEUE_DECLARE', true),
-                    'bind' => env('RABBITMQ_QUEUE_DECLARE_BIND', true),
-                    'passive' => env('RABBITMQ_QUEUE_PASSIVE', false),
-                    'durable' => env('RABBITMQ_QUEUE_DURABLE', true),
-                    'exclusive' => env('RABBITMQ_QUEUE_EXCLUSIVE', false),
-                    'auto_delete' => env('RABBITMQ_QUEUE_AUTODELETE', false),
-                    'arguments' => env('RABBITMQ_QUEUE_ARGUMENTS'),
+            'hosts' => [
+                [
+                    'host' => env('RABBITMQ_HOST', '127.0.0.1'),
+                    'port' => env('RABBITMQ_PORT', 5672),
+                    'user' => env('RABBITMQ_USER', 'guest'),
+                    'password' => env('RABBITMQ_PASSWORD', 'guest'),
+                    'vhost' => env('RABBITMQ_VHOST', '/'),
                 ],
             ],
-            'sleep_on_error' => env('RABBITMQ_ERROR_SLEEP', 5),
-            'worker' => env('RABBITMQ_WORKER', 'default'),
+            'exchange_declare' => true,
+            'queue_declare_bind' => true,
+            'queue' => env('RABBITMQ_QUEUE', 'default'),
+            'retry_after' => 90,
+            'block_for' => null,
         ],
+
 
         'redis' => [
             'driver' => 'redis',

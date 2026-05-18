@@ -28,7 +28,7 @@ cd pest-control
 composer install
 
 # Настроить окружение
-cp .env.example .env
+cp env.development.example env.development
 php artisan key:generate
 
 # Мигрировать БД

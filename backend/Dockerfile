@@ -3,7 +3,6 @@
 # ==========================================
 FROM php:8.4-fpm-alpine AS base
 
-# На alpine сборка идет быстрее, а сам образ весит в 3-4 раза меньше (~100МБ вместо ~500МБ)
 RUN apk add --no-cache \
     linux-headers \
     icu-dev \

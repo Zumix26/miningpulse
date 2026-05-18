@@ -11,14 +11,14 @@ npm install
 ### Linux/Mac:
 
 ```bash
-# Используйте скрипт для автоматической загрузки .env
+# Используйте скрипт для автоматической загрузки env.development
 chmod +x start-websocket.sh
 ./start-websocket.sh
 ```
 
 Или вручную:
 ```bash
-export $(grep -v '^#' .env | xargs)
+export $(grep -v '^#' env.development | xargs)
 npm start
 ```
 

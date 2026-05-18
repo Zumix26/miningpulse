@@ -1,11 +1,11 @@
 services:
-  # Бэкенд для локальной разработки
+
+
   app:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: testing
-      network: host
     container_name: pcp_backend_local
     restart: always
     environment:
@@ -13,8 +13,7 @@ services:
     ports:
       - "127.0.0.1:8080:9000"
     volumes:
-      - ./backend:/var/www # Локально папка ПУСТЬ пробрасывается, чтобы код обновлялся на лету
-    # Локально при старте один раз доставляем всё, если стерлась папка vendor
+      - ./backend:/var/www
     command: >
       sh -c "composer install --no-interaction && 
              chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache && 
@@ -23,6 +22,48 @@ services:
       - pcp-network-local
     depends_on:
       - db
+
+  telemetry_worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: testing
+    container_name: telemetry_worker
+    restart: always
+    volumes:
+      - ./backend:/var/www
+    networks:
+      - pcp-network-local
+    command: php artisan queue:work rabbitmq --queue=telemetry_queue --sleep=3 --tries=3
+    depends_on:
+      - rabbitmq
+      - app
+
+  photo_worker:
+
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: testing
+    container_name: photo_worker
+    restart: always
+    volumes:
+      - ./backend:/var/www
+    networks:
+      - pcp-network-local
+    command: php artisan queue:work rabbitmq --queue=photo_queue --sleep=3 --tries=1
+    depends_on:
+      - rabbitmq
+      - app
+
+  redis:
+    image: redis:7-alpine
+    container_name: pcp_redis_local
+    ports:
+    - "127.0.0.1:6379:6379"
+    networks:
+    - pcp-network-local
+    restart: always
 
   frontend:
     build:
@@ -35,7 +76,6 @@ services:
     volumes:
       - ./frontend:/app
       - /app/node_modules
-    # ОБХОД ОШИБКИ PERMISSION DENIED:
     command: node node_modules/vite/bin/vite.js --host 0.0.0.0
     networks:
       - pcp-network-local
@@ -58,9 +98,27 @@ services:
     networks:
       - pcp-network-local
 
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+      - "1883:1883"
+    environment:
+      RABBITMQ_DEFAULT_USER: admin
+      RABBITMQ_DEFAULT_PASS: 2662
+    command: sh -c "rabbitmq-plugins enable --offline rabbitmq_mqtt && rabbitmq-server"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    restart: always
+    networks:
+      - pcp-network-local
+
 networks:
   pcp-network-local:
     driver: bridge
 
 volumes:
   pg_data_local:
+  rabbitmq_data:
