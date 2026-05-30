@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use Domain\Monitoring\Enums\TrapStatus;
-use Domain\Monitoring\Enums\TrapType;
+use Domain\Enum\Status\TrapStatus;
+use Domain\Enum\Type\TrapType;
 use Domain\Monitoring\Models\Gateway;
 use Domain\Monitoring\Models\Trap;
 use Illuminate\Database\Eloquent\Factories\Factory;

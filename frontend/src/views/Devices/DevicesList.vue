@@ -4,24 +4,19 @@
       <h1 class="text-2xl font-bold text-gray-800 dark:text-white">Устройства</h1>
     </div>
 
-    <!-- Tabs -->
     <Tabs v-model="activeTab" :tabs="tabs">
       <!-- Gateways Tab -->
       <div v-if="activeTab === 'gateways'">
         <div class="mb-4 flex items-center justify-between">
           <h2 class="text-xl font-semibold text-gray-800 dark:text-white">Шлюзы</h2>
-          <button
-            @click="openCreateGatewayModal"
-            class="rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600"
-          >
+          <button @click="openCreateGatewayModal" class="rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600">
             Создать шлюз
           </button>
         </div>
         <component-card title="Список шлюзов">
           <gateways-table
             :gateways="gateways"
-            :facilities="facilities"
-            :customers="customers"
+            :buildings="buildings"
             :loading="gatewaysLoading"
             @edit="handleEditGateway"
             @delete="handleDeleteGateway"
@@ -33,29 +28,21 @@
       <div v-if="activeTab === 'traps'">
         <div class="mb-4 flex items-center justify-between">
           <h2 class="text-xl font-semibold text-gray-800 dark:text-white">Ловушки</h2>
-          <button
-            @click="openCreateTrapModal"
-            class="rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600"
-          >
+          <button @click="openCreateTrapModal" class="rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600">
             Создать ловушку
           </button>
         </div>
         <component-card title="Список ловушек">
           <traps-table
-            :traps="traps"
-            :gateways="gateways"
-            :facilities="facilities"
-            :customers="customers"
-            :loading="trapsLoading"
-            @edit="handleEditTrap"
-            @delete="handleDeleteTrap"
-            @trigger="handleTrigger"
+            :traps="allTraps"
+            :loading="trapsLoading || photoTrapsLoading"
+            @delete="handleDeleteAnyTrap"
+            @view-photos="handleViewPhotos"
           />
         </component-card>
       </div>
     </Tabs>
 
-    <!-- Gateway Form Modal -->
     <gateway-form-modal
       :is-open="showGatewayModal"
       :gateway="selectedGateway"
@@ -63,7 +50,6 @@
       @success="handleGatewaySuccess"
     />
 
-    <!-- Trap Form Modal -->
     <trap-form-modal
       :is-open="showTrapModal"
       :trap="selectedTrap"
@@ -71,6 +57,35 @@
       @close="closeTrapModal"
       @success="handleTrapSuccess"
     />
+
+    <!-- Photos modal -->
+    <div
+      v-if="showPhotosModal"
+      class="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/60 p-4 pt-16"
+      @click.self="closePhotosModal"
+    >
+      <div class="w-full max-w-5xl rounded-xl bg-white shadow-2xl dark:bg-gray-900">
+        <div class="flex items-center justify-between border-b border-gray-200 px-6 py-4 dark:border-gray-700">
+          <div>
+            <h2 class="text-lg font-semibold text-gray-800 dark:text-white">
+              Фото ловушки
+            </h2>
+            <p class="text-sm text-gray-500 dark:text-gray-400">{{ selectedPhotoTrapId }}</p>
+          </div>
+          <button
+            @click="closePhotosModal"
+            class="flex h-8 w-8 items-center justify-center rounded-lg text-gray-500 hover:bg-gray-100 hover:text-gray-700 dark:hover:bg-gray-800 dark:hover:text-gray-200"
+          >
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="p-6">
+          <trap-snapshots-gallery :photos="trapSnapshots" :loading="photosLoading" />
+        </div>
+      </div>
+    </div>
   </admin-layout>
 </template>
 
@@ -81,22 +96,27 @@ import ComponentCard from '@/components/common/ComponentCard.vue'
 import Tabs, { type Tab } from '@/components/ui/Tabs.vue'
 import GatewaysTable from '@/components/pestcontrol/GatewaysTable.vue'
 import TrapsTable from '@/components/pestcontrol/TrapsTable.vue'
+import TrapSnapshotsGallery from '@/components/pestcontrol/TrapSnapshotsGallery.vue'
 import GatewayFormModal from '@/components/pestcontrol/forms/GatewayFormModal.vue'
 import TrapFormModal from '@/components/pestcontrol/forms/TrapFormModal.vue'
 import { useGateways } from '@/composables/useGateways'
 import { useTraps } from '@/composables/useTraps'
-import { useFacilities } from '@/composables/useFacilities'
-import { useCustomers } from '@/composables/useCustomers'
-import { eventsService } from '@/services/events.service'
+import { usePhotoTraps } from '@/composables/usePhotoTraps'
+import { useBuildings } from '@/composables/useBuildings'
+import { trapSnapshotsService } from '@/services/trap-snapshots.service'
 import type { Gateway } from '@/types/gateway.types'
 import type { Trap } from '@/types/trap.types'
+import type { PhotoTrap } from '@/types/photo-trap.types'
+import type { TrapSnapshot } from '@/types/trap-snapshot.types'
 import PlugInIcon from '@/icons/PlugInIcon.vue'
 import BoxCubeIcon from '@/icons/BoxCubeIcon.vue'
 
+type AnyTrap = Trap | PhotoTrap
+
 const { gateways, loading: gatewaysLoading, fetchGateways, deleteGateway } = useGateways()
 const { traps, loading: trapsLoading, fetchTraps, deleteTrap } = useTraps()
-const { facilities, fetchFacilities } = useFacilities()
-const { customers, fetchCustomers } = useCustomers()
+const { photoTraps, loading: photoTrapsLoading, fetchPhotoTraps, deletePhotoTrap } = usePhotoTraps()
+const { buildings, fetchBuildings } = useBuildings()
 
 const activeTab = ref('gateways')
 const showGatewayModal = ref(false)
@@ -104,96 +124,66 @@ const showTrapModal = ref(false)
 const selectedGateway = ref<Gateway | undefined>(undefined)
 const selectedTrap = ref<Trap | undefined>(undefined)
 
-const tabs = computed<Tab[]>(() => [
-  {
-    id: 'gateways',
-    label: 'Шлюзы',
-    icon: PlugInIcon,
-    badge: gateways.value.length,
-  },
-  {
-    id: 'traps',
-    label: 'Ловушки',
-    icon: BoxCubeIcon,
-    badge: traps.value.length,
-  },
+const showPhotosModal = ref(false)
+const selectedPhotoTrapId = ref('')
+const trapSnapshots = ref<TrapSnapshot[]>([])
+const photosLoading = ref(false)
+
+const allTraps = computed<AnyTrap[]>(() => [
+  ...traps.value.map((t) => ({ ...t, device_type: 'mouse_trap' as const })),
+  ...photoTraps.value,
 ])
 
-// Gateway handlers
-const openCreateGatewayModal = () => {
-  selectedGateway.value = undefined
-  showGatewayModal.value = true
-}
+const tabs = computed<Tab[]>(() => [
+  { id: 'gateways', label: 'Шлюзы', icon: PlugInIcon, badge: gateways.value.length },
+  { id: 'traps', label: 'Ловушки', icon: BoxCubeIcon, badge: allTraps.value.length },
+])
 
-const handleEditGateway = (gateway: Gateway) => {
-  selectedGateway.value = gateway
-  showGatewayModal.value = true
-}
-
-const closeGatewayModal = () => {
-  showGatewayModal.value = false
-  selectedGateway.value = undefined
-}
-
-const handleGatewaySuccess = () => {
-  fetchGateways()
-}
+const openCreateGatewayModal = () => { selectedGateway.value = undefined; showGatewayModal.value = true }
+const handleEditGateway = (gateway: Gateway) => { selectedGateway.value = gateway; showGatewayModal.value = true }
+const closeGatewayModal = () => { showGatewayModal.value = false; selectedGateway.value = undefined }
+const handleGatewaySuccess = () => fetchGateways()
 
 const handleDeleteGateway = async (gateway: Gateway) => {
-  if (confirm(`Вы уверены, что хотите удалить шлюз "${gateway.name}"?`)) {
-    try {
-      await deleteGateway(gateway.id)
-    } catch (error) {
-      alert('Ошибка при удалении шлюза')
-    }
+  if (confirm(`Удалить шлюз "${gateway.hardware_id}"?`)) {
+    await deleteGateway(gateway.id)
   }
 }
 
-// Trap handlers
-const openCreateTrapModal = () => {
-  selectedTrap.value = undefined
-  showTrapModal.value = true
-}
+const openCreateTrapModal = () => { selectedTrap.value = undefined; showTrapModal.value = true }
+const closeTrapModal = () => { showTrapModal.value = false; selectedTrap.value = undefined }
+const handleTrapSuccess = () => { fetchTraps(); fetchPhotoTraps() }
 
-const handleEditTrap = (trap: Trap) => {
-  selectedTrap.value = trap
-  showTrapModal.value = true
-}
-
-const closeTrapModal = () => {
-  showTrapModal.value = false
-  selectedTrap.value = undefined
-}
-
-const handleTrapSuccess = () => {
-  fetchTraps()
-}
-
-const handleDeleteTrap = async (trap: Trap) => {
-  if (confirm(`Вы уверены, что хотите удалить ловушку "${trap.name}"?`)) {
-    try {
-      await deleteTrap(trap.id)
-    } catch (error) {
-      alert('Ошибка при удалении ловушки')
-    }
-  }
-}
-
-const handleTrigger = async (trap: Trap) => {
+const handleViewPhotos = async (trap: AnyTrap) => {
+  selectedPhotoTrapId.value = trap.hardware_id
+  trapSnapshots.value = []
+  showPhotosModal.value = true
+  photosLoading.value = true
   try {
-    await eventsService.triggerTest(trap.id ?? '')
-    // Уведомление придет автоматически через WebSocket
-    await fetchTraps() // Refresh to show updated catch count
-  } catch (error) {
-    console.error('Error triggering test event:', error)
-    alert('Ошибка при создании тестового события')
+    trapSnapshots.value = await trapSnapshotsService.getByTrapId(trap.id)
+  } finally {
+    photosLoading.value = false
+  }
+}
+
+const closePhotosModal = () => {
+  showPhotosModal.value = false
+  trapSnapshots.value = []
+}
+
+const handleDeleteAnyTrap = async (trap: AnyTrap) => {
+  if (!confirm(`Удалить ловушку "${trap.hardware_id}"?`)) return
+  if (trap.device_type === 'photo_trap') {
+    await deletePhotoTrap(trap.id)
+  } else {
+    await deleteTrap(trap.id)
   }
 }
 
 onMounted(() => {
   fetchGateways()
   fetchTraps()
-  fetchFacilities()
-  fetchCustomers()
+  fetchPhotoTraps()
+  fetchBuildings()
 })
 </script>

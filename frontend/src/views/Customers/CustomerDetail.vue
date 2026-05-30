@@ -1,252 +1,165 @@
 <template>
   <admin-layout>
-    <div v-if="loading" class="flex items-center justify-center py-12">
-      <div class="text-gray-600 dark:text-gray-400">Загрузка...</div>
-    </div>
+    <div v-if="loading" class="py-12 text-center text-gray-500 dark:text-gray-400">Загрузка...</div>
 
     <div v-else-if="customer" class="space-y-6">
-      <!-- Header -->
       <div>
-        <button
-          @click="$router.back()"
-          class="mb-2 flex items-center text-sm text-brand-500 hover:text-brand-600"
-        >
-          <svg class="mr-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
-          </svg>
-          Назад к списку
+        <button @click="$router.back()" class="mb-2 flex items-center text-sm text-brand-500 hover:text-brand-600">
+          ← Назад к списку
         </button>
         <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <h1 class="text-2xl font-bold text-gray-800 dark:text-white sm:text-3xl">
-            {{ customer.customer.name }}
-          </h1>
+          <h1 class="text-2xl font-bold text-gray-800 dark:text-white">{{ customer.name }}</h1>
           <div class="flex gap-2">
-            <button
-              @click="handleEdit"
-              class="flex-1 rounded-lg bg-brand-500 px-4 py-2 text-sm text-white hover:bg-brand-600 sm:flex-none"
-            >
-              <span class="hidden sm:inline">Редактировать</span>
-              <svg class="h-5 w-5 sm:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
-              </svg>
+            <button @click="showEditModal = true" class="rounded-lg bg-brand-500 px-4 py-2 text-sm text-white hover:bg-brand-600">
+              Редактировать
             </button>
-            <button
-              @click="handleDelete"
-              class="flex-1 rounded-lg bg-error-500 px-4 py-2 text-sm text-white hover:bg-error-600 sm:flex-none"
-            >
-              <span class="hidden sm:inline">Удалить</span>
-              <svg class="h-5 w-5 sm:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-              </svg>
+            <button @click="handleDelete" class="rounded-lg bg-error-500 px-4 py-2 text-sm text-white hover:bg-error-600">
+              Удалить
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Tabs -->
-      <Tabs v-model="activeTab" :tabs="tabs">
-        <!-- Overview Tab -->
-        <customer-overview-tab
-          v-if="activeTab === 'overview'"
-          :customer="customer.customer"
-          :facilities-count="customer.facilities_count"
-          :active-facilities="activeFacilitiesCount"
-          :total-gateways="totalGatewaysCount"
-        />
-
-        <!-- Facilities Tab -->
-        <div v-if="activeTab === 'facilities'">
-          <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Объекты</h3>
-            <p class="text-sm text-gray-500 dark:text-gray-400">
-              Создайте объект и укажите этого клиента в форме создания
-            </p>
-          </div>
-          <div v-if="customer.facilities_count === 0" class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
-            <div class="py-8 text-center text-gray-600 dark:text-gray-400">
-              Нет объектов у этого клиента
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
+          <h3 class="mb-4 text-lg font-semibold text-gray-800 dark:text-white">Информация о клиенте</h3>
+          <div class="space-y-3">
+            <div>
+              <p class="text-sm text-gray-500 dark:text-gray-400">Тип</p>
+              <p class="text-gray-800 dark:text-white">{{ CUSTOMER_TYPE_LABELS[customer.type] }}</p>
             </div>
-          </div>
-          <div v-else class="rounded-lg bg-white shadow-sm dark:bg-gray-800">
-            <div class="max-w-full overflow-x-auto">
-              <table class="w-full table-auto">
-                <thead>
-                  <tr class="border-b border-gray-200 bg-gray-50 text-left dark:border-gray-700 dark:bg-gray-700">
-                    <th class="px-6 py-4 font-medium text-gray-800 dark:text-white">Название</th>
-                    <th class="px-6 py-4 font-medium text-gray-800 dark:text-white">Тип</th>
-                    <th class="px-6 py-4 font-medium text-gray-800 dark:text-white">Город</th>
-                    <th class="px-6 py-4 font-medium text-gray-800 dark:text-white">Площадь</th>
-                    <th class="px-6 py-4 font-medium text-gray-800 dark:text-white">Статус</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr
-                    v-for="facility in customer.facilities"
-                    :key="facility.id"
-                    class="border-b border-gray-200 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800/50"
-                  >
-                    <td class="px-6 py-5">
-                      <router-link
-                        :to="`/facilities/${facility.id}`"
-                        class="font-medium text-brand-500 hover:text-brand-600"
-                      >
-                        {{ facility.name }}
-                      </router-link>
-                    </td>
-                    <td class="px-6 py-5">
-                      <span
-                        class="inline-flex items-center rounded-full px-3 py-1 text-sm font-medium"
-                        :class="getFacilityTypeClass(facility.type)"
-                      >
-                        {{ FACILITY_TYPE_LABELS[facility.type] }}
-                      </span>
-                    </td>
-                    <td class="px-6 py-5">
-                      <p class="text-gray-800 dark:text-white">{{ facility.address.city }}</p>
-                    </td>
-                    <td class="px-6 py-5">
-                      <p class="text-gray-800 dark:text-white">{{ facility.area }} м²</p>
-                    </td>
-                    <td class="px-6 py-5">
-                      <span
-                        class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-medium"
-                        :class="getFacilityStatusClass(facility.status)"
-                      >
-                        <span class="h-2 w-2 rounded-full" :class="getFacilityStatusDotClass(facility.status)"></span>
-                        {{ FACILITY_STATUS_LABELS[facility.status] }}
-                      </span>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+            <div>
+              <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
+              <a :href="`mailto:${customer.email}`" class="text-brand-500 hover:text-brand-600">{{ customer.email }}</a>
+            </div>
+            <div>
+              <p class="text-sm text-gray-500 dark:text-gray-400">Телефон</p>
+              <a :href="`tel:${customer.phone}`" class="text-brand-500 hover:text-brand-600">{{ customer.phone }}</a>
+            </div>
+            <div v-if="customer.tax_number">
+              <p class="text-sm text-gray-500 dark:text-gray-400">ИНН</p>
+              <p class="text-gray-800 dark:text-white">{{ customer.tax_number }}</p>
+            </div>
+            <div>
+              <p class="text-sm text-gray-500 dark:text-gray-400">Статус</p>
+              <span :class="customer.status === 'active' ? 'text-success-600' : 'text-gray-500'">
+                {{ CUSTOMER_STATUS_LABELS[customer.status] }}
+              </span>
             </div>
           </div>
         </div>
-      </Tabs>
+
+        <div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
+          <h3 class="mb-4 text-lg font-semibold text-gray-800 dark:text-white">Адрес для счетов</h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            {{ customer.billing_address.street }}, {{ customer.billing_address.city }},
+            {{ customer.billing_address.postal_code }}, {{ customer.billing_address.country }}
+          </p>
+        </div>
+      </div>
+
+      <!-- Branches with Buildings -->
+      <div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="text-lg font-semibold text-gray-800 dark:text-white">
+            Филиалы ({{ branches.length }})
+          </h3>
+          <router-link to="/buildings" class="text-sm text-brand-500 hover:text-brand-600">
+            Управление зданиями →
+          </router-link>
+        </div>
+
+        <div v-if="branchesLoading" class="py-4 text-center text-gray-500">Загрузка...</div>
+        <div v-else-if="branches.length === 0" class="py-4 text-center text-gray-500 dark:text-gray-400">
+          Нет филиалов у этого клиента
+        </div>
+        <div v-else class="space-y-4">
+          <div v-for="branch in branches" :key="branch.id" class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+            <p class="mb-2 font-medium text-gray-800 dark:text-white">{{ branch.name }}</p>
+            <div v-if="getBuildingsForBranch(branch.id).length === 0" class="text-sm text-gray-400">
+              Нет зданий в этом филиале
+            </div>
+            <div v-else class="space-y-1">
+              <div
+                v-for="building in getBuildingsForBranch(branch.id)"
+                :key="building.id"
+                class="flex items-center gap-2 text-sm"
+              >
+                <span class="text-gray-800 dark:text-white">{{ building.name }}</span>
+                <span class="text-gray-400">—</span>
+                <span class="text-gray-500 dark:text-gray-400">{{ building.address }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div v-if="customer.notes" class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
+        <h3 class="mb-2 text-lg font-semibold text-gray-800 dark:text-white">Примечания</h3>
+        <p class="text-gray-700 dark:text-gray-300">{{ customer.notes }}</p>
+      </div>
     </div>
 
     <customer-form-modal
       :is-open="showEditModal"
-      :customer="customer?.customer"
-      @close="closeEditModal"
-      @success="handleEditSuccess"
+      :customer="customer"
+      @close="showEditModal = false"
+      @success="fetchCustomerDetails"
     />
   </admin-layout>
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, computed } from 'vue'
+import { ref, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AdminLayout from '@/components/layout/AdminLayout.vue'
-import Tabs, { type Tab } from '@/components/ui/Tabs.vue'
 import CustomerFormModal from '@/components/pestcontrol/forms/CustomerFormModal.vue'
-import CustomerOverviewTab from '@/components/customers/CustomerOverviewTab.vue'
 import { customersService } from '@/services/customers.service'
 import { useCustomers } from '@/composables/useCustomers'
-import type { CustomerWithFacilities } from '@/types/customer.types'
-import { FACILITY_TYPE_LABELS, FACILITY_STATUS_LABELS } from '@/constants/labels'
-import GridIcon from '@/icons/GridIcon.vue'
-import PlugInIcon from '@/icons/PlugInIcon.vue'
+import { useBranches } from '@/composables/useBranches'
+import { useBuildings } from '@/composables/useBuildings'
+import type { Customer } from '@/types/customer.types'
+import type { Building } from '@/types/building.types'
+import { CUSTOMER_TYPE_LABELS, CUSTOMER_STATUS_LABELS } from '@/constants/labels'
 
 const route = useRoute()
 const router = useRouter()
 const { deleteCustomer } = useCustomers()
+const { branches, loading: branchesLoading, fetchBranches } = useBranches()
+const { buildings, fetchBuildings } = useBuildings()
 
-const customer = ref<CustomerWithFacilities | null>(null)
+const customer = ref<Customer | null>(null)
 const loading = ref(false)
 const showEditModal = ref(false)
-const activeTab = ref('overview')
 
-const tabs = computed<Tab[]>(() => [
-  {
-    id: 'overview',
-    label: 'Обзор',
-    icon: GridIcon,
-  },
-  {
-    id: 'facilities',
-    label: 'Объекты',
-    icon: PlugInIcon,
-    badge: customer.value?.facilities_count || 0,
-  },
-])
-
-const activeFacilitiesCount = computed(() => {
-  if (!customer.value) return 0
-  return customer.value.facilities.filter(f => f.status === 'active').length
-})
-
-const totalGatewaysCount = computed(() => {
-  // TODO: Calculate from facilities when gateway data is available
-  return 0
-})
+const getBuildingsForBranch = (branchId: string): Building[] =>
+  buildings.value.filter((b) => b.branch_id === branchId)
 
 const fetchCustomerDetails = async () => {
   loading.value = true
   try {
     const id = route.params.id as string
     customer.value = await customersService.getById(id)
-  } catch (error) {
-    console.error('Error fetching customer details:', error)
+    await fetchBranches(id)
+    await fetchBuildings()
+  } catch {
     alert('Ошибка при загрузке информации о клиенте')
   } finally {
     loading.value = false
   }
 }
 
-const handleEdit = () => {
-  showEditModal.value = true
-}
-
-const closeEditModal = () => {
-  showEditModal.value = false
-}
-
-const handleEditSuccess = () => {
-  fetchCustomerDetails()
-}
-
 const handleDelete = async () => {
   if (!customer.value) return
-
-  if (confirm(`Вы уверены, что хотите удалить клиента "${customer.value.customer.name}"? Это также удалит все связанные объекты, шлюзы и ловушки.`)) {
+  if (confirm(`Удалить клиента "${customer.value.name}"?`)) {
     try {
-      await deleteCustomer(customer.value.customer.id)
+      await deleteCustomer(customer.value.id)
       router.push('/customers')
-    } catch (error) {
+    } catch {
       alert('Ошибка при удалении клиента')
     }
   }
 }
 
-const getFacilityTypeClass = (type: string) => {
-  const classes = {
-    warehouse: 'bg-blue-50 text-blue-700 dark:bg-blue-900/20 dark:text-blue-400',
-    restaurant: 'bg-orange-50 text-orange-700 dark:bg-orange-900/20 dark:text-orange-400',
-    office: 'bg-purple-50 text-purple-700 dark:bg-purple-900/20 dark:text-purple-400',
-    retail: 'bg-green-50 text-green-700 dark:bg-green-900/20 dark:text-green-400',
-    industrial: 'bg-gray-50 text-gray-700 dark:bg-gray-900/20 dark:text-gray-400',
-  }
-  return classes[type as keyof typeof classes] || classes.office
-}
-
-const getFacilityStatusClass = (status: string) => {
-  const classes = {
-    active: 'bg-success-50 text-success-700 dark:bg-success-900/20 dark:text-success-400',
-    inactive: 'bg-gray-50 text-gray-700 dark:bg-gray-900/20 dark:text-gray-400',
-  }
-  return classes[status as keyof typeof classes] || classes.inactive
-}
-
-const getFacilityStatusDotClass = (status: string) => {
-  const classes = {
-    active: 'bg-success-500',
-    inactive: 'bg-gray-500',
-  }
-  return classes[status as keyof typeof classes] || classes.inactive
-}
-
-onMounted(() => {
-  fetchCustomerDetails()
-})
+onMounted(fetchCustomerDetails)
 </script>

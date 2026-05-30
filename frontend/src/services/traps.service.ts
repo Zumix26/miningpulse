@@ -1,5 +1,5 @@
 import apiClient from './api'
-import type { Trap, CreateTrapDto, UpdateTrapDto } from '@/types/api-helpers'
+import type { Trap, CreateTrapDto, UpdateTrapDto } from '@/types/trap.types'
 
 export const trapsService = {
   async getAll(): Promise<Trap[]> {

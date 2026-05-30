@@ -18,7 +18,7 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 const projectRoot = resolve(__dirname, '..')
 
-// Parse command line arguments
+// Parse Command line arguments
 const args = process.argv.slice(2)
 const urlArg = args.find(arg => arg.startsWith('--url='))
 const fileArg = args.find(arg => arg.startsWith('--file='))

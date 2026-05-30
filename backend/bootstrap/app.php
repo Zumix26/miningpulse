@@ -5,6 +5,8 @@ declare(strict_types=1);
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
+use Infrastructure\Console\Commands\ReceiveTrapSnapshotsCommand;
+use Infrastructure\Console\Commands\SimulateTrapSnapshotCommand;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -13,12 +15,14 @@ return Application::configure(basePath: dirname(__DIR__))
         channels: __DIR__.'/../routes/channels.php',
         health: '/up',
     )
+    ->withCommands([
+        ReceiveTrapSnapshotsCommand::class,
+        SimulateTrapSnapshotCommand::class,
+    ])
     ->withMiddleware(function (Middleware $middleware) {
         //
     })
-    ->withExceptions(function (Exceptions $exceptions) {
-        //
-    })
+    ->withExceptions(function (Exceptions $exceptions) {})
     ->registered(function ($app) {
         $app->useAppPath($app->basePath('src/Application'));
     })

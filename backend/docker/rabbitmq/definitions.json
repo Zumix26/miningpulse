@@ -1,0 +1,45 @@
+{
+  "vhosts": [{ "name": "/" }],
+  "users": [
+    {
+      "name": "admin",
+      "password": "2662",
+      "tags": "administrator"
+    }
+  ],
+  "permissions": [
+    {
+      "user": "admin",
+      "vhost": "/",
+      "configure": ".*",
+      "write": ".*",
+      "read": ".*"
+    }
+  ],
+  "queues": [
+    {
+      "name": "trap_photo_inbound",
+      "vhost": "/",
+      "durable": true,
+      "auto_delete": false,
+      "arguments": {}
+    },
+    {
+      "name": "trap_photo_jobs",
+      "vhost": "/",
+      "durable": true,
+      "auto_delete": false,
+      "arguments": {}
+    }
+  ],
+  "bindings": [
+    {
+      "source": "amq.topic",
+      "vhost": "/",
+      "destination": "trap_photo_inbound",
+      "destination_type": "queue",
+      "routing_key": "photo_trap.#",
+      "arguments": {}
+    }
+  ]
+}

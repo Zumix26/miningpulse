@@ -9,4 +9,5 @@ return [
     AppServiceProvider::class,
     DomainServiceProvider::class,
     EventServiceProvider::class,
+    'LaravelDoctrine\ORM\DoctrineServiceProvider',
 ];

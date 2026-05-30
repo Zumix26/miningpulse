@@ -13,14 +13,12 @@
       <customers-table
         :customers="customers"
         :loading="loading"
-        @edit="handleEdit"
         @delete="handleDelete"
       />
     </component-card>
 
     <customer-form-modal
       :is-open="showModal"
-      :customer="selectedCustomer"
       @close="closeModal"
       @success="handleSuccess"
     />
@@ -39,38 +37,16 @@ import type { Customer } from '@/types/customer.types'
 const { customers, loading, fetchCustomers, deleteCustomer } = useCustomers()
 
 const showModal = ref(false)
-const selectedCustomer = ref<Customer | undefined>(undefined)
 
-const openCreateModal = () => {
-  selectedCustomer.value = undefined
-  showModal.value = true
-}
-
-const handleEdit = (customer: Customer) => {
-  selectedCustomer.value = customer
-  showModal.value = true
-}
-
-const closeModal = () => {
-  showModal.value = false
-  selectedCustomer.value = undefined
-}
-
-const handleSuccess = () => {
-  fetchCustomers()
-}
+const openCreateModal = () => { showModal.value = true }
+const closeModal = () => { showModal.value = false }
+const handleSuccess = () => fetchCustomers()
 
 const handleDelete = async (customer: Customer) => {
-  if (confirm(`Вы уверены, что хотите удалить клиента "${customer.name}"?`)) {
-    try {
-      await deleteCustomer(customer.id)
-    } catch (error) {
-      alert('Ошибка при удалении клиента')
-    }
+  if (confirm(`Удалить клиента "${customer.name}"?`)) {
+    await deleteCustomer(customer.id)
   }
 }
 
-onMounted(() => {
-  fetchCustomers()
-})
+onMounted(() => fetchCustomers())
 </script>
