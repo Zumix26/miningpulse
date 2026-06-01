@@ -2,7 +2,7 @@
 
 // odsl-/home/nick/pest-control.pro/backend/src/Application/Listener/CheckBatteryLevel.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Listener\CheckBatteryLevel
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.0-8.4.21-1a7c552c646ab35f522a883d547d0a2e4f295ba46d1062a006b7fdea4753fe5b',
+   'variableKey' => 'v2-6.70.0.0-8.4.21-0a1d601bb31dda9ed98b4a74728ed63488c66729b657ea39f284b82f6c2a13c9',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 11,
-    'endLine' => 42,
+    'endLine' => 33,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -63,22 +63,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '\'monitoring\'',
           'attributes' => 
           array (
-            'startLine' => 16,
-            'endLine' => 16,
-            'startTokenPos' => 52,
-            'startFilePos' => 328,
-            'endTokenPos' => 52,
-            'endFilePos' => 339,
+            'startLine' => 13,
+            'endLine' => 13,
+            'startTokenPos' => 50,
+            'startFilePos' => 255,
+            'endTokenPos' => 50,
+            'endFilePos' => 266,
           ),
         ),
-        'docComment' => '/**
- * The name of the queue the job should be sent to.
- */',
+        'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 16,
-        'endLine' => 16,
+        'startLine' => 13,
+        'endLine' => 13,
         'startColumn' => 5,
         'endColumn' => 40,
         'isPromoted' => false,
@@ -108,22 +106,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '3',
           'attributes' => 
           array (
-            'startLine' => 21,
-            'endLine' => 21,
-            'startTokenPos' => 65,
-            'startFilePos' => 436,
-            'endTokenPos' => 65,
-            'endFilePos' => 436,
+            'startLine' => 15,
+            'endLine' => 15,
+            'startTokenPos' => 61,
+            'startFilePos' => 294,
+            'endTokenPos' => 61,
+            'endFilePos' => 294,
           ),
         ),
-        'docComment' => '/**
- * The number of times the job may be attempted.
- */',
+        'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 21,
-        'endLine' => 21,
+        'startLine' => 15,
+        'endLine' => 15,
         'startColumn' => 5,
         'endColumn' => 26,
         'isPromoted' => false,
@@ -153,22 +149,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '60',
           'attributes' => 
           array (
-            'startLine' => 26,
-            'endLine' => 26,
-            'startTokenPos' => 78,
-            'startFilePos' => 544,
-            'endTokenPos' => 78,
-            'endFilePos' => 545,
+            'startLine' => 17,
+            'endLine' => 17,
+            'startTokenPos' => 72,
+            'startFilePos' => 324,
+            'endTokenPos' => 72,
+            'endFilePos' => 325,
           ),
         ),
-        'docComment' => '/**
- * The number of seconds to wait before retrying the job.
- */',
+        'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 26,
-        'endLine' => 26,
+        'startLine' => 17,
+        'endLine' => 17,
         'startColumn' => 5,
         'endColumn' => 29,
         'isPromoted' => false,
@@ -193,8 +187,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 28,
-        'endLine' => 28,
+        'startLine' => 19,
+        'endLine' => 19,
         'startColumn' => 5,
         'endColumn' => 36,
         'couldThrow' => false,
@@ -222,7 +216,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
               'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
               'data' => 
               array (
-                'name' => 'Domain\\Events\\TrapTriggered',
+                'name' => 'Domain\\Events\\RodentCaught',
                 'isIdentifier' => false,
               ),
             ),
@@ -232,10 +226,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 30,
-            'endLine' => 30,
+            'startLine' => 21,
+            'endLine' => 21,
             'startColumn' => 28,
-            'endColumn' => 47,
+            'endColumn' => 46,
             'parameterIndex' => 0,
             'isOptional' => false,
           ),
@@ -254,8 +248,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 30,
-        'endLine' => 41,
+        'startLine' => 21,
+        'endLine' => 32,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

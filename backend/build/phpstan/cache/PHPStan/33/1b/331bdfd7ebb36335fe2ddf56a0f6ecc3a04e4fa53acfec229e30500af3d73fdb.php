@@ -2,7 +2,7 @@
 
 // odsl-/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/DomainServiceProvider.php-PHPStan\BetterReflection\Reflection\ReflectionClass-Infrastructure\Providers\DomainServiceProvider
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.0-8.4.21-9693c256f0baca9bb68f2af2d1d8fcf8ce730b882981366dc62a38a7d714c3bb',
+   'variableKey' => 'v2-6.70.0.0-8.4.21-27c5c1e95e23828e89133474ec834697fa289ed1fbb708d054266f77f05e271d',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 24,
-    'endLine' => 42,
+    'startLine' => 25,
+    'endLine' => 45,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Support\\ServiceProvider',
@@ -65,8 +65,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 26,
-        'endLine' => 31,
+        'startLine' => 27,
+        'endLine' => 32,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -100,8 +100,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 33,
-        'endLine' => 41,
+        'startLine' => 34,
+        'endLine' => 44,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

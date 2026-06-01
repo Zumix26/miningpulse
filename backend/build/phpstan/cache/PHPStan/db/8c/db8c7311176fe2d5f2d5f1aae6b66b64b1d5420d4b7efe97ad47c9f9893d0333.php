@@ -16,6 +16,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'registerphototrapcommand' => 'App\\Command\\RegisterPhotoTrapCommand',
           'phototrapresponsedto' => 'App\\DTO\\PhotoTrapResponseDTO',
           'getphototraplist' => 'App\\Query\\GetPhotoTrapList',
+          'exception' => 'Doctrine\\DBAL\\Exception',
           'phototrap' => 'Domain\\Entity\\PhotoTrap',
           'jsonresponse' => 'Illuminate\\Http\\JsonResponse',
           'controller' => 'Illuminate\\Routing\\Controller',
@@ -47,6 +48,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'registerphototrapcommand' => 'App\\Command\\RegisterPhotoTrapCommand',
           'phototrapresponsedto' => 'App\\DTO\\PhotoTrapResponseDTO',
           'getphototraplist' => 'App\\Query\\GetPhotoTrapList',
+          'exception' => 'Doctrine\\DBAL\\Exception',
           'phototrap' => 'Domain\\Entity\\PhotoTrap',
           'jsonresponse' => 'Illuminate\\Http\\JsonResponse',
           'controller' => 'Illuminate\\Routing\\Controller',
@@ -78,6 +80,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'registerphototrapcommand' => 'App\\Command\\RegisterPhotoTrapCommand',
           'phototrapresponsedto' => 'App\\DTO\\PhotoTrapResponseDTO',
           'getphototraplist' => 'App\\Query\\GetPhotoTrapList',
+          'exception' => 'Doctrine\\DBAL\\Exception',
           'phototrap' => 'Domain\\Entity\\PhotoTrap',
           'jsonresponse' => 'Illuminate\\Http\\JsonResponse',
           'controller' => 'Illuminate\\Routing\\Controller',
@@ -109,6 +112,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'registerphototrapcommand' => 'App\\Command\\RegisterPhotoTrapCommand',
           'phototrapresponsedto' => 'App\\DTO\\PhotoTrapResponseDTO',
           'getphototraplist' => 'App\\Query\\GetPhotoTrapList',
+          'exception' => 'Doctrine\\DBAL\\Exception',
           'phototrap' => 'Domain\\Entity\\PhotoTrap',
           'jsonresponse' => 'Illuminate\\Http\\JsonResponse',
           'controller' => 'Illuminate\\Routing\\Controller',
@@ -134,7 +138,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Controllers/Api/V1/PhotoTrapController.php' => '2f544dfad7e903ce5ee7e161171772977c9399a579d0f9d0a5554977386d5648',
+      '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Controllers/Api/V1/PhotoTrapController.php' => '948ee2f62587ba17192f06a15b9899c9bd3e54da60a1630554991d38428c3e4b',
     ),
   ),
 ));

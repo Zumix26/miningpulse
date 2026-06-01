@@ -2,7 +2,7 @@
 
 // odsl-/home/nick/pest-control.pro/backend/src/Application/Handler/RecordTrapSnapshotHandler.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Handler\RecordTrapSnapshotHandler
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.0-8.4.21-7ad9b70459775005290434ba41dc0ba68c8dace1883281700780346f09dd4483',
+   'variableKey' => 'v2-6.70.0.0-8.4.21-63ed812797aa0bde5c478caece5adefd2a5c5ac03bd80826545d2df212155868',
    'data' => 
   array (
     'locatedSource' => 

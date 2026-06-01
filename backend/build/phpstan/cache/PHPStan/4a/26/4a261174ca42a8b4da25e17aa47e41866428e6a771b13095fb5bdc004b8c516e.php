@@ -2,7 +2,7 @@
 
 // odsl-/home/nick/pest-control.pro/backend/src/Application/Handler/RegisterMouseTrapHandler.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Handler\RegisterMouseTrapHandler
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.0-8.4.21-b669aaf9a5c4c99806150daff8593c3bf9ff6b8dcd14bb89184c0647116598e3',
+   'variableKey' => 'v2-6.70.0.0-8.4.21-c156f6cc1e8d4f16dc14b4a1c3e65874820ada38f7d43c111e43e9b87beca86e',
    'data' => 
   array (
     'locatedSource' => 

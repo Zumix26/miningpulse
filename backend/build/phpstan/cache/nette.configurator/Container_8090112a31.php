@@ -1,14 +1,14 @@
 <?php
-// source: phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.neon
-// source: phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon
-// source: /var/www/phpstan.neon
+// source: phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.neon
+// source: phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon
+// source: /home/nick/pest-control.pro/backend/phpstan.neon
 // source: array
 
 /** @noinspection PhpParamsInspection,PhpMethodMayBeStaticInspection */
 
 declare(strict_types=1);
 
-class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
+class Container_8090112a31 extends _PHPStan_c161e9ff7\Nette\DI\Container
 {
 	protected $tags = [
 		'phpstan.rules.rule' => [
@@ -2593,27 +2593,27 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			$this->getService('0146'),
 			$this->getService('0132'),
 			$this->getParameter('analysedPaths'),
-			'/var/www',
+			'/home/nick/pest-control.pro/backend',
 			($this->getParameter('sysGetTempDir')) . '/phpstan-fixer',
-			['/var/www'],
+			['/home/nick/pest-control.pro/backend'],
 			[
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
-				'/var/www/phpstan.neon',
-				'/var/www/vendor/larastan/larastan/extension.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
+				'/home/nick/pest-control.pro/backend/phpstan.neon',
+				'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/extension.neon',
 			],
 			null,
 			[
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
-				'/var/www/vendor/larastan/larastan/bootstrap.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
+				'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/bootstrap.php',
 			],
 			null,
 			'5',
@@ -2692,11 +2692,14 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 	public function createService011(): PHPStan\DependencyInjection\DerivativeContainerFactory
 	{
 		return new PHPStan\DependencyInjection\DerivativeContainerFactory(
-			'/var/www',
-			'/var/www/build/phpstan',
-			['phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon', '/var/www/phpstan.neon'],
+			'/home/nick/pest-control.pro/backend',
+			'/home/nick/pest-control.pro/backend/build/phpstan',
+			[
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
+				'/home/nick/pest-control.pro/backend/phpstan.neon',
+			],
 			$this->getParameter('analysedPaths'),
-			['/var/www'],
+			['/home/nick/pest-control.pro/backend'],
 			$this->getParameter('analysedPathsFromConfig'),
 			'5',
 			null,
@@ -2763,7 +2766,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createService021(): PHPStan\Php\PhpVersionFactoryFactory
 	{
-		return new PHPStan\Php\PhpVersionFactoryFactory(null, ['/var/www']);
+		return new PHPStan\Php\PhpVersionFactoryFactory(null, ['/home/nick/pest-control.pro/backend']);
 	}
 
 
@@ -2775,13 +2778,13 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createService023(): PHPStan\Php\ComposerPhpVersionFactory
 	{
-		return new PHPStan\Php\ComposerPhpVersionFactory(['/var/www']);
+		return new PHPStan\Php\ComposerPhpVersionFactory(['/home/nick/pest-control.pro/backend']);
 	}
 
 
 	public function createService024(): PHPStan\File\FileHelper
 	{
-		return new PHPStan\File\FileHelper('/var/www');
+		return new PHPStan\File\FileHelper('/home/nick/pest-control.pro/backend');
 	}
 
 
@@ -2802,7 +2805,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 	{
 		return new PHPStan\File\FileExcluderFactory(
 			$this->getService('0446'),
-			['analyseAndScan' => ['/var/www/vendor'], 'analyse' => []]
+			['analyseAndScan' => ['/home/nick/pest-control.pro/backend/vendor'], 'analyse' => []]
 		);
 	}
 
@@ -3637,7 +3640,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			[],
 			[],
 			$this->getParameter('analysedPaths'),
-			['/var/www'],
+			['/home/nick/pest-control.pro/backend'],
 			$this->getParameter('analysedPathsFromConfig'),
 			false,
 			$this->getParameter('singleReflectionFile')
@@ -3687,38 +3690,38 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			$this->getService('08'),
 			$this->getService('024'),
 			[
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Memcached.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Redis.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionAttribute.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionClassConstant.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionFunctionAbstract.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionMethod.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionParameter.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionProperty.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/iterable.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ArrayObject.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/WeakReference.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ext-ds.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ImagickPixel.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/PDOStatement.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/date.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ibm_db2.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/mysqli.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/zip.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/dom.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/spl.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/SplObjectStorage.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Exception.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/arrayFunctions.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/core.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/typeCheckingFunctions.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Countable.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/file.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_client.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_server.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ctype.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Memcached.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Redis.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionAttribute.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionClassConstant.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionFunctionAbstract.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionMethod.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionParameter.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionProperty.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/iterable.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ArrayObject.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/WeakReference.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ext-ds.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ImagickPixel.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/PDOStatement.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/date.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ibm_db2.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/mysqli.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/zip.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/dom.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/spl.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/SplObjectStorage.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Exception.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/arrayFunctions.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/core.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/typeCheckingFunctions.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Countable.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/file.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_client.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_server.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ctype.stub',
 			],
-			['/var/www']
+			['/home/nick/pest-control.pro/backend']
 		);
 	}
 
@@ -3880,7 +3883,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createService0152(): PHPStan\Analyser\ResultCache\ResultCacheClearer
 	{
-		return new PHPStan\Analyser\ResultCache\ResultCacheClearer('/var/www/build/phpstan/resultCache.php');
+		return new PHPStan\Analyser\ResultCache\ResultCacheClearer('/home/nick/pest-control.pro/backend/build/phpstan/resultCache.php');
 	}
 
 
@@ -5742,7 +5745,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5762,7 +5765,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5810,7 +5813,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5867,7 +5870,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5933,7 +5936,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5958,7 +5961,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5978,7 +5981,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -5998,7 +6001,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_fe4fcf2f8b $container)
+			public function __construct(Container_8090112a31 $container)
 			{
 				$this->container = $container;
 			}
@@ -6012,18 +6015,18 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 					$this->container->getService('fileFinderScan'),
 					$this->container->getService('0132'),
 					$this->container->getService('024'),
-					'/var/www/build/phpstan/resultCache.php',
+					'/home/nick/pest-control.pro/backend/build/phpstan/resultCache.php',
 					$this->container->getParameter('analysedPaths'),
 					$this->container->getParameter('analysedPathsFromConfig'),
-					['/var/www'],
+					['/home/nick/pest-control.pro/backend'],
 					'5',
 					null,
 					[
-						'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
-						'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
-						'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
-						'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
-						'/var/www/vendor/larastan/larastan/bootstrap.php',
+						'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
+						'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
+						'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
+						'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
+						'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/bootstrap.php',
 					],
 					[],
 					[],
@@ -6223,7 +6226,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createService0482(): PHPStan\Rules\Keywords\RequireFileExistsRule
 	{
-		return new PHPStan\Rules\Keywords\RequireFileExistsRule('/var/www');
+		return new PHPStan\Rules\Keywords\RequireFileExistsRule('/home/nick/pest-control.pro/backend');
 	}
 
 
@@ -9016,7 +9019,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createService0891(): Larastan\Larastan\Properties\MigrationCache
 	{
-		return new Larastan\Larastan\Properties\MigrationCache('/var/www/build/phpstan', false);
+		return new Larastan\Larastan\Properties\MigrationCache('/home/nick/pest-control.pro/backend/build/phpstan', false);
 	}
 
 
@@ -9370,11 +9373,11 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createServiceCacheStorage(): PHPStan\Cache\FileCacheStorage
 	{
-		return new PHPStan\Cache\FileCacheStorage('/var/www/build/phpstan/cache/PHPStan');
+		return new PHPStan\Cache\FileCacheStorage('/home/nick/pest-control.pro/backend/build/phpstan/cache/PHPStan');
 	}
 
 
-	public function createServiceContainer(): Container_fe4fcf2f8b
+	public function createServiceContainer(): Container_8090112a31
 	{
 		return $this;
 	}
@@ -9551,7 +9554,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createServiceParentDirectoryRelativePathHelper(): PHPStan\File\ParentDirectoryRelativePathHelper
 	{
-		return new PHPStan\File\ParentDirectoryRelativePathHelper('/var/www');
+		return new PHPStan\File\ParentDirectoryRelativePathHelper('/home/nick/pest-control.pro/backend');
 	}
 
 
@@ -9597,17 +9600,17 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			$this->getService('020'),
 			null,
 			$this->getService('024'),
-			['/var/www'],
+			['/home/nick/pest-control.pro/backend'],
 			[
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
-				'/var/www/phpstan.neon',
-				'/var/www/vendor/larastan/larastan/extension.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
+				'/home/nick/pest-control.pro/backend/phpstan.neon',
+				'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/extension.neon',
 			],
 			$this->getService('023'),
 			$this->getService('simpleRelativePathHelper')
@@ -9637,7 +9640,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 	{
 		return new PHPStan\File\FuzzyRelativePathHelper(
 			$this->getService('parentDirectoryRelativePathHelper'),
-			'/var/www',
+			'/home/nick/pest-control.pro/backend',
 			$this->getParameter('analysedPaths')
 		);
 	}
@@ -9669,7 +9672,7 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 
 	public function createServiceSimpleRelativePathHelper(): PHPStan\File\SimpleRelativePathHelper
 	{
-		return new PHPStan\File\SimpleRelativePathHelper('/var/www');
+		return new PHPStan\File\SimpleRelativePathHelper('/home/nick/pest-control.pro/backend');
 	}
 
 
@@ -9738,15 +9741,15 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 	{
 		return [
 			'bootstrapFiles' => [
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
-				'/var/www/vendor/larastan/larastan/bootstrap.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionUnionType.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionAttribute.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/Attribute85.php',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/runtime/ReflectionIntersectionType.php',
+				'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/bootstrap.php',
 			],
-			'excludePaths' => ['analyseAndScan' => ['/var/www/vendor'], 'analyse' => []],
+			'excludePaths' => ['analyseAndScan' => ['/home/nick/pest-control.pro/backend/vendor'], 'analyse' => []],
 			'level' => 5,
-			'paths' => ['/var/www/src'],
+			'paths' => ['/home/nick/pest-control.pro/backend/src'],
 			'exceptions' => [
 				'implicitThrows' => true,
 				'reportUncheckedExceptionDeadCatch' => true,
@@ -9858,40 +9861,40 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			'typeAliases' => [],
 			'universalObjectCratesClasses' => ['stdClass', 'Illuminate\Http\Request', 'Illuminate\Support\Optional'],
 			'stubFiles' => [
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Memcached.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Redis.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionAttribute.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionClassConstant.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionFunctionAbstract.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionMethod.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionParameter.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionProperty.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/iterable.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ArrayObject.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/WeakReference.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ext-ds.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ImagickPixel.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/PDOStatement.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/date.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ibm_db2.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/mysqli.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/zip.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/dom.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/spl.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/SplObjectStorage.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Exception.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/arrayFunctions.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/core.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/typeCheckingFunctions.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/Countable.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/file.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_client.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_server.stub',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/stubs/ctype.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Memcached.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Redis.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionAttribute.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionClassConstant.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionFunctionAbstract.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionMethod.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionParameter.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ReflectionProperty.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/iterable.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ArrayObject.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/WeakReference.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ext-ds.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ImagickPixel.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/PDOStatement.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/date.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ibm_db2.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/mysqli.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/zip.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/dom.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/spl.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/SplObjectStorage.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Exception.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/arrayFunctions.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/core.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/typeCheckingFunctions.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/Countable.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/file.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_client.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/stream_socket_server.stub',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/stubs/ctype.stub',
 			],
 			'earlyTerminatingMethodCalls' => [],
 			'earlyTerminatingFunctionCalls' => ['abort', 'dd'],
-			'resultCachePath' => '/var/www/build/phpstan/resultCache.php',
+			'resultCachePath' => '/home/nick/pest-control.pro/backend/build/phpstan/resultCache.php',
 			'resultCacheSkipIfOlderThanDays' => 7,
 			'resultCacheChecksProjectExtensionFilesDependencies' => false,
 			'dynamicConstantNames' => [
@@ -9992,93 +9995,109 @@ class Container_fe4fcf2f8b extends _PHPStan_c161e9ff7\Nette\DI\Container
 			'checkAuthCallsWhenInRequestScope' => false,
 			'parseModelCastsMethod' => false,
 			'enableMigrationCache' => false,
-			'tmpDir' => '/var/www/build/phpstan',
+			'tmpDir' => '/home/nick/pest-control.pro/backend/build/phpstan',
 			'debugMode' => true,
 			'productionMode' => false,
-			'tempDir' => '/var/www/build/phpstan',
-			'rootDir' => '/var/www/vendor/phpstan/phpstan',
-			'currentWorkingDirectory' => '/var/www',
+			'tempDir' => '/home/nick/pest-control.pro/backend/build/phpstan',
+			'rootDir' => '/home/nick/pest-control.pro/backend/vendor/phpstan/phpstan',
+			'currentWorkingDirectory' => '/home/nick/pest-control.pro/backend',
 			'cliArgumentsVariablesRegistered' => true,
 			'additionalConfigFiles' => [
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
-				'/var/www/phpstan.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
+				'/home/nick/pest-control.pro/backend/phpstan.neon',
 			],
 			'allConfigFiles' => [
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
-				'phar:///var/www/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
-				'/var/www/phpstan.neon',
-				'/var/www/vendor/larastan/larastan/extension.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/parametersSchema.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level5.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level4.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level3.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level2.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level1.neon',
+				'phar:///home/nick/pest-control.pro/backend/vendor/phpstan/phpstan/phpstan.phar/conf/config.level0.neon',
+				'/home/nick/pest-control.pro/backend/phpstan.neon',
+				'/home/nick/pest-control.pro/backend/vendor/larastan/larastan/extension.neon',
 			],
-			'composerAutoloaderProjectPaths' => ['/var/www'],
+			'composerAutoloaderProjectPaths' => ['/home/nick/pest-control.pro/backend'],
 			'generateBaselineFile' => null,
 			'usedLevel' => '5',
 			'cliAutoloadFile' => null,
 			'env' => [
+				'TERM_SESSION_ID' => '1ef8fc7f-215a-49ab-bcde-0be82fe6e371',
 				'VITE_REVERB_SCHEME' => 'http',
 				'REDIS_PORT' => '6379',
-				'PHP_INI_SCAN_DIR' => '',
+				'AI_AGENT' => 'claude-code_2-1-158_agent',
+				'USER' => 'nick',
+				'CLAUDE_CODE_ENTRYPOINT' => 'cli',
 				'DB_CONNECTION' => 'pgsql',
 				'REVERB_PORT' => '8080',
+				'GIT_EDITOR' => 'true',
 				'APP_DEBUG' => 'true',
 				'L5_SWAGGER_UI_DOC_EXPANSION' => 'list',
-				'HOSTNAME' => 'd4b8ed7fe5d6',
-				'PHP_INI_DIR' => '/usr/local/etc/php',
 				'APP_URL' => 'http://localhost:8000',
 				'DB_PORT' => '5432',
-				'VITE_REVERB_PORT' => '8080',
 				'SHLVL' => '1',
-				'HOME' => '/root',
+				'VITE_REVERB_PORT' => '8080',
+				'HOME' => '/home/nick',
 				'REDIS_CLIENT' => 'predis',
+				'TERMINAL_EMULATOR' => 'JetBrains-JediTerm',
 				'BROADCAST_DRIVER' => 'redis',
-				'PHP_LDFLAGS' => '-Wl,-O1 -pie',
 				'DB_DATABASE' => 'my_project_db',
-				'PHP_CFLAGS' => '-fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64',
 				'APP_NAME' => 'IoT Pest Control System',
 				'RABBITMQ_QUEUE' => 'default',
-				'PHP_VERSION' => '8.4.21',
+				'WSL_DISTRO_NAME' => 'Ubuntu',
 				'L5_SWAGGER_GENERATE_ALWAYS' => 'true',
 				'SESSION_DRIVER' => 'cookie',
-				'GPG_KEYS' => 'AFD8691FDAEDF03BDF6E460563F15A9B715376CA 9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6 0616E93D95AF471243E26761770426E17EBBB3DD',
+				'WAYLAND_DISPLAY' => 'wayland-0',
+				'TMPDIR' => '/tmp/claude-1000',
 				'SHELL_VERBOSITY' => '0',
 				'DB_USERNAME' => 'user_name',
-				'PHP_CPPFLAGS' => '-fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64',
-				'PHP_ASC_URL' => 'https://www.php.net/distributions/php-8.4.21.tar.xz.asc',
+				'LOGNAME' => 'nick',
 				'RABBITMQ_PASSWORD' => '2662',
+				'NAME' => 'DESKTOP-CD67LP8',
+				'WSL_INTEROP' => '/run/WSL/607_interop',
+				'PULSE_SERVER' => 'unix:/mnt/wslg/PulseServer',
+				'_' => './vendor/bin/phpstan',
 				'TRAP_PHOTO_API_KEY' => '2662',
-				'PHP_URL' => 'https://www.php.net/distributions/php-8.4.21.tar.xz',
 				'CACHE_DRIVER' => 'redis',
+				'TERM' => 'xterm-256color',
 				'COLUMNS' => '80',
 				'RABBITMQ_HOST' => 'rabbitmq',
+				'TMPPREFIX' => '/tmp/claude-1000/zsh',
 				'RABBITMQ_USER' => 'admin',
-				'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin',
-				'XDEBUG_HANDLER_SETTINGS' => '/tmp/5rkert8878v59bBOOpl|1|*|*|:/usr/local/etc/php/conf.d/docker-fpm.ini:/usr/local/etc/php/conf.d/docker-php-ext-bcmath.ini:/usr/local/etc/php/conf.d/docker-php-ext-gd.ini:/usr/local/etc/php/conf.d/docker-php-ext-opcache.ini:/usr/local/etc/php/conf.d/docker-php-ext-pdo_pgsql.ini:/usr/local/etc/php/conf.d/docker-php-ext-sockets.ini:/usr/local/etc/php/conf.d/docker-php-ext-sodium.ini:/usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini:/usr/local/etc/php/conf.d/docker-php-ext-zip.ini|3.5.1',
+				'PATH' => '/home/nick/.npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program files/bin:/mnt/d/Program files/libnvvp:/mnt/c/Python313/Scripts/:/mnt/c/Python313/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/compiler:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.1.1/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/PuTTY/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/Program Files/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Users/levan/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/levan/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/levan/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/levan/AppData/Roaming/npm:/mnt/c/php:/mnt/c/Users/levan/AppData/Roaming/Composer/vendor/bin:/mnt/c/Program Files/OpenSSL-Win64/bin:/mnt/c/Program Files/MySQL/MySQL Server 9.5/bin:/mnt/d/Program files/cursor/resources/app/bin:/snap/bin',
+				'CLAUDE_CODE_TMPDIR' => '/tmp/claude-1000',
 				'REVERB_APP_ID' => '614402',
+				'COREPACK_ENABLE_AUTO_PIN' => '0',
+				'XDG_RUNTIME_DIR' => '/mnt/wslg/runtime-dir',
 				'REVERB_APP_SECRET' => 'aqkrekgspi8ypmh9ntoh',
-				'PHPRC' => '/tmp/5rkert8878v59bBOOpl',
+				'CLAUDE_EFFORT' => 'high',
+				'DISPLAY' => ':0',
+				'NoDefaultCurrentDirectoryInExePath' => '1',
+				'LANG' => 'C.UTF-8',
 				'RABBITMQ_PORT' => '5672',
 				'RABBITMQ_VHOST' => '/',
+				'SHELL' => '/bin/bash',
 				'BROADCAST_CONNECTION' => 'reverb',
-				'PHPSTAN_ORIGINAL_INIS' => ':/usr/local/etc/php/conf.d/docker-fpm.ini:/usr/local/etc/php/conf.d/docker-php-ext-bcmath.ini:/usr/local/etc/php/conf.d/docker-php-ext-gd.ini:/usr/local/etc/php/conf.d/docker-php-ext-opcache.ini:/usr/local/etc/php/conf.d/docker-php-ext-pdo_pgsql.ini:/usr/local/etc/php/conf.d/docker-php-ext-sockets.ini:/usr/local/etc/php/conf.d/docker-php-ext-sodium.ini:/usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini:/usr/local/etc/php/conf.d/docker-php-ext-zip.ini',
+				'CLAUDE_CODE_SESSION_ID' => 'b1cf4c88-8d55-4352-bd11-3a09e6836c1a',
+				'CLAUDECODE' => '1',
 				'REDIS_PASSWORD' => 'null',
+				'PWD' => '/home/nick/pest-control.pro/backend',
 				'APP_ENV' => 'local',
-				'PHPIZE_DEPS' => "autoconf \t\tdpkg-dev dpkg \t\tfile \t\tg++ \t\tgcc \t\tlibc-dev \t\tmake \t\tpkgconf \t\tre2c",
 				'APP_KEY' => 'base64:onaGVLDCDY73+attNDb8f9CcON6LTlINJWJIaXeIv2k=',
 				'DB_PASSWORD' => 'user_password',
 				'REDIS_HOST' => 'redis',
-				'PWD' => '/var/www',
-				'PHP_SHA256' => '7cf5d8ab12c3b2016875bcfaec71bef1ef0b07bed6148f2c447577074431f984',
+				'XDG_DATA_DIRS' => '/usr/local/share:/usr/share:/var/lib/snapd/desktop',
+				'CLAUDE_CODE_EXECPATH' => '/home/nick/.npm-global/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe',
 				'REVERB_HOST' => '127.0.0.1',
 				'LINES' => '50',
 				'REVERB_APP_KEY' => 'wqzsefqbrjh48r0kcpau',
 				'DB_HOST' => 'db',
 				'QUEUE_CONNECTION' => 'rabbitmq',
 				'REVERB_SCHEME' => 'http',
+				'WSL2_GUI_APPS_ENABLED' => '1',
+				'HOSTTYPE' => 'x86_64',
 				'VITE_REVERB_HOST' => '127.0.0.1',
+				'WSLENV' => 'TERMINAL_EMULATOR/u:TERM_SESSION_ID/u',
 				'VITE_REVERB_APP_KEY' => 'wqzsefqbrjh48r0kcpau',
 			],
 		];

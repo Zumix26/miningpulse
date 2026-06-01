@@ -2,7 +2,7 @@
 
 // odsl-/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php-PHPStan\BetterReflection\Reflection\ReflectionClass-Infrastructure\Providers\EventServiceProvider
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.0-8.4.21-c246615e941f0b07e126f3200fe279f0c0c715b53833e6da419b22f6994c9231',
+   'variableKey' => 'v2-6.70.0.0-8.4.21-73b9e062584fc294f1d96ddaa19f28046d1507cab69b843474b4da86649545b9',
    'data' => 
   array (
     'locatedSource' => 
@@ -51,15 +51,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'type' => NULL,
         'default' => 
         array (
-          'code' => '[\\Domain\\Events\\TrapTriggered::class => [\\App\\Listener\\CheckBatteryLevel::class, \\App\\Listener\\SendTrapTriggeredNotification::class], \\Domain\\Events\\LowBatteryDetected::class => [\\App\\Listener\\SendLowBatteryNotification::class]]',
+          'code' => '[\\Domain\\Events\\RodentCaught::class => [\\App\\Listener\\CheckBatteryLevel::class, \\App\\Listener\\SendRodentCaughtNotification::class], \\Domain\\Events\\LowBatteryDetected::class => [\\App\\Listener\\SendLowBatteryNotification::class]]',
           'attributes' => 
           array (
             'startLine' => 16,
             'endLine' => 24,
             'startTokenPos' => 67,
-            'startFilePos' => 439,
+            'startFilePos' => 437,
             'endTokenPos' => 106,
-            'endFilePos' => 675,
+            'endFilePos' => 671,
           ),
         ),
         'docComment' => NULL,

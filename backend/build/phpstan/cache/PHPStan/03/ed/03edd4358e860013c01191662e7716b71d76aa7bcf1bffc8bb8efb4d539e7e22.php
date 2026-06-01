@@ -23,7 +23,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/DomainServiceProvider.php' => 
     array (
-      0 => '9693c256f0baca9bb68f2af2d1d8fcf8ce730b882981366dc62a38a7d714c3bb',
+      0 => '27c5c1e95e23828e89133474ec834697fa289ed1fbb708d054266f77f05e271d',
       1 => 
       array (
         0 => 'infrastructure\\providers\\domainserviceprovider',
@@ -39,7 +39,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Infrastructure/Providers/EventServiceProvider.php' => 
     array (
-      0 => 'c246615e941f0b07e126f3200fe279f0c0c715b53833e6da419b22f6994c9231',
+      0 => '73b9e062584fc294f1d96ddaa19f28046d1507cab69b843474b4da86649545b9',
       1 => 
       array (
         0 => 'infrastructure\\providers\\eventserviceprovider',
@@ -463,24 +463,6 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
-    '/home/nick/pest-control.pro/backend/src/Domain/Events/TrapTriggered.php' => 
-    array (
-      0 => '9ff498dc600c4548a8ecdf4b9925f9b289a3868baa382a8f6d3884446e5ee9fa',
-      1 => 
-      array (
-        0 => 'domain\\events\\traptriggered',
-      ),
-      2 => 
-      array (
-        0 => 'domain\\events\\__construct',
-        1 => 'domain\\events\\broadcaston',
-        2 => 'domain\\events\\broadcastas',
-        3 => 'domain\\events\\broadcastwith',
-      ),
-      3 => 
-      array (
-      ),
-    ),
     '/home/nick/pest-control.pro/backend/src/Domain/Ports/CustomerRepositoryInterface.php' => 
     array (
       0 => 'e1137a3fc980ebe6e84751951f21cb6558b7681343e2c9166db723c9f33c60c3',
@@ -654,7 +636,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Controllers/Api/V1/PhotoTrapController.php' => 
     array (
-      0 => '2f544dfad7e903ce5ee7e161171772977c9399a579d0f9d0a5554977386d5648',
+      0 => '948ee2f62587ba17192f06a15b9899c9bd3e54da60a1630554991d38428c3e4b',
       1 => 
       array (
         0 => 'infrastructure\\http\\controllers\\api\\v1\\phototrapcontroller',
@@ -669,33 +651,17 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
-    '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Controllers/Api/V1/TrapEventController.php' => 
-    array (
-      0 => '075b66960d3b35a01a4908e28a2825102c758077fd8842ead2d4bc5aa64d59e2',
-      1 => 
-      array (
-        0 => 'infrastructure\\http\\controllers\\api\\v1\\trapeventcontroller',
-      ),
-      2 => 
-      array (
-        0 => 'infrastructure\\http\\controllers\\api\\v1\\__construct',
-        1 => 'infrastructure\\http\\controllers\\api\\v1\\store',
-        2 => 'infrastructure\\http\\controllers\\api\\v1\\index',
-      ),
-      3 => 
-      array (
-      ),
-    ),
     '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Middleware/ValidateGatewaySignature.php' => 
     array (
-      0 => 'fe27d8ae9150c4a70862a5b2d35bf46bf8465247544a5743c55d405886ecedfe',
+      0 => '8615dbdd8d61f09d07f86238a9b10f505afa612a8cd0160d87aed2b623c7c08a',
       1 => 
       array (
         0 => 'infrastructure\\http\\middleware\\validategatewaysignature',
       ),
       2 => 
       array (
-        0 => 'infrastructure\\http\\middleware\\handle',
+        0 => 'infrastructure\\http\\middleware\\__construct',
+        1 => 'infrastructure\\http\\middleware\\handle',
       ),
       3 => 
       array (
@@ -841,24 +807,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
-    '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Resources/TrapEventResource.php' => 
-    array (
-      0 => '9228ceff6f625d9b6f4f6c17685003d156bdd57c1d8ff27de72633de65523661',
-      1 => 
-      array (
-        0 => 'infrastructure\\http\\resources\\trapeventresource',
-      ),
-      2 => 
-      array (
-        0 => 'infrastructure\\http\\resources\\toarray',
-      ),
-      3 => 
-      array (
-      ),
-    ),
     '/home/nick/pest-control.pro/backend/src/Application/Bus/CommandBusInterface.php' => 
     array (
-      0 => 'ddbf164249140e4284a035cc98d56975530a050e6aee02fd47072105075db283',
+      0 => '81ba30f0a0ce34cb92d1535aeb1b4829b45527961320563cc9244ec4c9017fea',
       1 => 
       array (
         0 => 'app\\bus\\commandbusinterface',
@@ -873,7 +824,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Application/Handler/RecordTrapSnapshotHandler.php' => 
     array (
-      0 => '7ad9b70459775005290434ba41dc0ba68c8dace1883281700780346f09dd4483',
+      0 => '63ed812797aa0bde5c478caece5adefd2a5c5ac03bd80826545d2df212155868',
       1 => 
       array (
         0 => 'app\\handler\\recordtrapsnapshothandler',
@@ -905,7 +856,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Application/Handler/RegisterGatewayHandler.php' => 
     array (
-      0 => 'a538bdd2c62da31bbdd1c81290a99f1b6bc4f6309693f305942a8bfdb01becba',
+      0 => '6983aafa7ccc21d92b6a6a4d93ba5f3bbaf0670b6cb062720fd5b9715cb1fc66',
       1 => 
       array (
         0 => 'app\\handler\\registergatewayhandler',
@@ -921,7 +872,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Application/Handler/RegisterMouseTrapHandler.php' => 
     array (
-      0 => 'b669aaf9a5c4c99806150daff8593c3bf9ff6b8dcd14bb89184c0647116598e3',
+      0 => 'c156f6cc1e8d4f16dc14b4a1c3e65874820ada38f7d43c111e43e9b87beca86e',
       1 => 
       array (
         0 => 'app\\handler\\registermousetraphandler',
@@ -953,7 +904,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/home/nick/pest-control.pro/backend/src/Application/Listener/CheckBatteryLevel.php' => 
     array (
-      0 => '1a7c552c646ab35f522a883d547d0a2e4f295ba46d1062a006b7fdea4753fe5b',
+      0 => '0a1d601bb31dda9ed98b4a74728ed63488c66729b657ea39f284b82f6c2a13c9',
       1 => 
       array (
         0 => 'app\\listener\\checkbatterylevel',
@@ -1157,6 +1108,105 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
         0 => 'infrastructure\\jobs\\__construct',
         1 => 'infrastructure\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Application/Listener/SendRodentCaughtNotification.php' => 
+    array (
+      0 => '3bbf78feaecf302dc0dc9d3523b30e70ef0cbbdb1ff6322628a4307289fca4c6',
+      1 => 
+      array (
+        0 => 'app\\listener\\sendrodentcaughtnotification',
+      ),
+      2 => 
+      array (
+        0 => 'app\\listener\\__construct',
+        1 => 'app\\listener\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Domain/Entity/RodentCatch.php' => 
+    array (
+      0 => '71ebaf13648a3a9da090da1a372077ca1aa88c9c3b27621f3d7bd395a7744606',
+      1 => 
+      array (
+        0 => 'domain\\entity\\rodentcatch',
+      ),
+      2 => 
+      array (
+        0 => 'domain\\entity\\__construct',
+        1 => 'domain\\entity\\create',
+        2 => 'domain\\entity\\signalquality',
+        3 => 'domain\\entity\\hasweaksignal',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Domain/Events/RodentCaught.php' => 
+    array (
+      0 => 'c0348a11e2f080566363083e4122ed1fa36c5e8a3bfb603b70904256d9b74a9f',
+      1 => 
+      array (
+        0 => 'domain\\events\\rodentcaught',
+      ),
+      2 => 
+      array (
+        0 => 'domain\\events\\__construct',
+        1 => 'domain\\events\\broadcaston',
+        2 => 'domain\\events\\broadcastas',
+        3 => 'domain\\events\\broadcastwith',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Infrastructure/Bus/LogCommandPipe.php' => 
+    array (
+      0 => '3b88d8785a0fd9fd42f656cb9e09e07d2c506c77f5d0989b329f8a716a3a7f2d',
+      1 => 
+      array (
+        0 => 'infrastructure\\bus\\logcommandpipe',
+      ),
+      2 => 
+      array (
+        0 => 'infrastructure\\bus\\__construct',
+        1 => 'infrastructure\\bus\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Controllers/Api/V1/RodentCatchController.php' => 
+    array (
+      0 => '3a15e0c27ea132c75aa2af26f7c59369824199809fcd33cd2657345b92dfcaf5',
+      1 => 
+      array (
+        0 => 'infrastructure\\http\\controllers\\api\\v1\\rodentcatchcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'infrastructure\\http\\controllers\\api\\v1\\index',
+        1 => 'infrastructure\\http\\controllers\\api\\v1\\store',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/home/nick/pest-control.pro/backend/src/Infrastructure/Http/Resources/RodentCatchResource.php' => 
+    array (
+      0 => '596853d85f37c5f8dadc18e64219dfa52a3ed96668e905af7482576fb47097fc',
+      1 => 
+      array (
+        0 => 'infrastructure\\http\\resources\\rodentcatchresource',
+      ),
+      2 => 
+      array (
+        0 => 'infrastructure\\http\\resources\\toarray',
       ),
       3 => 
       array (
