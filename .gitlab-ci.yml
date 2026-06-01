@@ -147,6 +147,7 @@ deploy-to-server:
 
         sudo systemctl reload nginx || true
 
+        docker compose exec -T app php artisan package:discover --ansi
         docker compose exec -T app php artisan migrate --force
         docker compose exec -T app php artisan config:cache
         docker compose exec -T app php artisan route:cache
