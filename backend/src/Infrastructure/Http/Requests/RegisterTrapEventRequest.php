@@ -61,7 +61,7 @@ final class RegisterTrapEventRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'trap_id' => ['required', 'uuid', 'exists:traps,id'],
+            'trap_id' => ['required', 'uuid', 'exists:devices,id'],
             'metadata' => ['required', 'array'],
             'metadata.battery_level' => ['required', 'integer', 'between:0,100'],
             'metadata.rssi' => ['required', 'integer', 'between:-120,0'],

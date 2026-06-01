@@ -4,13 +4,24 @@ declare(strict_types=1);
 
 namespace Infrastructure\Http\Controllers\Api\V1;
 
+use App\Handler\RegisterRodentCatchHandler;
+use App\Command\RegisterRodentCatchCommand;
+use App\Query\GetRodentCatchStats;
+use Domain\Ports\RodentCatchRepositoryInterface;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Routing\Controller;
 use Infrastructure\Http\Requests\RegisterTrapEventRequest;
+use Infrastructure\Http\Resources\RodentCatchResource;
 use OpenApi\Attributes as OA;
 
 final class RodentCatchController extends Controller
 {
+    public function __construct(
+        private readonly RegisterRodentCatchHandler $handler,
+        private readonly RodentCatchRepositoryInterface $repository,
+        private readonly GetRodentCatchStats $getStats,
+    ) {}
+
     #[OA\Get(
         path: '/v1/rodent-catches',
         operationId: 'listRodentCatches',
@@ -23,30 +34,40 @@ final class RodentCatchController extends Controller
             )),
         ]
     )]
-    public function index(): JsonResponse
+    public function index(string $trapId): JsonResponse
     {
-        return response()->json(['error' => 'Not implemented.'], 501);
+        return response()->json(
+            RodentCatchResource::collection($this->repository->findByTrapId($trapId)),
+        );
     }
 
     #[OA\Post(
         path: '/v1/rodent-catches',
         operationId: 'registerRodentCatch',
-        description: 'Зарегистрировать факт поимки грызуна. Требует HMAC подпись в заголовке X-Signature.',
         summary: 'Зарегистрировать поимку грызуна',
-        security: [['HmacSignature' => []]],
-        requestBody: new OA\RequestBody(
-            required: true,
-            content: new OA\JsonContent(ref: '#/components/schemas/RegisterTrapEventRequest')
-        ),
         tags: ['Rodent Catches'],
         responses: [
-            new OA\Response(response: 201, description: 'Поимка зарегистрирована', content: new OA\JsonContent(ref: '#/components/schemas/RodentCatchResource')),
-            new OA\Response(response: 401, description: 'Неверная подпись'),
+            new OA\Response(response: 201, description: 'Поимка зарегистрирована'),
             new OA\Response(response: 422, description: 'Ошибка валидации'),
         ]
     )]
     public function store(RegisterTrapEventRequest $request): JsonResponse
     {
-        return response()->json(['error' => 'Not implemented.'], 501);
+        $validated = $request->validated();
+
+        $catch = $this->handler->handle(new RegisterRodentCatchCommand(
+            trapId: $validated['trap_id'],
+            timestamp: $validated['timestamp'],
+            batteryLevel: $validated['metadata']['battery_level'],
+            rssi: $validated['metadata']['rssi'],
+            metadata: $validated['metadata'],
+        ));
+
+        return response()->json(new RodentCatchResource($catch), 201);
+    }
+
+    public function stats(string $trapId): JsonResponse
+    {
+        return response()->json($this->getStats->execute($trapId));
     }
 }

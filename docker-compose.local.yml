@@ -58,6 +58,22 @@ services:
       - rabbitmq
       - trap_photo_receiver
 
+  photo_worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: base
+    container_name: photo_worker
+    restart: always
+    volumes:
+      - ./backend:/var/www
+    networks:
+      - pcp-network-local
+    command: php artisan queue:work rabbitmq --queue=photo_queue --sleep=3 --tries=3
+    depends_on:
+      - rabbitmq
+      - insect-ai
+
   frontend:
     build:
       context: ./frontend
@@ -96,6 +112,16 @@ services:
       - "127.0.0.1:5432:5432"
     volumes:
       - pg_data_local:/var/lib/postgresql/data
+    networks:
+      - pcp-network-local
+
+  insect-ai:
+    build:
+      context: ./insect-ai
+    container_name: insect_ai
+    restart: always
+    ports:
+      - "127.0.0.1:5000:5000"
     networks:
       - pcp-network-local
 

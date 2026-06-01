@@ -13,5 +13,7 @@ interface DeviceRepositoryInterface
 
     public function findByHardwareId(HardwareId $hardwareId): ?Device;
 
+    public function findById(string $id): ?Device;
+
     public function nextIdentity(): string;
 }

@@ -34,6 +34,11 @@ final readonly class DoctrineDeviceRepository implements DeviceRepositoryInterfa
             ->getOneOrNullResult();
     }
 
+    public function findById(string $id): ?Device
+    {
+        return $this->entityManager->find(Device::class, $id);
+    }
+
     public function nextIdentity(): string
     {
         return Uuid::v7()->toRfc4122();

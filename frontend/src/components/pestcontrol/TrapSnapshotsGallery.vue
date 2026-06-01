@@ -22,7 +22,7 @@
               Размер файла
             </th>
             <th class="px-4 py-3 text-sm font-medium text-gray-800 dark:text-white">
-              Результат AI
+              Насекомых
             </th>
             <th class="px-4 py-3 text-sm font-medium text-gray-800 dark:text-white">
               Загружено
@@ -51,31 +51,16 @@
               {{ formatFileSize(photo.file_size) }}
             </td>
             <td class="px-4 py-4">
-              <div v-if="photo.ai_result">
-                <span
-                  v-if="photo.ai_result.detected"
-                  class="inline-flex rounded-full bg-error-50 px-3 py-1 text-sm font-medium text-error-700 dark:bg-error-900/20 dark:text-error-400"
-                >
-                  Обнаружено
-                </span>
-                <span
-                  v-else
-                  class="inline-flex rounded-full bg-success-50 px-3 py-1 text-sm font-medium text-success-700 dark:bg-success-900/20 dark:text-success-400"
-                >
-                  Чисто
-                </span>
-                <button
-                  @click="toggleAiDetails(photo.id)"
-                  class="ml-2 text-xs text-brand-500 hover:text-brand-600"
-                >
-                  {{ expandedIds.has(photo.id) ? 'Скрыть' : 'Детали' }}
-                </button>
-                <pre
-                  v-if="expandedIds.has(photo.id)"
-                  class="mt-2 rounded bg-gray-100 p-2 text-xs text-gray-700 dark:bg-gray-800 dark:text-gray-300"
-                >{{ JSON.stringify(photo.ai_result, null, 2) }}</pre>
-              </div>
-              <span v-else class="text-sm text-gray-400 dark:text-gray-500">—</span>
+              <span
+                v-if="photo.insect_count !== null"
+                :class="photo.insect_count > 0
+                  ? 'bg-error-50 text-error-700 dark:bg-error-900/20 dark:text-error-400'
+                  : 'bg-success-50 text-success-700 dark:bg-success-900/20 dark:text-success-400'"
+                class="inline-flex rounded-full px-3 py-1 text-sm font-medium"
+              >
+                {{ photo.insect_count > 0 ? `${photo.insect_count} шт.` : 'Чисто' }}
+              </span>
+              <span v-else class="text-sm text-gray-400 dark:text-gray-500">анализ...</span>
             </td>
             <td class="px-4 py-4 text-sm text-gray-600 dark:text-gray-400">
               {{ formatDate(photo.created_at) }}
@@ -105,8 +90,8 @@
         />
         <div class="mt-2 text-center text-sm text-gray-300">
           {{ formatDate(lightboxPhoto.captured_at) }}
-          <span v-if="lightboxPhoto.ai_result" class="ml-3">
-            <span v-if="lightboxPhoto.ai_result.detected" class="text-red-400">Обнаружено</span>
+          <span v-if="lightboxPhoto.insect_count !== null" class="ml-3">
+            <span v-if="lightboxPhoto.insect_count > 0" class="text-red-400">{{ lightboxPhoto.insect_count }} шт.</span>
             <span v-else class="text-green-400">Чисто</span>
           </span>
         </div>
@@ -124,7 +109,6 @@ defineProps<{
   loading: boolean
 }>()
 
-const expandedIds = ref<Set<string>>(new Set())
 const lightboxPhoto = ref<TrapSnapshot | null>(null)
 
 function openLightbox(photo: TrapSnapshot) {
@@ -133,14 +117,6 @@ function openLightbox(photo: TrapSnapshot) {
 
 function closeLightbox() {
   lightboxPhoto.value = null
-}
-
-function toggleAiDetails(id: string) {
-  if (expandedIds.value.has(id)) {
-    expandedIds.value.delete(id)
-  } else {
-    expandedIds.value.add(id)
-  }
 }
 
 function formatDate(iso: string): string {

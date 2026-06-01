@@ -12,6 +12,7 @@
         <field name="filePath"   column="file_path"   type="string"/>
         <field name="fileSize"   column="file_size"   type="integer"/>
         <field name="capturedAt" column="captured_at" type="datetime_immutable"/>
+        <field name="aiResult"   column="ai_result"   type="json" nullable="true"/>
 
     </entity>
 

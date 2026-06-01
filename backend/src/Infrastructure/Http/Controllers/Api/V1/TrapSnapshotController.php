@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Infrastructure\Http\Controllers\Api\V1;
 
+use App\Query\GetInsectCountStats;
 use App\Query\GetTrapSnapshotsByTrapId;
 use Domain\Ports\TrapSnapshotRepositoryInterface;
 use Illuminate\Http\JsonResponse;
@@ -18,6 +19,7 @@ final class TrapSnapshotController extends Controller
 {
     public function __construct(
         private readonly GetTrapSnapshotsByTrapId $getSnapshots,
+        private readonly GetInsectCountStats $getInsectStats,
         private readonly TrapSnapshotRepositoryInterface $snapshots,
     ) {}
 
@@ -31,6 +33,11 @@ final class TrapSnapshotController extends Controller
         return TrapSnapshotResource::collection(
             $this->getSnapshots->execute($trapId),
         );
+    }
+
+    public function stats(string $trapId): JsonResponse
+    {
+        return response()->json($this->getInsectStats->execute($trapId));
     }
 
     public function serve(string $id): StreamedResponse|JsonResponse
