@@ -5,29 +5,20 @@ declare(strict_types=1);
 namespace App\Listener;
 
 use Domain\Events\LowBatteryDetected;
-use Domain\Events\TrapTriggered;
+use Domain\Events\RodentCaught;
 use Illuminate\Contracts\Queue\ShouldQueue;
 
 final class CheckBatteryLevel implements ShouldQueue
 {
-    /**
-     * The name of the queue the job should be sent to.
-     */
     public string $queue = 'monitoring';
 
-    /**
-     * The number of times the job may be attempted.
-     */
     public int $tries = 3;
 
-    /**
-     * The number of seconds to wait before retrying the job.
-     */
     public int $backoff = 60;
 
     public function __construct() {}
 
-    public function handle(TrapTriggered $event): void
+    public function handle(RodentCaught $event): void
     {
         // Battery is considered low if below 20%
         if ($event->batteryLevel < 20) {

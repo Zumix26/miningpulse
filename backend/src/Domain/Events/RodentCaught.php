@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace Domain\Events;
 
-use Domain\Monitoring\Models\TrapEvent;
+use Domain\Entity\RodentCatch;
 use Illuminate\Broadcasting\Channel;
 use Illuminate\Broadcasting\InteractsWithSockets;
 use Illuminate\Contracts\Broadcasting\ShouldBroadcast;
 use Illuminate\Foundation\Events\Dispatchable;
 use Illuminate\Queue\SerializesModels;
 
-final class TrapTriggered implements ShouldBroadcast
+final class RodentCaught implements ShouldBroadcast
 {
     use Dispatchable;
     use InteractsWithSockets;
@@ -19,13 +19,13 @@ final class TrapTriggered implements ShouldBroadcast
 
     public function __construct(
         public string $trapId,
-        public string $trapEventId,
+        public string $rodentCatchId,
         public string $trapName,
         public string $gatewayId,
         public int $batteryLevel,
         public int $totalCatches,
         public string $caughtAt,
-        public ?TrapEvent $trapEvent = null,
+        public ?RodentCatch $rodentCatch = null,
     ) {}
 
     public function broadcastOn(): Channel
@@ -35,23 +35,23 @@ final class TrapTriggered implements ShouldBroadcast
 
     public function broadcastAs(): string
     {
-        return 'trap.event';
+        return 'rodent.caught';
     }
 
     public function broadcastWith(): array
     {
         $eventData = [
-            'id' => $this->trapEventId,
+            'id' => $this->rodentCatchId,
             'trap_id' => $this->trapId,
             'caught_at' => $this->caughtAt,
             'battery_level' => $this->batteryLevel,
         ];
 
-        if ($this->trapEvent !== null) {
-            $eventData['rssi'] = $this->trapEvent->rssi;
-            $eventData['signal_quality'] = $this->trapEvent->signalQuality();
-            $eventData['has_weak_signal'] = $this->trapEvent->hasWeakSignal();
-            $eventData['metadata'] = $this->trapEvent->metadata;
+        if ($this->rodentCatch !== null) {
+            $eventData['rssi'] = $this->rodentCatch->rssi;
+            $eventData['signal_quality'] = $this->rodentCatch->signalQuality();
+            $eventData['has_weak_signal'] = $this->rodentCatch->hasWeakSignal();
+            $eventData['metadata'] = $this->rodentCatch->metadata;
         }
 
         $eventData['trap'] = [
@@ -60,7 +60,7 @@ final class TrapTriggered implements ShouldBroadcast
         ];
 
         return [
-            'type' => 'trap_event',
+            'type' => 'rodent_caught',
             'event' => $eventData,
         ];
     }
