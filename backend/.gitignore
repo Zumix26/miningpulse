@@ -10,3 +10,5 @@ backend/bootstrap/cache/*.php
 *.swp
 
 *.log
+
+build/
