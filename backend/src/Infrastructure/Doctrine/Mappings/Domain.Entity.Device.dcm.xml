@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctrine-mapping xmlns="http://doctrine-project.org/schemas/orm/doctrine-mapping"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="http://doctrine-project.org/schemas/orm/doctrine-mapping
+                                      https://www.doctrine-project.org/schemas/orm/doctrine-mapping.xsd">
+
+    <entity name="Domain\Entity\Device" table="devices" inheritance-type="JOINED">
+
+        <discriminator-column name="type" type="string"/>
+        <discriminator-map>
+            <discriminator-mapping value="gateway"    class="Domain\Entity\Gateway"/>
+            <discriminator-mapping value="mouse_trap" class="Domain\Entity\MouseTrap"/>
+            <discriminator-mapping value="photo_trap" class="Domain\Entity\PhotoTrap"/>
+        </discriminator-map>
+
+        <id name="id" type="string" length="36"/>
+
+        <embedded name="hardwareId" class="Domain\ValueObject\HardwareId" use-column-prefix="false"/>
+
+        <field name="status"      column="status"       type="string" enum-type="Domain\Enum\Status\DeviceStatus"/>
+        <field name="buildingId"  column="building_id"  type="string" length="36" nullable="true"/>
+        <field name="lastSeenAt"  column="last_seen_at" type="datetime_immutable"  nullable="true"/>
+
+    </entity>
+
+</doctrine-mapping>

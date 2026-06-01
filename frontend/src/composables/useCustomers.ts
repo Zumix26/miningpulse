@@ -1,23 +1,17 @@
-import { ref, computed } from 'vue'
+import { ref } from 'vue'
 import { customersService } from '@/services/customers.service'
-import type {
-  Customer,
-  CustomerWithFacilities,
-  CreateCustomerDto,
-  UpdateCustomerDto,
-  CustomerFilters,
-} from '@/types/customer.types'
+import type { Customer, CreateCustomerDto } from '@/types/customer.types'
 
 export function useCustomers() {
   const customers = ref<Customer[]>([])
   const loading = ref(false)
   const error = ref<string | null>(null)
 
-  const fetchCustomers = async (filters?: CustomerFilters) => {
+  const fetchCustomers = async () => {
     loading.value = true
     error.value = null
     try {
-      customers.value = await customersService.getAll(filters)
+      customers.value = await customersService.getAll()
     } catch (e: any) {
       error.value = e.message || 'Ошибка загрузки клиентов'
     } finally {
@@ -29,29 +23,11 @@ export function useCustomers() {
     loading.value = true
     error.value = null
     try {
-      const newCustomer = await customersService.create(data)
-      customers.value.push(newCustomer)
-      return newCustomer
+      const created = await customersService.create(data)
+      customers.value.push(created)
+      return created
     } catch (e: any) {
       error.value = e.message || 'Ошибка создания клиента'
-      throw e
-    } finally {
-      loading.value = false
-    }
-  }
-
-  const updateCustomer = async (id: string, data: UpdateCustomerDto) => {
-    loading.value = true
-    error.value = null
-    try {
-      const updated = await customersService.update(id, data)
-      const index = customers.value.findIndex((c) => c.id === id)
-      if (index !== -1) {
-        customers.value[index] = updated
-      }
-      return updated
-    } catch (e: any) {
-      error.value = e.message || 'Ошибка обновления клиента'
       throw e
     } finally {
       loading.value = false
@@ -72,48 +48,5 @@ export function useCustomers() {
     }
   }
 
-  const activeCustomers = computed(() => customers.value.filter((c) => c.status === 'active'))
-
-  const inactiveCustomers = computed(() =>
-    customers.value.filter((c) => c.status === 'inactive'),
-  )
-
-  const customersByType = computed(() => {
-    const byType: Record<string, Customer[]> = {
-      individual: [],
-      company: [],
-    }
-
-    customers.value.forEach((customer) => {
-      if (byType[customer.type]) {
-        byType[customer.type].push(customer)
-      }
-    })
-
-    return byType
-  })
-
-  const statistics = computed(() => ({
-    total: customers.value.length,
-    active: activeCustomers.value.length,
-    inactive: inactiveCustomers.value.length,
-    byType: {
-      individual: customersByType.value.individual.length,
-      company: customersByType.value.company.length,
-    },
-  }))
-
-  return {
-    customers,
-    loading,
-    error,
-    fetchCustomers,
-    createCustomer,
-    updateCustomer,
-    deleteCustomer,
-    activeCustomers,
-    inactiveCustomers,
-    customersByType,
-    statistics,
-  }
+  return { customers, loading, error, fetchCustomers, createCustomer, deleteCustomer }
 }

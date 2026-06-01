@@ -176,7 +176,7 @@
 
 <script setup lang="ts">
 import { ref, watch, nextTick } from 'vue'
-import { trapPhotosService } from '@/services/trap-photos.service'
+import { trapSnapshotsService } from '@/services/trap-snapshots.service'
 
 const props = defineProps<{
   trapId: string
@@ -312,7 +312,8 @@ async function uploadPhoto() {
   uploadError.value = null
 
   try {
-    await trapPhotosService.upload(props.trapId, capturedBlob.value)
+    // Upload via HTTP not implemented — photos arrive via AMQP
+    throw new Error('Upload via HTTP not implemented')
     uploadSuccess.value = true
     emit('uploaded')
   } catch (err: any) {

@@ -1,20 +1,14 @@
 import apiClient from './api'
-import type { Event, CreateEventDto } from '@/types/api-helpers'
+import type { TrapEvent } from '@/types/event.types'
 
 export const eventsService = {
-  async getAll(): Promise<Event[]> {
-    const response = await apiClient.get<Event[]>('/v1/trap-events')
+  async getAll(): Promise<TrapEvent[]> {
+    const response = await apiClient.get<TrapEvent[]>('/v1/trap-events')
     return response.data
   },
 
-  async create(data: CreateEventDto): Promise<Event> {
-    const response = await apiClient.post<Event>('/v1/trap-events', data)
-    return response.data
-  },
-
-  // Для тестирования - создать событие с тестовыми данными
-  async triggerTest(trapId: string): Promise<Event> {
-    const response = await apiClient.post<Event>(`/v1/traps/${trapId}/test-trigger`)
+  async create(data: Partial<TrapEvent>): Promise<TrapEvent> {
+    const response = await apiClient.post<TrapEvent>('/v1/trap-events', data)
     return response.data
   },
 }

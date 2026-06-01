@@ -4,193 +4,69 @@
 - PHP 8.5 + Laravel 12
 - PostgreSQL 15+, Redis 7+
 - Architecture: Clean Architecture + DDD + CQRS
+- Every file: `declare(strict_types=1);`
 
-## File Structure (STRICT)
+---
+
+## Architectural Agent Protocol
+
+Before writing or editing ANY file, output a justification block:
 
 ```
-src/
-├── Domain/                              # Pure PHP - No Framework
-│   ├── Monitoring/                      # BC: Trap & Gateway Monitoring
-│   │   ├── Entities/                    # Trap, Gateway, TrapEvent (pure PHP)
-│   │   ├── ValueObjects/                # Location, BatteryLevel, SignalStrength, HardwareId
-│   │   ├── Repositories/                # Interfaces ONLY
-│   │   ├── Services/                    # Domain services
-│   │   ├── Events/                      # TrapTriggered, LowBatteryDetected
-│   │   ├── Enums/                       # TrapType, TrapStatus, GatewayStatus
-│   │   └── Specifications/              # Business rules
-│   ├── Analytics/                       # BC: Analytics & Reporting
-│   │   ├── Entities/, ValueObjects/, Repositories/, Services/
-│   └── Notification/                    # BC: Alerts & Notifications
-│       ├── Entities/, ValueObjects/, Services/
-│
-├── Application/                         # Use Cases & Orchestration
-│   ├── Monitoring/
-│   │   ├── UseCases/                    # RegisterTrapEventUseCase (execute())
-│   │   ├── DTOs/                        # TrapEventDTO (readonly, fromRequest())
-│   │   └── Queries/                     # GetTrapQuery (execute())
-│   ├── Analytics/
-│   │   ├── UseCases/, Queries/
-│   ├── Http/
-│   │   ├── Controllers/Api/V1/          # Inject UseCases, return Resources
-│   │   ├── Requests/                    # Validation only
-│   │   ├── Resources/                   # JSON transformation
-│   │   └── Middleware/                  # ValidateGatewaySignature
-│   ├── Listeners/                       # Application listeners (ShouldQueue)
-│   └── Console/Commands/
-│
-└── Infrastructure/                      # Framework & External
-    ├── Persistence/
-    │   ├── Eloquent/
-    │   │   ├── Models/                  # EloquentTrap, EloquentGateway
-    │   │   └── Mappers/                 # TrapMapper (toDomain, toEloquent)
-    │   └── Repositories/                # EloquentTrapRepository (implements interface)
-    ├── Services/                        # External APIs
-    └── Providers/                       # DI bindings
+[LAYER]      Domain | Application | Infrastructure
+[REASON]     Why this code belongs here (1 sentence)
+[DEPENDS ON] What this class may import
+[FORBIDDEN]  What this class must NOT import
+[VIOLATION?] Yes/No — if Yes, describe and propose correction
+```
+
+### Dependency Rules
+
+```
+Domain         → nothing external (no Laravel, no Eloquent)
+Application    → Domain interfaces only
+Infrastructure → Domain interfaces + Framework
+HTTP layer     → Application (UseCases, Queries, DTOs) only
 ```
 
 ---
 
 ## Core Rules
 
-### 1. Domain Entities
-- Pure PHP, NO Eloquent, NO Laravel
-- `final class` with private properties
-- Factory methods: `Trap::create()`, `Trap::fromPrimitives()`
-- Business logic: `$trap->trigger()`, `$trap->isLowBattery()`
-- Use ValueObjects for complex attributes
-- Use Enums for status/type
+**Domain Entities** — `final class`, pure PHP, factory methods (`create()`, `fromPrimitives()`), business logic on the entity itself
 
-### 2. ValueObjects
-- `readonly` or immutable (no setters)
-- Self-validating in constructor
-- Methods: `value()`, business logic (e.g., `isLow()`)
+**ValueObjects** — `readonly`, self-validating in constructor
 
-### 3. Repository Interfaces (Domain)
-- Return Domain Entities, NOT Eloquent
-- Accept Domain Entities
-- Methods: `save(Trap)`, `findById(string)`, `nextIdentity()`
+**Repository Interfaces** — in `Domain/`, return Domain Entities (never Eloquent)
 
-### 4. Eloquent Models (Infrastructure)
-- Prefix: `EloquentTrap`, `EloquentGateway`
-- Use `HasUuids`, `SoftDeletes`
-- Cast enums: `'status' => TrapStatus::class`
-- Cast JSONB: `'location' => 'array'`
-- Table name: `protected $table = 'traps'`
+**Eloquent Models** — prefix `Eloquent*`, in `Infrastructure/`, use `HasUuids` + `SoftDeletes`
 
-### 5. Mappers
-- `toDomain(EloquentTrap): Trap` - Eloquent → Entity
-- `toEloquent(Trap): EloquentTrap` - Entity → Eloquent
-- Convert primitives ↔ ValueObjects
+**Mappers** — `toDomain(EloquentModel): Entity` and `toEloquent(Entity): EloquentModel`
 
-### 6. Repository Implementations
-- Implement Domain interface
-- Use Eloquent + Mapper
-- Eager load relationships
+**UseCases** — `final class`, single `execute()`, wrap writes in `DB::transaction()`, dispatch Domain Events
 
-### 7. UseCases (Application)
-- **Single method**: `execute()` or `handle()`
-- `final class`
-- Inject repositories
-- Accept DTO
-- Return Entity or DTO
-- **DB::transaction()** for writes
-- Dispatch Domain Events
+**DTOs** — `readonly class`, примитивные типы в конструкторе, конвертация из Request — в Controller
 
-### 8. DTOs (Application)
-- `readonly class`
-- Constructor property promotion
-- `static fromRequest(FormRequest): self`
-- NO validation
+**Commands** — `readonly class`, только примитивные типы / Domain Enums в конструкторе, NO `fromRequest`
 
-### 9. Queries (CQRS Read)
-- **Single method**: `execute()`
-- Read-only
-- Can bypass repository (direct DB)
-- Return DTOs or arrays
+**Queries (CQRS)** — single `execute()`, read-only, may bypass repository
 
-### 10. Controllers
-- Inject UseCases/Queries (NOT repositories)
-- Type-hint FormRequests
-- Return Resources (NOT entities)
-- NO business logic
+**Controllers** — inject UseCases/Queries only, return Resources, no business logic
 
-### 11. FormRequests
-- Validation ONLY
-- `authorize(): true` (use Middleware)
-- Rules: structure and types
-
-### 12. Middleware
-- Authentication/authorization
-- HMAC: `hash_hmac('sha256', payload, key)` + `hash_equals()`
-
-### 13. Events
-- `readonly` properties
-- `ShouldBroadcast` for real-time
-
-### 14. Listeners
-- `ShouldQueue` for async
-- Domain listeners: `Domain/Monitoring/Listeners/`
-- Application listeners: `Application/Listeners/`
-
-### 15. Domain Services
-- Logic spanning multiple entities
-- Inject repositories
-
----
-
-## Database Schema
-
-**traps**: id(uuid), hardware_id(unique), gateway_id(fk), name, type, status, location(jsonb), total_catches, battery_level, last_event_at, timestamps, soft_deletes
-
-**trap_events**: id(uuid), trap_id(fk), caught_at, battery_level, rssi, metadata(jsonb), created_at
-
-**gateways**: id(uuid), hardware_id(unique), api_key(unique), name, location(jsonb), status, last_seen_at, timestamps
-
-**Indexes**: gateway_id, status, type, last_event_at, caught_at, hardware_id, api_key
-
-**Enums**: TrapType(rat,mouse,insect), TrapStatus(active,inactive,maintenance,faulty), GatewayStatus(online,offline,maintenance)
-
----
-
-## Critical Flow: POST /api/v1/trap-events
-
-1. Middleware: ValidateGatewaySignature (HMAC)
-2. FormRequest: RegisterTrapEventRequest
-3. Controller: Create DTO
-4. UseCase: RegisterTrapEventUseCase->execute()
-   - Find Trap entity
-   - Create TrapEvent entity
-   - Update Trap (trigger, increment)
-   - Save via repositories
-   - Dispatch TrapTriggered event
-   - Clear cache
-5. Resource: TrapEventResource
-6. Listeners: CheckBatteryLevel, SendNotification
-7. Broadcasting: WebSocket
+**FormRequests** — validation only, `authorize(): true`
 
 ---
 
 ## Common Mistakes
 
-❌ Eloquent in Domain/ → ✅ Pure PHP Entities
-❌ Return Eloquent from repos → ✅ Return Entities (use Mapper)
-❌ Inject repos in Controllers → ✅ Inject UseCases
-❌ Multiple methods in UseCase → ✅ Single execute()
-❌ Validate in Controller/UseCase → ✅ FormRequest
-❌ Mutable ValueObjects → ✅ readonly/immutable
-❌ Forget DB transactions → ✅ DB::transaction()
-
----
-
-## Development Order
-
-1. Domain: Entity → ValueObjects → Repository Interface
-2. Application: DTO → UseCase → Query
-3. Infrastructure: Eloquent Model → Mapper → Repository Impl
-4. Application HTTP: FormRequest → Controller → Resource
-5. Bindings: DomainServiceProvider
-6. Routes: api.php
-7. Tests: Unit → Integration → Feature
+❌ Eloquent in `Domain/` → ✅ Pure PHP Entities  
+❌ Repository returns Eloquent → ✅ Use Mapper, return Entity  
+❌ Repository injected in Controller → ✅ Inject UseCase  
+❌ UseCase has multiple public methods → ✅ Single `execute()`  
+❌ Validation in UseCase/Controller → ✅ FormRequest  
+❌ Mutable ValueObject → ✅ `readonly`  
+❌ Write without transaction → ✅ `DB::transaction()`  
+❌ `fromRequest(FormRequest)` в Command/DTO → ✅ Controller сам собирает из `$request->validated()`  
 
 ---
 
@@ -200,9 +76,3 @@ src/
 $this->app->bind(TrapRepositoryInterface::class, EloquentTrapRepository::class);
 $this->app->singleton(TrapMapper::class);
 ```
-
----
-
-## Strict Types
-
-Every file: `declare(strict_types=1);`

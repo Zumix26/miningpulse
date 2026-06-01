@@ -1,24 +1,23 @@
-/**
- * Gateway types
- * Now using API-generated types for better type safety
- */
-
-// Re-export API types
-export type {
-  Gateway,
-  CreateGatewayDto,
-  UpdateGatewayDto,
-} from './api-helpers'
-
-// Additional types for specific use cases
-export type GatewayStatus = 'online' | 'offline' | 'maintenance'
-
-export interface GatewayLocation {
-  latitude: number
-  longitude: number
+export interface Gateway {
+  id: string
+  hardware_id: string
+  building_id: string | null
+  type: 'gateway'
+  status: 'online' | 'offline' | 'maintenance'
+  last_seen_at: string | null
+  created_at: string
+  updated_at: string
 }
 
-// Frontend-specific types
+export interface CreateGatewayDto {
+  hardware_id: string
+  building_id?: string | null
+}
+
+export interface UpdateGatewayDto {
+  building_id?: string | null
+}
+
 export interface GatewayStatistics {
   total: number
   online: number

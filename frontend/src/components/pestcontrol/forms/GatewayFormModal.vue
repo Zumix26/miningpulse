@@ -25,7 +25,6 @@
 
         <gateway-form
           :gateway="gateway"
-          :facility-id="facilityId"
           @submit="handleSubmit"
           @cancel="$emit('close')"
         />
@@ -43,7 +42,6 @@ import { useGateways } from '@/composables/useGateways'
 interface Props {
   isOpen: boolean
   gateway?: Gateway
-  facilityId?: string
 }
 
 const props = defineProps<Props>()

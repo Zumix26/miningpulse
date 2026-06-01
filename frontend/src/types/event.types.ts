@@ -1,20 +1,11 @@
-/**
- * Event types
- * Now using API-generated types for better type safety
- */
-
-// Re-export API types
-export type { Event } from './api-helpers'
-
-// Alias for backwards compatibility
-export type { Event as TrapEvent } from './api-helpers'
-
-// Frontend-specific types
-export interface EventMetadata {
-  temperature?: number
-  humidity?: number
-  trap_triggered?: boolean
-  sensor_data?: Record<string, any>
+export interface TrapEvent {
+  id: string
+  trap_id: string
+  caught_at: string
+  battery_level: number
+  rssi: number
+  metadata: Record<string, unknown> | null
+  created_at: string
 }
 
 export interface EventFilters {

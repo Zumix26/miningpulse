@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Infrastructure\Providers;
 
-use App\Listeners\CheckBatteryLevel;
-use App\Listeners\SendLowBatteryNotification;
-use App\Listeners\SendTrapTriggeredNotification;
-use Domain\Monitoring\Events\LowBatteryDetected;
-use Domain\Monitoring\Events\TrapTriggered;
+use App\Listener\CheckBatteryLevel;
+use App\Listener\SendLowBatteryNotification;
+use App\Listener\SendTrapTriggeredNotification;
+use Domain\Events\LowBatteryDetected;
+use Domain\Events\TrapTriggered;
 use Illuminate\Foundation\Support\Providers\EventServiceProvider as ServiceProvider;
 
 final class EventServiceProvider extends ServiceProvider

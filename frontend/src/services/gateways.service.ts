@@ -1,5 +1,5 @@
 import apiClient from './api'
-import type { Gateway, CreateGatewayDto, UpdateGatewayDto } from '@/types/api-helpers'
+import type { Gateway, CreateGatewayDto, UpdateGatewayDto } from '@/types/gateway.types'
 
 export const gatewaysService = {
   async getAll(): Promise<Gateway[]> {

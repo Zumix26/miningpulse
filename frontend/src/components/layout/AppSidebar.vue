@@ -223,7 +223,6 @@ import {
   HorizontalDots,
   PlugInIcon,
 } from "../../icons";
-import HomeIcon from "@/icons/HomeIcon.vue";
 import { useSidebar } from "@/composables/useSidebar";
 
 const route = useRoute();
@@ -244,12 +243,7 @@ const menuGroups = [
         name: "Клиенты",
         path: "/customers",
       },
-      {
-        icon: HomeIcon,
-        name: "Объекты",
-        path: "/facilities",
-      },
-      {
+{
         icon: PlugInIcon,
         name: "Устройства",
         path: "/devices",

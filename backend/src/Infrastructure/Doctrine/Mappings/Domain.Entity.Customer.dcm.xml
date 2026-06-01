@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctrine-mapping xmlns="http://doctrine-project.org/schemas/orm/doctrine-mapping"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="http://doctrine-project.org/schemas/orm/doctrine-mapping
+                                      https://www.doctrine-project.org/schemas/orm/doctrine-mapping.xsd">
+
+    <entity name="Domain\Entity\Customer" table="customers">
+
+        <id name="id" type="string" length="36"/>
+
+        <field name="name"   column="name"   type="string" length="255"/>
+        <field name="email"  column="email"  type="string" length="255"/>
+        <field name="status" column="status" type="string" enum-type="Domain\Enum\Status\CustomerStatus"/>
+
+    </entity>
+
+</doctrine-mapping>

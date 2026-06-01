@@ -1,33 +1,37 @@
 services:
-
-
   app:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: testing
+    image: pcp-backend:local
     container_name: pcp_backend_local
     restart: always
     environment:
       - APP_ENV=local
+      - PHP_IDE_CONFIG=serverName=pcp-backend_local
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     ports:
-      - "127.0.0.1:8080:9000"
+      - "127.0.0.1:8000:8000"
     volumes:
       - ./backend:/var/www
+      - ./xdebug.ini:/usr/local/etc/php/conf.d/99-xdebug.ini:ro
     command: >
-      sh -c "composer install --no-interaction && 
-             chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache && 
-             php-fpm"
+      sh -c "php artisan key:generate && 
+             php artisan serve --host=0.0.0.0 --port=8000"
     networks:
       - pcp-network-local
     depends_on:
       - db
+      - redis
+      - rabbitmq
 
   telemetry_worker:
     build:
       context: ./backend
       dockerfile: Dockerfile
-      target: testing
+      target: base
     container_name: telemetry_worker
     restart: always
     volumes:
@@ -44,7 +48,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-      target: testing
+      target: base
     container_name: photo_worker
     restart: always
     volumes:
@@ -88,9 +92,9 @@ services:
     container_name: pcp_postgres_local
     restart: always
     environment:
-      POSTGRES_DB: pcp_local
-      POSTGRES_USER: runner
-      POSTGRES_PASSWORD: password
+      POSTGRES_DB: my_project_db
+      POSTGRES_USER: user_name
+      POSTGRES_PASSWORD: user_password
     ports:
       - "127.0.0.1:5432:5432"
     volumes:
@@ -120,5 +124,6 @@ networks:
     driver: bridge
 
 volumes:
+  vendor:
   pg_data_local:
   rabbitmq_data:

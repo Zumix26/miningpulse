@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use Domain\Monitoring\Enums\GatewayStatus;
+use Domain\Enum\Status\DeviceStatus;
 use Domain\Monitoring\Models\Gateway;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
@@ -26,7 +26,7 @@ final class GatewayFactory extends Factory
                 'latitude' => fake()->latitude(),
                 'longitude' => fake()->longitude(),
             ],
-            'status' => fake()->randomElement(GatewayStatus::cases()),
+            'status' => fake()->randomElement(DeviceStatus::cases()),
             'last_seen_at' => fake()->dateTimeBetween('-1 hour', 'now'),
         ];
     }
@@ -34,7 +34,7 @@ final class GatewayFactory extends Factory
     public function online(): static
     {
         return $this->state(fn (array $attributes) => [
-            'status' => GatewayStatus::ONLINE,
+            'status' => DeviceStatus::ONLINE,
             'last_seen_at' => now(),
         ]);
     }
@@ -42,7 +42,7 @@ final class GatewayFactory extends Factory
     public function offline(): static
     {
         return $this->state(fn (array $attributes) => [
-            'status' => GatewayStatus::OFFLINE,
+            'status' => DeviceStatus::OFFLINE,
             'last_seen_at' => fake()->dateTimeBetween('-2 days', '-1 hour'),
         ]);
     }

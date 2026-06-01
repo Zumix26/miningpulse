@@ -14,7 +14,13 @@
       "Bash(do test -f \"D:\\\\Projects\\\\pest-contol$file\")",
       "Bash(php -v:*)",
       "Bash(composer update:*)",
-      "Bash(php artisan:*)"
+      "Bash(php artisan:*)",
+      "Bash(rm -rf /home/nick/pest-control.pro/frontend/src/components/facilities/)",
+      "Bash(rm -f /home/nick/pest-control.pro/frontend/src/components/pestcontrol/FacilitiesTable.vue)",
+      "Bash(rm -f /home/nick/pest-control.pro/frontend/src/components/pestcontrol/forms/FacilityForm.vue)",
+      "Bash(rm -f /home/nick/pest-control.pro/frontend/src/components/pestcontrol/forms/FacilityFormModal.vue)",
+      "Bash(rm -rf /home/nick/pest-control.pro/frontend/src/views/Facilities/)",
+      "Bash(php *)"
     ]
   }
 }

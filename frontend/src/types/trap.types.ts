@@ -1,38 +1,27 @@
-/**
- * Trap types
- * Now using API-generated types for better type safety
- */
+export type ConnectionType = 'network' | 'gateway'
+export type TrapStatus = 'verified' | 'assigned' | 'active' | 'inactive'
+export type TrapDeviceType = 'mouse_trap' | 'photo_trap'
 
-// Re-export API types
-export type {
-  Trap,
-  CreateTrapDto,
-  UpdateTrapDto,
-} from './api-helpers'
-
-// Additional types for specific use cases
-export type TrapType = 'rat' | 'mouse' | 'insect'
-export type TrapStatus = 'active' | 'inactive' | 'maintenance' | 'faulty'
-
-export interface TrapLocation {
-  latitude: number
-  longitude: number
+export interface Trap {
+  id: string
+  hardware_id: string
+  device_type: 'mouse_trap'
+  status: TrapStatus
+  connection_type: ConnectionType
+  gateway_id: string | null
+  building_id: string | null
+  last_seen_at: string | null
 }
 
-// Frontend-specific types
-export interface TrapStatistics {
-  total: number
-  by_status: {
-    active: number
-    inactive: number
-    maintenance: number
-    faulty: number
-  }
-  by_type: {
-    rat: number
-    mouse: number
-    insect: number
-  }
-  total_catches: number
-  low_battery_count: number
+export interface CreateTrapDto {
+  device_type: TrapDeviceType
+  hardware_id: string
+  connection_type: ConnectionType
+  gateway_id?: string | null
+}
+
+export interface UpdateTrapDto {
+  connection_type?: ConnectionType
+  gateway_id?: string | null
+  building_id?: string | null
 }
