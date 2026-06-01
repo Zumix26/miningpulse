@@ -16,13 +16,13 @@ RUN apk add --no-cache \
 RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
     && docker-php-ext-install pdo_pgsql gd zip bcmath sockets
 
+WORKDIR /var/www
+
 COPY --from=composer:2.8 /usr/bin/composer /usr/bin/composer
 COPY composer.* ./
 RUN composer install --no-dev --no-interaction --no-scripts --optimize-autoloader \
-    && mkdir -p /var/www/storage /var/www/bootstrap/cache \
-    && chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache
-
-WORKDIR /var/www
+    && mkdir -p storage bootstrap/cache \
+    && chown -R www-data:www-data storage bootstrap/cache
 
 # ==========================================
 # 2. СЛОЙ ДЛЯ ТЕСТИРОВАНИЯ И РАЗРАБОТКИ
