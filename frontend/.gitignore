@@ -1,41 +1,18 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-.DS_Store
-dist
-dist-ssr
-coverage
+node_modules/
+dist/
+dist-ssr/
+coverage/
+logs/
 *.local
+.vercel/
+openapi.json
+cypress/videos/
+cypress/screenshots/
+*.tsbuildinfo
 
-backend/bootstrap/cache/*.php
-!backend/bootstrap/cache/.gitkeep
-backend/storage/app/private/trap-photos/*
-backend/storage/api-docs/api-docs.json
-
-/cypress/videos/
-/cypress/screenshots/
-
-# Editor directories and files
+# Editor
+.idea/
 .vscode/*
 !.vscode/extensions.json
-.idea
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
 *.sw?
-
-*.tsbuildinfo
-.vercel
-
-# OpenAPI
-openapi.json
-# Optionally ignore generated API types (uncomment if you don't want to commit them)
-# src/types/api.types.ts
+.DS_Store
