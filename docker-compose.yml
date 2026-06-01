@@ -1,0 +1,98 @@
+services:
+  app:
+    image: ${CI_REGISTRY_IMAGE}/backend:latest
+    container_name: pcp_backend
+    restart: always
+    environment:
+      - APP_ENV=production
+    ports:
+      - "127.0.0.1:8080:9000"
+    command: php-fpm
+    networks:
+      - pcp-network
+    depends_on:
+      - db
+      - redis
+      - rabbitmq
+
+  trap_photo_receiver:
+    image: ${CI_REGISTRY_IMAGE}/backend:latest
+    container_name: trap_photo_receiver
+    restart: always
+    command: php artisan amqp:receive-trap-snapshots
+    networks:
+      - pcp-network
+    depends_on:
+      - rabbitmq
+      - app
+
+  trap_photo_processor:
+    image: ${CI_REGISTRY_IMAGE}/backend:latest
+    container_name: trap_photo_processor
+    restart: always
+    command: php artisan queue:work rabbitmq --queue=trap_photo_jobs --sleep=3 --tries=3
+    networks:
+      - pcp-network
+    depends_on:
+      - rabbitmq
+      - app
+
+  frontend:
+    image: ${CI_REGISTRY_IMAGE}/frontend:latest
+    container_name: pcp_frontend
+    restart: always
+    ports:
+      - "127.0.0.1:8081:80"
+    networks:
+      - pcp-network
+    depends_on:
+      - app
+
+  db:
+    image: postgres:15-alpine
+    container_name: pcp_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: ${DB_DATABASE}
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    networks:
+      - pcp-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: pcp_redis
+    restart: always
+    networks:
+      - pcp-network
+
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+      - "1883:1883"
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-admin}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASS}
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+      - ./backend/docker/rabbitmq/enabled_plugins:/etc/rabbitmq/enabled_plugins:ro
+      - ./backend/docker/rabbitmq/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+      - ./backend/docker/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json:ro
+    restart: always
+    networks:
+      - pcp-network
+
+networks:
+  pcp-network:
+    driver: bridge
+
+volumes:
+  pg_data:
+  rabbitmq_data:

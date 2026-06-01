@@ -11,13 +11,13 @@ variables:
   IMAGE_TAG: $CI_COMMIT_SHORT_SHA
   DOCKER_TLS_CERTDIR: "/certs"
 
-# Правила: запускать проверки на Merge Requests и в ветке main
+# Запускать проверки на MR и в ветке main
 .checks-rules:
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
-# Правила: сборка и деплой только при слиянии в main
+# Сборка и деплой только при слиянии в main
 .deploy-rules:
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
@@ -106,11 +106,7 @@ build-frontend:
     - docker:24.0.9-dind
   script:
     - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
-
-    # Жестко удаляем локальный дист и кэш во фронтенде перед сборкой, чтобы докер не сожрал старье
-    - rm -rf frontend/dist frontend/.vite frontend/.nuxt || true
-
-    # Собираем с флагом --no-cache, чтобы докер по-честному пересобрал каждый шаг
+    - rm -rf frontend/dist frontend/.vite || true
     - docker build --no-cache -t $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG -t $REGISTRY_IMAGE_FRONTEND:latest -f frontend/Dockerfile ./frontend
     - docker push $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG
     - docker push $REGISTRY_IMAGE_FRONTEND:latest
@@ -133,25 +129,22 @@ deploy-to-server:
     - chmod 644 ~/.ssh/known_hosts
   script:
     - |
-      ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << 'EOF'
+      ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << EOF
+        set -e
         cd /var/www/projects/pest-control-pro
-      
-        # 1. Авторизация в Registry
+
         echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
-      
-        # 2. Явно передаем окружение для Docker Compose
-        export CI_REGISTRY_IMAGE="registry.gitlab.com/zumix26/pest-control-pro"
-      
-        # 3. Стягиваем свежий фронт
-        docker pull registry.gitlab.com/zumix26/pest-control-pro/frontend:latest
-      
-        # 4. Перезапуск контейнеров с пересборкой бэка
-        docker compose up -d --build --force-recreate frontend app
-      
-        # 5. Мягкий reload nginx
+        export CI_REGISTRY_IMAGE="$CI_REGISTRY_IMAGE"
+
+        git pull origin main
+
+        docker compose pull app frontend trap_photo_receiver trap_photo_processor
+
+        docker compose up -d --no-build --force-recreate app frontend trap_photo_receiver trap_photo_processor
+
         sudo systemctl reload nginx || true
-      
-        # 6. Команды Laravel
+
         docker compose exec -T app php artisan migrate --force
         docker compose exec -T app php artisan config:cache
         docker compose exec -T app php artisan route:cache
+      EOF
