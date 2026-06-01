@@ -1,0 +1,9 @@
+vendor/
+node_modules/
+.git/
+.env*
+build/
+bootstrap/cache/*.php
+storage/app/private/
+storage/logs/
+*.swp

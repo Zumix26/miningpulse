@@ -3,7 +3,8 @@
 node_modules/
 vendor/
 .env.development
-backend/bootstrap/cache/*.php
+bootstrap/cache/*.php
+!bootstrap/cache/.gitkeep
 
 .idea/
 .vscode/
