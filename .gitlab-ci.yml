@@ -136,7 +136,8 @@ deploy-to-server:
         echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
         export CI_REGISTRY_IMAGE="$CI_REGISTRY_IMAGE"
 
-        git pull origin main
+        git fetch origin main
+        git reset --hard origin/main
 
         docker compose pull app frontend trap_photo_receiver trap_photo_processor
 
