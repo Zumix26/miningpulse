@@ -7,7 +7,7 @@ use Infrastructure\Http\Controllers\Api\V1\CustomerController;
 use Infrastructure\Http\Controllers\Api\V1\GatewayController;
 use Infrastructure\Http\Controllers\Api\V1\MouseTrapController;
 use Infrastructure\Http\Controllers\Api\V1\PhotoTrapController;
-use Infrastructure\Http\Controllers\Api\V1\TrapEventController;
+use Infrastructure\Http\Controllers\Api\V1\RodentCatchController;
 use Infrastructure\Http\Controllers\Api\V1\TrapSnapshotController;
 
 Route::prefix('v1')->group(function () {
@@ -28,9 +28,9 @@ Route::prefix('v1')->group(function () {
     Route::get('photo-traps', [PhotoTrapController::class, 'index']);
     Route::post('photo-traps', [PhotoTrapController::class, 'create']);
 
-    // Public Trap Event endpoints
-    Route::get('trap-events', [TrapEventController::class, 'index']);
-    Route::post('trap-events', [TrapEventController::class, 'store']);
+    // Rodent catch endpoints
+    Route::get('rodent-catches', [RodentCatchController::class, 'index']);
+    Route::post('rodent-catches', [RodentCatchController::class, 'store']);
 
     // Trap snapshot endpoints
     Route::post('trap-snapshots', [TrapSnapshotController::class, 'store']);

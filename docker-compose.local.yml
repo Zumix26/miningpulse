@@ -9,7 +9,7 @@ services:
     restart: always
     environment:
       - APP_ENV=local
-      - PHP_IDE_CONFIG=serverName=pcp-backend_local
+      - PHP_IDE_CONFIG=serverName=pcp_backend_local
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:
@@ -18,7 +18,7 @@ services:
       - ./backend:/var/www
       - ./xdebug.ini:/usr/local/etc/php/conf.d/99-xdebug.ini:ro
     command: >
-      sh -c "php artisan key:generate && 
+      sh -c "php artisan key:generate &&
              php artisan serve --host=0.0.0.0 --port=8000"
     networks:
       - pcp-network-local
@@ -27,47 +27,36 @@ services:
       - redis
       - rabbitmq
 
-  telemetry_worker:
+  trap_photo_receiver:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: telemetry_worker
+    container_name: trap_photo_receiver
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
       - pcp-network-local
-    command: php artisan queue:work rabbitmq --queue=telemetry_queue --sleep=3 --tries=3
+    command: php artisan amqp:receive-trap-snapshots
     depends_on:
       - rabbitmq
-      - app
 
-  photo_worker:
-
+  trap_photo_processor:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: photo_worker
+    container_name: trap_photo_processor
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
       - pcp-network-local
-    command: php artisan queue:work rabbitmq --queue=photo_queue --sleep=3 --tries=1
+    command: php artisan queue:work rabbitmq --queue=trap_photo_jobs --sleep=3 --tries=3
     depends_on:
       - rabbitmq
-      - app
-
-  redis:
-    image: redis:7-alpine
-    container_name: pcp_redis_local
-    ports:
-    - "127.0.0.1:6379:6379"
-    networks:
-    - pcp-network-local
-    restart: always
+      - trap_photo_receiver
 
   frontend:
     build:
@@ -86,7 +75,15 @@ services:
     depends_on:
       - app
 
-  # Локальная база данных
+  redis:
+    image: redis:7-alpine
+    container_name: pcp_redis_local
+    ports:
+      - "127.0.0.1:6379:6379"
+    networks:
+      - pcp-network-local
+    restart: always
+
   db:
     image: postgres:15-alpine
     container_name: pcp_postgres_local
@@ -109,12 +106,11 @@ services:
       - "5672:5672"
       - "15672:15672"
       - "1883:1883"
-    environment:
-      RABBITMQ_DEFAULT_USER: admin
-      RABBITMQ_DEFAULT_PASS: 2662
-    command: sh -c "rabbitmq-plugins enable --offline rabbitmq_mqtt && rabbitmq-server"
     volumes:
       - rabbitmq_data:/var/lib/rabbitmq
+      - ./backend/docker/rabbitmq/enabled_plugins:/etc/rabbitmq/enabled_plugins:ro
+      - ./backend/docker/rabbitmq/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+      - ./backend/docker/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json:ro
     restart: always
     networks:
       - pcp-network-local
@@ -124,6 +120,5 @@ networks:
     driver: bridge
 
 volumes:
-  vendor:
   pg_data_local:
   rabbitmq_data:

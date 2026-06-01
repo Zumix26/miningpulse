@@ -6,17 +6,17 @@ namespace Infrastructure\Providers;
 
 use App\Listener\CheckBatteryLevel;
 use App\Listener\SendLowBatteryNotification;
-use App\Listener\SendTrapTriggeredNotification;
+use App\Listener\SendRodentCaughtNotification;
 use Domain\Events\LowBatteryDetected;
-use Domain\Events\TrapTriggered;
+use Domain\Events\RodentCaught;
 use Illuminate\Foundation\Support\Providers\EventServiceProvider as ServiceProvider;
 
 final class EventServiceProvider extends ServiceProvider
 {
     protected $listen = [
-        TrapTriggered::class => [
+        RodentCaught::class => [
             CheckBatteryLevel::class,
-            SendTrapTriggeredNotification::class,
+            SendRodentCaughtNotification::class,
         ],
         LowBatteryDetected::class => [
             SendLowBatteryNotification::class,
