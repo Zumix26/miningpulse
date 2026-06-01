@@ -139,6 +139,8 @@ deploy-to-server:
         git fetch origin main
         git reset --hard origin/main
 
+        set -a && [ -f .env ] && source .env && set +a
+
         docker compose pull app frontend trap_photo_receiver trap_photo_processor
 
         docker compose up -d --no-build --force-recreate app frontend trap_photo_receiver trap_photo_processor
