@@ -20,7 +20,14 @@
       "Bash(rm -f /home/nick/pest-control.pro/frontend/src/components/pestcontrol/forms/FacilityForm.vue)",
       "Bash(rm -f /home/nick/pest-control.pro/frontend/src/components/pestcontrol/forms/FacilityFormModal.vue)",
       "Bash(rm -rf /home/nick/pest-control.pro/frontend/src/views/Facilities/)",
-      "Bash(php *)"
+      "Bash(php *)",
+      "Bash(rm -rf /home/nick/pest-control.pro/frontend/frontend)",
+      "Bash(git -C /home/nick/pest-control.pro pull)",
+      "Bash(git -C /home/nick/pest-control.pro stash push -- backend/.claude/settings.local.json)",
+      "Bash(git -C /home/nick/pest-control.pro stash pop)",
+      "Bash(git -C /home/nick/pest-control.pro add backend/.claude/settings.local.json)",
+      "Bash(git -C /home/nick/pest-control.pro stash drop)",
+      "Bash(git *)"
     ]
   }
 }
