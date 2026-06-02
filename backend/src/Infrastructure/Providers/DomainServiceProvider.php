@@ -27,6 +27,7 @@ use Infrastructure\Doctrine\Repository\DoctrineDeviceRepository;
 use Infrastructure\Doctrine\Repository\DoctrineRodentCatchRepository;
 use Infrastructure\Services\InsectAnalysisService;
 use Infrastructure\Services\TelegramService;
+use Psr\Log\LoggerInterface;
 
 final class DomainServiceProvider extends ServiceProvider
 {
@@ -41,8 +42,7 @@ final class DomainServiceProvider extends ServiceProvider
         $this->app->bind(RodentCatchRepositoryInterface::class, DoctrineRodentCatchRepository::class);
         $this->app->bind(TelegramServiceInterface::class, function () {
             return new TelegramService(
-                logger: app(\Psr\Log\LoggerInterface::class),
-                botToken: config('services.telegram.bot_token', ''),
+                logger: app(LoggerInterface::class),
                 chatId: config('services.telegram.chat_id', ''),
             );
         });

@@ -14,11 +14,11 @@ final readonly class LogRodentCaught
     public function handle(RodentCaught $event): void
     {
         $this->logger->info('Rodent caught', [
-            'trap_id'       => $event->trapId,
-            'trap_name'     => $event->trapName,
-            'catch_id'      => $event->rodentCatchId,
+            'trap_id' => $event->trapId,
+            'trap_name' => $event->trapName,
+            'catch_id' => $event->rodentCatchId,
             'battery_level' => $event->batteryLevel,
-            'caught_at'     => $event->caughtAt,
+            'caught_at' => $event->caughtAt,
         ]);
     }
 }

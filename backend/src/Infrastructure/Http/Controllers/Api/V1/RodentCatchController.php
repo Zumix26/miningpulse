@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Infrastructure\Http\Controllers\Api\V1;
 
-use App\Handler\RegisterRodentCatchHandler;
 use App\Command\RegisterRodentCatchCommand;
+use App\Handler\RegisterRodentCatchHandler;
 use App\Query\GetRodentCatchStats;
 use Domain\Ports\RodentCatchRepositoryInterface;
 use Illuminate\Http\JsonResponse;

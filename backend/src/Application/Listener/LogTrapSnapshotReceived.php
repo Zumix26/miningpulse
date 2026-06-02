@@ -15,9 +15,9 @@ final readonly class LogTrapSnapshotReceived
     {
         $this->logger->info('Trap snapshot received', [
             'snapshot_id' => $event->snapshotId,
-            'trap_id'     => $event->trapId,
+            'trap_id' => $event->trapId,
             'hardware_id' => $event->trapHardwareId,
-            'file_path'   => $event->filePath,
+            'file_path' => $event->filePath,
             'captured_at' => $event->capturedAt->format(\DateTimeInterface::ATOM),
         ]);
     }

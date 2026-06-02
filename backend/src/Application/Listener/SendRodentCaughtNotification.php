@@ -19,9 +19,9 @@ final class SendRodentCaughtNotification implements ShouldQueue
     public function handle(RodentCaught $event): void
     {
         $this->telegram->send(
-            "🐭 Ловушка сработала!\n" .
-            "Ловушка: <b>{$event->trapName}</b>\n" .
-            "Батарея: {$event->batteryLevel}%\n" .
+            "🐭 Ловушка сработала!\n".
+            "Ловушка: <b>{$event->trapName}</b>\n".
+            "Батарея: {$event->batteryLevel}%\n".
             "Время: {$event->caughtAt}"
         );
     }

@@ -36,6 +36,7 @@ final class SimulateMouseTrapEventCommand extends Command
 
         if ($device === null) {
             $this->error("Устройство с hardware_id '{$hardwareId}' не найдено.");
+
             return self::FAILURE;
         }
 

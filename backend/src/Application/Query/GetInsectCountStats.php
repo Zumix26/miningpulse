@@ -33,7 +33,7 @@ final readonly class GetInsectCountStats
             ->fetchAllAssociative();
 
         return array_map(
-            fn(array $row) => ['date' => $row['date'], 'total' => (int) $row['total']],
+            fn (array $row) => ['date' => $row['date'], 'total' => (int) $row['total']],
             $rows,
         );
     }

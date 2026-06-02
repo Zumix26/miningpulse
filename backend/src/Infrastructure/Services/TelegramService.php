@@ -11,7 +11,6 @@ final readonly class TelegramService implements TelegramServiceInterface
 {
     public function __construct(
         private LoggerInterface $logger,
-        private string $botToken,
         private string $chatId,
     ) {}
 
