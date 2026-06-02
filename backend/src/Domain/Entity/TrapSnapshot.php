@@ -12,6 +12,7 @@ final class TrapSnapshot
         public private(set) string $filePath,
         public private(set) int $fileSize,
         public private(set) \DateTimeImmutable $capturedAt,
+        public private(set) ?array $aiResult = null,
     ) {}
 
     public static function create(
@@ -28,5 +29,17 @@ final class TrapSnapshot
             fileSize: $fileSize,
             capturedAt: $capturedAt,
         );
+    }
+
+    public function recordAnalysis(array $aiResult): void
+    {
+        $this->aiResult = $aiResult;
+    }
+
+    public function insectCount(): ?int
+    {
+        return isset($this->aiResult['insect_count'])
+            ? (int) $this->aiResult['insect_count']
+            : null;
     }
 }

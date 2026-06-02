@@ -27,7 +27,18 @@
       "Bash(git -C /home/nick/pest-control.pro stash pop)",
       "Bash(git -C /home/nick/pest-control.pro add backend/.claude/settings.local.json)",
       "Bash(git -C /home/nick/pest-control.pro stash drop)",
-      "Bash(git *)"
+      "Bash(git *)",
+      "Bash(docker compose *)",
+      "Bash(docker exec pcp_postgres_local *)",
+      "Bash(docker exec pcp_backend_local *)",
+      "Bash(docker buildx *)",
+      "Bash(pkill -f \"docker compose.*insect-ai\")",
+      "Bash(docker exec *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(grep -v \".php$\")",
+      "Bash(docker restart pcp_backend_local *)",
+      "Bash(docker rm *)"
     ]
   }
 }

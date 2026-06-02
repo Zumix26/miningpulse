@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace App\Listener;
 
 use Domain\Events\RodentCaught;
+use Domain\Ports\TelegramServiceInterface;
 use Illuminate\Contracts\Queue\ShouldQueue;
-use Illuminate\Support\Facades\Log;
 
 final class SendRodentCaughtNotification implements ShouldQueue
 {
@@ -14,15 +14,15 @@ final class SendRodentCaughtNotification implements ShouldQueue
 
     public int $tries = 3;
 
-    public function __construct() {}
+    public function __construct(private readonly TelegramServiceInterface $telegram) {}
 
     public function handle(RodentCaught $event): void
     {
-        Log::info('Rodent caught', [
-            'trap_id' => $event->trapId,
-            'trap_name' => $event->trapName,
-            'caught_at' => $event->caughtAt,
-            'battery_level' => $event->batteryLevel,
-        ]);
+        $this->telegram->send(
+            "🐭 Ловушка сработала!\n".
+            "Ловушка: <b>{$event->trapName}</b>\n".
+            "Батарея: {$event->batteryLevel}%\n".
+            "Время: {$event->caughtAt}"
+        );
     }
 }

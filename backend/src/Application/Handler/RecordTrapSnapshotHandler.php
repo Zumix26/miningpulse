@@ -43,6 +43,12 @@ final readonly class RecordTrapSnapshotHandler
         $device->recordPhoto($capturedAt);
         $this->deviceRepository->save($device);
 
-        event(new TrapSnapshotReceived($device->id, $hardwareId, $filePath, $capturedAt));
+        event(new TrapSnapshotReceived(
+            snapshotId: $snapshot->id,
+            trapId: $device->id,
+            trapHardwareId: $hardwareId,
+            filePath: $filePath,
+            capturedAt: $capturedAt,
+        ));
     }
 }

@@ -4,6 +4,16 @@ export interface TrapSnapshot {
   photo_url: string
   file_size: number
   captured_at: string
-  ai_result: Record<string, unknown> | null
+  insect_count: number | null
   created_at: string
+}
+
+export interface InsectCountStat {
+  date: string
+  total: number
+}
+
+export interface RodentCatchStat {
+  date: string
+  total: number
 }

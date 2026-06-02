@@ -21,7 +21,7 @@ final class TrapSnapshotResource extends JsonResource
             'photo_url' => url("/api/v1/trap-snapshots/{$this->resource->id}/image"),
             'file_size' => $this->resource->fileSize,
             'captured_at' => $this->resource->capturedAt->format(\DateTimeInterface::ATOM),
-            'ai_result' => null,
+            'insect_count' => $this->resource->insectCount(),
             'created_at' => $this->resource->capturedAt->format(\DateTimeInterface::ATOM),
         ];
     }

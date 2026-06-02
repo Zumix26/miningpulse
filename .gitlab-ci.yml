@@ -8,6 +8,7 @@ stages:
 variables:
   REGISTRY_IMAGE_BACKEND: $CI_REGISTRY_IMAGE/backend
   REGISTRY_IMAGE_FRONTEND: $CI_REGISTRY_IMAGE/frontend
+  REGISTRY_IMAGE_INSECT_AI: $CI_REGISTRY_IMAGE/insect-ai
   IMAGE_TAG: $CI_COMMIT_SHORT_SHA
   DOCKER_TLS_CERTDIR: "/certs"
 
@@ -111,6 +112,18 @@ build-frontend:
     - docker push $REGISTRY_IMAGE_FRONTEND:$IMAGE_TAG
     - docker push $REGISTRY_IMAGE_FRONTEND:latest
 
+build-insect-ai:
+  stage: build
+  extends: .deploy-rules
+  image: docker:24.0.9
+  services:
+    - docker:24.0.9-dind
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
+    - docker build -t $REGISTRY_IMAGE_INSECT_AI:$IMAGE_TAG -t $REGISTRY_IMAGE_INSECT_AI:latest ./insect-ai
+    - docker push $REGISTRY_IMAGE_INSECT_AI:$IMAGE_TAG
+    - docker push $REGISTRY_IMAGE_INSECT_AI:latest
+
 # ==========================================
 # STAGE: DEPLOY
 # ==========================================
@@ -141,9 +154,9 @@ deploy-to-server:
 
         set -a && [ -f .env ] && source .env && set +a
 
-        docker compose pull app frontend trap_photo_receiver trap_photo_processor
+        docker compose pull app frontend trap_photo_receiver trap_photo_processor insect-ai photo_worker
 
-        docker compose up -d --no-build --force-recreate app frontend trap_photo_receiver trap_photo_processor
+        docker compose up -d --no-build --force-recreate app frontend trap_photo_receiver trap_photo_processor insect-ai photo_worker
 
         sudo systemctl reload nginx || true
 
