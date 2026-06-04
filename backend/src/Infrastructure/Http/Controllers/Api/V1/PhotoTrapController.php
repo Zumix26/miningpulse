@@ -6,7 +6,6 @@ namespace Infrastructure\Http\Controllers\Api\V1;
 
 use App\Bus\CommandBusInterface;
 use App\Command\RegisterPhotoTrapCommand;
-use App\DTO\PhotoTrapResponseDTO;
 use App\Query\GetPhotoTrapList;
 use Doctrine\DBAL\Exception;
 use Domain\Entity\PhotoTrap;
@@ -28,10 +27,7 @@ final class PhotoTrapController extends Controller
     public function index(): JsonResponse
     {
         return response()->json([
-            'data' => array_map(
-                fn (PhotoTrapResponseDTO $dto) => new PhotoTrapResource($dto)->toArray(request()),
-                $this->getPhotoTrapList->execute(),
-            ),
+            'data' => PhotoTrapResource::collection($this->getPhotoTrapList->execute()),
         ]);
     }
 
@@ -39,8 +35,6 @@ final class PhotoTrapController extends Controller
     {
         $command = new RegisterPhotoTrapCommand(
             hardwareId: $request->validated('hardware_id'),
-            connectionType: $request->validated('connection_type'),
-            gatewayId: $request->validated('gateway_id'),
         );
 
         /** @var PhotoTrap $photoTrap */

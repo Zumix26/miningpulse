@@ -22,11 +22,11 @@ final readonly class WriteRodentCatchToClickHouse
 
         try {
             $this->analytics->writeRodentCatch($event->rodentCatch);
-            Cache::forget(GetRodentCatchesForAllTimeByTrapId::CACHE_KEY_PREFIX . $event->trapId);
+            Cache::forget(GetRodentCatchesForAllTimeByTrapId::CACHE_KEY_PREFIX.$event->trapId);
         } catch (\Throwable $e) {
             Log::error('Failed to write rodent catch to ClickHouse', [
                 'rodent_catch_id' => $event->rodentCatchId,
-                'error'           => $e->getMessage(),
+                'error' => $e->getMessage(),
             ]);
         }
     }

@@ -37,6 +37,12 @@ const router = createRouter({
       meta: { title: 'Здания' },
     },
     {
+      path: '/buildings/:id',
+      name: 'BuildingDetail',
+      component: () => import('../views/Buildings/BuildingDetail.vue'),
+      meta: { title: 'Здание' },
+    },
+    {
       path: '/events',
       name: 'Events',
       component: () => import('../views/Events/EventsList.vue'),

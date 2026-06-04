@@ -6,7 +6,6 @@
 
     <entity name="Domain\Entity\PhotoTrap" table="photo_traps">
 
-        <embedded name="connectionConfig" class="Domain\ValueObject\ConnectionConfig" use-column-prefix="false"/>
         <field name="lastPhotoAt" column="last_photo_at" type="datetime_immutable" nullable="true"/>
 
     </entity>

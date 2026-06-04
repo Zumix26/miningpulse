@@ -21,6 +21,11 @@ final readonly class DoctrineCustomerRepository implements CustomerRepositoryInt
         $this->entityManager->flush();
     }
 
+    public function findById(string $id): ?Customer
+    {
+        return $this->entityManager->find(Customer::class, $id);
+    }
+
     public function findByEmail(string $email): ?Customer
     {
         return $this->entityManager

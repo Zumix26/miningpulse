@@ -17,8 +17,6 @@ final class CreateTrapRequest extends FormRequest
     {
         return [
             'hardware_id' => ['required', 'string', 'max:20', 'unique:devices,hardware_id'],
-            'connection_type' => ['required', 'string'],
-            'gateway_id' => ['nullable', 'uuid', 'exists:devices,id'],
         ];
     }
 }

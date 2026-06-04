@@ -6,17 +6,16 @@
           <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">ID устройства</th>
           <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">Тип</th>
           <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">Статус</th>
-          <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">Подключение</th>
           <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">Последняя активность</th>
           <th class="px-4 py-4 font-medium text-gray-800 dark:text-white">Действия</th>
         </tr>
       </thead>
       <tbody>
         <tr v-if="loading" class="border-b border-gray-200 dark:border-gray-700">
-          <td colspan="6" class="px-4 py-8 text-center text-gray-600 dark:text-gray-400">Загрузка...</td>
+          <td colspan="5" class="px-4 py-8 text-center text-gray-600 dark:text-gray-400">Загрузка...</td>
         </tr>
         <tr v-else-if="traps.length === 0" class="border-b border-gray-200 dark:border-gray-700">
-          <td colspan="6" class="px-4 py-8 text-center text-gray-600 dark:text-gray-400">Нет ловушек</td>
+          <td colspan="5" class="px-4 py-8 text-center text-gray-600 dark:text-gray-400">Нет ловушек</td>
         </tr>
         <tr
           v-else
@@ -46,9 +45,6 @@
             <span class="inline-flex rounded-full px-3 py-1 text-sm font-medium" :class="getStatusClass(trap.status)">
               {{ TRAP_STATUS_LABELS[trap.status] ?? trap.status }}
             </span>
-          </td>
-          <td class="px-4 py-5 text-sm text-gray-600 dark:text-gray-400">
-            {{ trap.connection_type === 'gateway' ? 'Через шлюз' : 'Сеть' }}
           </td>
           <td class="px-4 py-5 text-gray-600 dark:text-gray-400">
             <template v-if="trap.device_type === 'photo_trap'">

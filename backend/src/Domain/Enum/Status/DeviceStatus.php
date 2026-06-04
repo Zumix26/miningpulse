@@ -10,7 +10,6 @@ enum DeviceStatus: string
     case OFFLINE = 'offline';
     case VERIFIED = 'verified';
     case IN_STOCK = 'in_stock';
-    case ASSIGNED = 'assigned';
 
     public function label(): string
     {
@@ -19,7 +18,6 @@ enum DeviceStatus: string
             self::OFFLINE => 'Offline',
             self::VERIFIED => 'Verified',
             self::IN_STOCK => 'In Stock',
-            self::ASSIGNED => 'Assigned',
         };
     }
 

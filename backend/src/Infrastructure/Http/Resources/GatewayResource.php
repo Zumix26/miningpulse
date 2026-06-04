@@ -16,7 +16,6 @@ final class GatewayResource extends JsonResource
         return [
             'hardware_id' => $this->hardwareId,
             'status' => $this->status->value,
-            'building_id' => $this->buildingId,
             'last_seen_at' => $this->lastSeenAt?->format(\DateTimeInterface::ATOM),
         ];
     }

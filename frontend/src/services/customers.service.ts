@@ -12,6 +12,11 @@ export const customersService = {
     return response.data
   },
 
+  async getById(id: string): Promise<Customer> {
+    const response = await apiClient.get<Customer>(`/v1/customers/${id}`)
+    return response.data
+  },
+
   async delete(id: string): Promise<void> {
     await apiClient.delete(`/v1/customers/${id}`)
   },

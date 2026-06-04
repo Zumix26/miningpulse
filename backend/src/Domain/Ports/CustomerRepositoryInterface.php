@@ -10,6 +10,8 @@ interface CustomerRepositoryInterface
 {
     public function save(Customer $customer): void;
 
+    public function findById(string $id): ?Customer;
+
     public function findByEmail(string $email): ?Customer;
 
     public function nextIdentity(): string;

@@ -6,7 +6,7 @@ namespace Infrastructure\Http\Controllers\Api\V1;
 
 use App\Command\RegisterRodentCatchCommand;
 use App\Handler\RegisterRodentCatchHandler;
-use App\Query\GetRodentCatchStats;
+use App\Query\GetRodentCatchesForAllTimeByTrapId;
 use Domain\Ports\RodentCatchRepositoryInterface;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Routing\Controller;
@@ -19,7 +19,7 @@ final class RodentCatchController extends Controller
     public function __construct(
         private readonly RegisterRodentCatchHandler $handler,
         private readonly RodentCatchRepositoryInterface $repository,
-        private readonly GetRodentCatchStats $getStats,
+        private readonly GetRodentCatchesForAllTimeByTrapId $getRodentCatchesForAllTimeByTrapId,
     ) {}
 
     #[OA\Get(
@@ -66,8 +66,8 @@ final class RodentCatchController extends Controller
         return response()->json(new RodentCatchResource($catch), 201);
     }
 
-    public function stats(string $trapId): JsonResponse
+    public function getRodentCatchCountByTrapId(string $trapId): JsonResponse
     {
-        return response()->json($this->getStats->execute($trapId));
+        return response()->json($this->getRodentCatchesForAllTimeByTrapId->execute($trapId));
     }
 }

@@ -8,7 +8,6 @@ use App\DTO\MouseTrapResponseDTO;
 use Doctrine\DBAL\Exception;
 use Doctrine\ORM\EntityManagerInterface;
 use Domain\Enum\Status\DeviceStatus;
-use Domain\Enum\Type\ConnectionType;
 
 final readonly class GetMouseTrapList
 {
@@ -28,10 +27,7 @@ final readonly class GetMouseTrapList
                 d.id,
                 d.hardware_id,
                 d.status,
-                d.building_id,
-                d.last_seen_at,
-                mt.connection_type,
-                mt.gateway_id
+                d.last_seen_at
             FROM devices d
             INNER JOIN mouse_traps mt ON mt.id = d.id
             ORDER BY d.created_at DESC
@@ -43,8 +39,6 @@ final readonly class GetMouseTrapList
             fn (array $row): MouseTrapResponseDTO => new MouseTrapResponseDTO(
                 id: $row['id'],
                 hardwareId: $row['hardware_id'],
-                connectionType: ConnectionType::from($row['connection_type']),
-                gatewayId: $row['gateway_id'],
                 status: DeviceStatus::from($row['status']),
             ),
             $rows,

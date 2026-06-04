@@ -5,9 +5,12 @@ declare(strict_types=1);
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
+use Infrastructure\Console\Commands\ReceiveMouseTrapEventsCommand;
 use Infrastructure\Console\Commands\ReceiveTrapSnapshotsCommand;
-use Infrastructure\Console\Commands\SimulateMouseTrapEventCommand;
-use Infrastructure\Console\Commands\SimulateTrapSnapshotCommand;
+use Infrastructure\Console\Commands\Simulate\LoadTestMouseTrapCommand;
+use Infrastructure\Console\Commands\Simulate\LoadTestSnapshotCommand;
+use Infrastructure\Console\Commands\Simulate\SimulateMouseTrapEventCommand;
+use Infrastructure\Console\Commands\Simulate\SimulateTrapSnapshotCommand;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -18,8 +21,11 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withCommands([
         ReceiveTrapSnapshotsCommand::class,
+        ReceiveMouseTrapEventsCommand::class,
         SimulateTrapSnapshotCommand::class,
         SimulateMouseTrapEventCommand::class,
+        LoadTestMouseTrapCommand::class,
+        LoadTestSnapshotCommand::class,
     ])
     ->withMiddleware(function (Middleware $middleware) {
         //

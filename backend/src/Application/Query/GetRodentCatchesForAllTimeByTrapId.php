@@ -10,6 +10,7 @@ use Infrastructure\ClickHouse\ClickHouseClient;
 final readonly class GetRodentCatchesForAllTimeByTrapId
 {
     public const string CACHE_KEY_PREFIX = 'rodent_stats_';
+
     private const int CACHE_TTL = 900;
 
     public function __construct(private ClickHouseClient $client) {}
@@ -18,7 +19,7 @@ final readonly class GetRodentCatchesForAllTimeByTrapId
     public function execute(string $trapId): array
     {
         return Cache::remember(
-            self::CACHE_KEY_PREFIX . $trapId,
+            self::CACHE_KEY_PREFIX.$trapId,
             self::CACHE_TTL,
             function () use ($trapId): array {
                 $rows = $this->client->query(

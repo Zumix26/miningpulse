@@ -6,8 +6,6 @@
 
     <entity name="Domain\Entity\MouseTrap" table="mouse_traps">
 
-        <embedded name="connectionConfig" class="Domain\ValueObject\ConnectionConfig" use-column-prefix="false"/>
-
     </entity>
 
 </doctrine-mapping>

@@ -8,7 +8,9 @@ use App\Bus\CommandBusInterface;
 use App\Command\RegisterCustomerCommand;
 use App\DTO\CustomerResponseDTO;
 use App\Query\GetCustomerList;
+use Doctrine\DBAL\Exception;
 use Domain\Entity\Customer;
+use Domain\Ports\CustomerRepositoryInterface;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Routing\Controller;
 use Infrastructure\Http\Requests\CreateCustomerRequest;
@@ -19,16 +21,30 @@ final class CustomerController extends Controller
     public function __construct(
         private readonly CommandBusInterface $bus,
         private readonly GetCustomerList $getCustomerList,
+        private readonly CustomerRepositoryInterface $customers,
     ) {}
 
+    /**
+     * @throws Exception
+     */
     public function index(): JsonResponse
     {
         return response()->json([
-            'data' => array_map(
-                fn (CustomerResponseDTO $dto) => (new CustomerResource($dto))->toArray(request()),
-                $this->getCustomerList->execute(),
-            ),
+            'data' => CustomerResource::collection($this->getCustomerList->execute()),
         ]);
+    }
+
+    public function show(string $id): JsonResponse
+    {
+        $customer = $this->customers->findById($id);
+
+        if ($customer === null) {
+            return response()->json(['error' => 'Customer not found'], 404);
+        }
+
+        return response()->json(
+            new CustomerResource(CustomerResponseDTO::fromDomain($customer))->toArray(request())
+        );
     }
 
     public function store(CreateCustomerRequest $request): JsonResponse

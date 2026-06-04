@@ -8,7 +8,5 @@ final readonly class RegisterPhotoTrapCommand
 {
     public function __construct(
         public string $hardwareId,
-        public string $connectionType,
-        public ?string $gatewayId = null,
     ) {}
 }

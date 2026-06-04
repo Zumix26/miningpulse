@@ -18,7 +18,6 @@
 
         <trap-form
           :trap="trap"
-          :gateways="gateways"
           @submit="handleSubmit"
           @cancel="$emit('close')"
         />
@@ -31,14 +30,12 @@
 import Modal from '@/components/ui/Modal.vue'
 import TrapForm from './TrapForm.vue'
 import type { Trap, CreateTrapDto } from '@/types/trap.types'
-import type { Gateway } from '@/types/gateway.types'
 import { useTraps } from '@/composables/useTraps'
 import { usePhotoTraps } from '@/composables/usePhotoTraps'
 
 interface Props {
   isOpen: boolean
   trap?: Trap
-  gateways: Gateway[]
 }
 
 const props = defineProps<Props>()
@@ -53,11 +50,10 @@ const { createPhotoTrap } = usePhotoTraps()
 
 const handleSubmit = async (data: CreateTrapDto) => {
   try {
-    const { device_type, ...rest } = data
-    if (device_type === 'photo_trap') {
-      await createPhotoTrap(rest)
+    if (data.device_type === 'photo_trap') {
+      await createPhotoTrap({ hardware_id: data.hardware_id })
     } else {
-      await createTrap(rest)
+      await createTrap(data)
     }
     emit('success')
     emit('close')
