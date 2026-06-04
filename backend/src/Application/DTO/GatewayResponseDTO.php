@@ -13,7 +13,6 @@ final readonly class GatewayResponseDTO
         public string $id,
         public string $hardwareId,
         public DeviceStatus $status,
-        public ?string $buildingId = null,
         public ?\DateTimeImmutable $lastSeenAt = null,
     ) {}
 
@@ -23,7 +22,6 @@ final readonly class GatewayResponseDTO
             id: $gateway->id,
             hardwareId: $gateway->hardwareId->value,
             status: $gateway->status,
-            buildingId: $gateway->buildingId,
             lastSeenAt: $gateway->lastSeenAt,
         );
     }

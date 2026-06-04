@@ -30,6 +30,13 @@
       "durable": true,
       "auto_delete": false,
       "arguments": {}
+    },
+    {
+      "name": "mouse_trap_inbound",
+      "vhost": "/",
+      "durable": true,
+      "auto_delete": false,
+      "arguments": {}
     }
   ],
   "bindings": [
@@ -39,6 +46,14 @@
       "destination": "trap_photo_inbound",
       "destination_type": "queue",
       "routing_key": "photo_trap.#",
+      "arguments": {}
+    },
+    {
+      "source": "amq.topic",
+      "vhost": "/",
+      "destination": "mouse_trap_inbound",
+      "destination_type": "queue",
+      "routing_key": "mouse_trap.#",
       "arguments": {}
     }
   ]

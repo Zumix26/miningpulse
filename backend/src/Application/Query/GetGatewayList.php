@@ -28,7 +28,6 @@ final readonly class GetGatewayList
                 d.id,
                 d.hardware_id,
                 d.status,
-                d.building_id,
                 d.last_seen_at,
                 d.created_at
             FROM devices d
@@ -43,7 +42,6 @@ final readonly class GetGatewayList
                 id: $row['id'],
                 hardwareId: $row['hardware_id'],
                 status: DeviceStatus::from($row['status']),
-                buildingId: $row['building_id'],
                 lastSeenAt: $row['last_seen_at'] !== null
                     ? new \DateTimeImmutable($row['last_seen_at'])
                     : null,

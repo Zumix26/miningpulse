@@ -59,69 +59,6 @@
       <p v-if="errors.hardware_id" class="mt-1 text-sm text-error-500">{{ errors.hardware_id }}</p>
     </div>
 
-    <!-- Connection Type -->
-    <div>
-      <label class="mb-3 block text-sm font-medium text-gray-800 dark:text-white">
-        Тип подключения *
-      </label>
-      <div class="flex gap-3">
-        <button
-          type="button"
-          @click="formData.connection_type = 'network'"
-          :class="[
-            'flex-1 rounded-lg border-2 px-4 py-3 text-sm font-medium transition-colors',
-            formData.connection_type === 'network'
-              ? 'border-brand-500 bg-brand-50 text-brand-700 dark:bg-brand-900/20 dark:text-brand-400'
-              : 'border-gray-200 text-gray-600 hover:border-gray-300 dark:border-gray-700 dark:text-gray-400',
-          ]"
-        >
-          <div class="flex flex-col items-center gap-1">
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
-            </svg>
-            <span>Сеть</span>
-          </div>
-        </button>
-        <button
-          type="button"
-          @click="formData.connection_type = 'gateway'"
-          :class="[
-            'flex-1 rounded-lg border-2 px-4 py-3 text-sm font-medium transition-colors',
-            formData.connection_type === 'gateway'
-              ? 'border-brand-500 bg-brand-50 text-brand-700 dark:bg-brand-900/20 dark:text-brand-400'
-              : 'border-gray-200 text-gray-600 hover:border-gray-300 dark:border-gray-700 dark:text-gray-400',
-          ]"
-        >
-          <div class="flex flex-col items-center gap-1">
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
-            </svg>
-            <span>Через шлюз</span>
-          </div>
-        </button>
-      </div>
-    </div>
-
-    <!-- Gateway selector -->
-    <div v-if="formData.connection_type === 'gateway'">
-      <label class="mb-2 block text-sm font-medium text-gray-800 dark:text-white">
-        Шлюз *
-      </label>
-      <select
-        v-model="formData.gateway_id"
-        class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 shadow-theme-xs focus:border-brand-300 focus:outline-hidden focus:ring-3 focus:ring-brand-500/10 dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:focus:border-brand-800"
-      >
-        <option :value="null">Выберите шлюз</option>
-        <option v-for="gateway in gateways" :key="gateway.id" :value="gateway.id">
-          {{ gateway.hardware_id }}
-        </option>
-      </select>
-      <p v-if="errors.gateway_id" class="mt-1 text-sm text-error-500">{{ errors.gateway_id }}</p>
-      <p v-if="gateways.length === 0" class="mt-1 text-xs text-gray-400">
-        Нет доступных шлюзов. Сначала зарегистрируйте шлюз.
-      </p>
-    </div>
-
     <!-- Buttons -->
     <div class="flex gap-3">
       <button
@@ -144,12 +81,10 @@
 
 <script setup lang="ts">
 import { ref, watch } from 'vue'
-import type { Trap, CreateTrapDto, ConnectionType, TrapDeviceType } from '@/types/trap.types'
-import type { Gateway } from '@/types/gateway.types'
+import type { Trap, CreateTrapDto, TrapDeviceType } from '@/types/trap.types'
 
 interface Props {
   trap?: Trap
-  gateways: Gateway[]
 }
 
 const props = defineProps<Props>()
@@ -162,13 +97,9 @@ const emit = defineEmits<{
 const formData = ref<{
   device_type: TrapDeviceType
   hardware_id: string
-  connection_type: ConnectionType
-  gateway_id: string | null
 }>({
   device_type: 'mouse_trap',
   hardware_id: '',
-  connection_type: 'gateway',
-  gateway_id: null,
 })
 
 const errors = ref<Record<string, string>>({})
@@ -181,19 +112,10 @@ watch(
       formData.value = {
         device_type: trap.device_type,
         hardware_id: trap.hardware_id,
-        connection_type: trap.connection_type,
-        gateway_id: trap.gateway_id,
       }
     }
   },
   { immediate: true },
-)
-
-watch(
-  () => formData.value.connection_type,
-  (type) => {
-    if (type === 'network') formData.value.gateway_id = null
-  },
 )
 
 const handleSubmit = () => {
@@ -204,17 +126,10 @@ const handleSubmit = () => {
     return
   }
 
-  if (formData.value.connection_type === 'gateway' && !formData.value.gateway_id) {
-    errors.value.gateway_id = 'Выберите шлюз'
-    return
-  }
-
   submitting.value = true
   emit('submit', {
     device_type: formData.value.device_type,
     hardware_id: formData.value.hardware_id,
-    connection_type: formData.value.connection_type,
-    gateway_id: formData.value.connection_type === 'gateway' ? formData.value.gateway_id : null,
   })
 }
 </script>

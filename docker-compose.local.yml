@@ -5,11 +5,11 @@ services:
       dockerfile: Dockerfile
       target: testing
     image: pcp-backend:local
-    container_name: pcp_backend_local
+    container_name: backend_local
     restart: always
     environment:
       - APP_ENV=local
-      - PHP_IDE_CONFIG=serverName=pcp_backend_local
+      - PHP_IDE_CONFIG=serverName=backend_local
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:
@@ -26,13 +26,14 @@ services:
       - db
       - redis
       - rabbitmq
+      - clickhouse
 
-  trap_photo_receiver:
+  trap_snapshot_receiver:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: trap_photo_receiver
+    container_name: trap_snapshot_receiver
     restart: always
     volumes:
       - ./backend:/var/www
@@ -42,12 +43,27 @@ services:
     depends_on:
       - rabbitmq
 
-  trap_photo_processor:
+  mouse_trap_receiver:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: trap_photo_processor
+    container_name: mouse_trap_receiver
+    restart: always
+    volumes:
+      - ./backend:/var/www
+    networks:
+      - pcp-network-local
+    command: php artisan amqp:receive-mouse-trap-events
+    depends_on:
+      - rabbitmq
+
+  trap_snapshot_processor:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: base
+    container_name: trap_snapshot_processor
     restart: always
     volumes:
       - ./backend:/var/www
@@ -56,20 +72,20 @@ services:
     command: php artisan queue:work rabbitmq --queue=trap_photo_jobs --sleep=3 --tries=3
     depends_on:
       - rabbitmq
-      - trap_photo_receiver
+      - trap_snapshot_receiver
 
-  photo_worker:
+  ai_trap_snapshot_analysis:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: photo_worker
+    container_name: ai_trap_snapshot_analysis
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
       - pcp-network-local
-    command: php artisan queue:work rabbitmq --queue=photo_queue --sleep=3 --tries=3
+    command: php artisan queue:work rabbitmq --queue=trap_snapshot_analysis --sleep=3 --tries=3
     depends_on:
       - rabbitmq
       - insect-ai
@@ -78,7 +94,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile.dev
-    container_name: pcp_frontend_local
+    container_name: frontend_local
     restart: always
     ports:
       - "127.0.0.1:8081:5173"
@@ -91,9 +107,24 @@ services:
     depends_on:
       - app
 
+  clickhouse:
+    image: clickhouse/clickhouse-server:24-alpine
+    container_name: clickhouse_local
+    restart: always
+    environment:
+      CLICKHOUSE_DB: pest_analytics
+    ports:
+      - "127.0.0.1:8123:8123"
+    volumes:
+      - clickhouse_data_local:/var/lib/clickhouse
+      - ./backend/docker/clickhouse/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - ./backend/docker/clickhouse/users.xml:/etc/clickhouse-server/users.d/custom-users.xml:ro
+    networks:
+      - pcp-network-local
+
   redis:
     image: redis:7-alpine
-    container_name: pcp_redis_local
+    container_name: redis_local
     ports:
       - "127.0.0.1:6379:6379"
     networks:
@@ -102,7 +133,7 @@ services:
 
   db:
     image: postgres:15-alpine
-    container_name: pcp_postgres_local
+    container_name: postgres_local
     restart: always
     environment:
       POSTGRES_DB: my_project_db
@@ -148,3 +179,4 @@ networks:
 volumes:
   pg_data_local:
   rabbitmq_data:
+  clickhouse_data_local:

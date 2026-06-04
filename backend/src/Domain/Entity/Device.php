@@ -18,27 +18,30 @@ abstract class Device
                 return $this->status;
             }
         },
-        public ?string $buildingId = null {
-            get {
-                return $this->buildingId;
-            }
-        },
         public ?\DateTimeImmutable $lastSeenAt = null {
             get {
                 return $this->lastSeenAt;
             }
         },
+        public ?string $floorPlanId = null,
+        public ?float $xCoord = null,
+        public ?float $yCoord = null,
     ) {}
 
     abstract public function getType(): DeviceType;
 
-    public function assignToBuilding(string $buildingId): void
+    public function placeOnPlan(string $floorPlanId, float $x, float $y): void
     {
-        if ($this->status !== DeviceStatus::VERIFIED) {
-            throw new \DomainException('Only a verified device can be assigned to a building.');
-        }
-        $this->buildingId = $buildingId;
-        $this->status = DeviceStatus::ASSIGNED;
+        $this->floorPlanId = $floorPlanId;
+        $this->xCoord = $x;
+        $this->yCoord = $y;
+    }
+
+    public function removeFromPlan(): void
+    {
+        $this->floorPlanId = null;
+        $this->xCoord = null;
+        $this->yCoord = null;
     }
 
     public function updateLastSeen(\DateTimeImmutable $time): void

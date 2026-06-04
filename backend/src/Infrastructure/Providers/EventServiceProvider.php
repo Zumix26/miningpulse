@@ -10,6 +10,7 @@ use App\Listener\LogRodentCaught;
 use App\Listener\LogTrapSnapshotReceived;
 use App\Listener\SendLowBatteryNotification;
 use App\Listener\SendRodentCaughtNotification;
+use App\Listener\WriteRodentCatchToClickHouse;
 use Domain\Events\LowBatteryDetected;
 use Domain\Events\RodentCaught;
 use Domain\Events\TrapSnapshotReceived;
@@ -22,6 +23,7 @@ final class EventServiceProvider extends ServiceProvider
             LogRodentCaught::class,
             CheckBatteryLevel::class,
             SendRodentCaughtNotification::class,
+            WriteRodentCatchToClickHouse::class,
         ],
         LowBatteryDetected::class => [
             SendLowBatteryNotification::class,

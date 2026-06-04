@@ -54,7 +54,6 @@
     <trap-form-modal
       :is-open="showTrapModal"
       :trap="selectedTrap"
-      :gateways="gateways"
       @close="closeTrapModal"
       @success="handleTrapSuccess"
     />

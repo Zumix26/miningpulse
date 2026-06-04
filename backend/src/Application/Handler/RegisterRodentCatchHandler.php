@@ -26,7 +26,7 @@ final readonly class RegisterRodentCatchHandler
             throw new \DomainException("MouseTrap '{$command->trapId}' not found.");
         }
 
-        $caughtAt = (new \DateTimeImmutable())->setTimestamp($command->timestamp);
+        $caughtAt = new \DateTimeImmutable()->setTimestamp($command->timestamp);
 
         $catch = RodentCatch::create(
             id: $this->catchRepository->nextIdentity(),
@@ -44,7 +44,7 @@ final readonly class RegisterRodentCatchHandler
             trapId: $device->id,
             rodentCatchId: $catch->id,
             trapName: $device->hardwareId->value,
-            gatewayId: $device->getGatewayId() ?? '',
+            gatewayId: '',
             batteryLevel: $command->batteryLevel,
             totalCatches: 0,
             caughtAt: $caughtAt->format(\DateTimeInterface::ATOM),

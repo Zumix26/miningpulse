@@ -19,14 +19,6 @@ use OpenApi\Attributes as OA;
             example: 'GW-001-ABC123'
         ),
         new OA\Property(
-            property: 'building_id',
-            description: 'UUID здания, в котором устанавливается этот шлюз',
-            type: 'string',
-            format: 'uuid',
-            example: '019bac36-54b6-70dc-94c3-cea624a51791',
-            nullable: true
-        ),
-        new OA\Property(
             property: 'name',
             description: 'Название шлюза',
             type: 'string',

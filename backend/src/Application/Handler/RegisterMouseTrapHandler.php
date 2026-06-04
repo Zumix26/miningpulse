@@ -6,9 +6,7 @@ namespace App\Handler;
 
 use App\Command\RegisterMouseTrapCommand;
 use Domain\Entity\MouseTrap;
-use Domain\Enum\Type\ConnectionType;
 use Domain\Ports\DeviceRepositoryInterface;
-use Domain\ValueObject\ConnectionConfig;
 use Domain\ValueObject\HardwareId;
 
 final readonly class RegisterMouseTrapHandler
@@ -30,10 +28,6 @@ final readonly class RegisterMouseTrapHandler
         $mouseTrap = new MouseTrap(
             id: $this->repository->nextIdentity(),
             hardwareId: $hardwareId,
-            connectionConfig: new ConnectionConfig(
-                type: ConnectionType::from($command->connectionType),
-                gatewayId: $command->gatewayId,
-            ),
         );
 
         $this->repository->save($mouseTrap);

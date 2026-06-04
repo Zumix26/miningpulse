@@ -6,9 +6,7 @@ namespace App\Handler;
 
 use App\Command\RegisterPhotoTrapCommand;
 use Domain\Entity\PhotoTrap;
-use Domain\Enum\Type\ConnectionType;
 use Domain\Ports\DeviceRepositoryInterface;
-use Domain\ValueObject\ConnectionConfig;
 use Domain\ValueObject\HardwareId;
 
 final readonly class RegisterPhotoTrapHandler
@@ -30,10 +28,6 @@ final readonly class RegisterPhotoTrapHandler
         $photoTrap = new PhotoTrap(
             id: $this->repository->nextIdentity(),
             hardwareId: $hardwareId,
-            connectionConfig: new ConnectionConfig(
-                type: ConnectionType::from($command->connectionType),
-                gatewayId: $command->gatewayId,
-            ),
         );
 
         $this->repository->save($photoTrap);

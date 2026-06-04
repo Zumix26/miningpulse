@@ -24,10 +24,7 @@ final class MouseTrapController extends Controller
     public function index(): JsonResponse
     {
         return response()->json([
-            'data' => array_map(
-                fn (MouseTrapResponseDTO $dto) => (new MouseTrapResource($dto))->toArray(request()),
-                $this->getMouseTrapList->execute(),
-            ),
+            'data' => MouseTrapResource::collection($this->getMouseTrapList->execute()),
         ]);
     }
 
@@ -35,8 +32,6 @@ final class MouseTrapController extends Controller
     {
         $command = new RegisterMouseTrapCommand(
             hardwareId: $request->validated('hardware_id'),
-            connectionType: $request->validated('connection_type'),
-            gatewayId: $request->validated('gateway_id'),
         );
 
         /** @var MouseTrap $mouseTrap */

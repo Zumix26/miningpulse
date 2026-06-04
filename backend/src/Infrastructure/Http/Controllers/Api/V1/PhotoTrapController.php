@@ -28,10 +28,7 @@ final class PhotoTrapController extends Controller
     public function index(): JsonResponse
     {
         return response()->json([
-            'data' => array_map(
-                fn (PhotoTrapResponseDTO $dto) => new PhotoTrapResource($dto)->toArray(request()),
-                $this->getPhotoTrapList->execute(),
-            ),
+            'data' => PhotoTrapResource::collection($this->getPhotoTrapList->execute()),
         ]);
     }
 
@@ -39,8 +36,6 @@ final class PhotoTrapController extends Controller
     {
         $command = new RegisterPhotoTrapCommand(
             hardwareId: $request->validated('hardware_id'),
-            connectionType: $request->validated('connection_type'),
-            gatewayId: $request->validated('gateway_id'),
         );
 
         /** @var PhotoTrap $photoTrap */

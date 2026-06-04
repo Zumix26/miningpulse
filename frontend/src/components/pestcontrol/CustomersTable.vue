@@ -27,7 +27,12 @@
           class="border-b border-gray-200 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800/50"
         >
           <td class="px-4 py-5">
-            <p class="font-medium text-gray-800 dark:text-white">{{ customer.name }}</p>
+            <router-link
+              :to="{ name: 'CustomerDetail', params: { id: customer.id } }"
+              class="font-medium text-brand-500 hover:text-brand-600 hover:underline"
+            >
+              {{ customer.name }}
+            </router-link>
             <p class="text-xs text-gray-400">{{ customer.id }}</p>
           </td>
           <td class="px-4 py-5">

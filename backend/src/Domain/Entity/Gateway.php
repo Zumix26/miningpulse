@@ -14,10 +14,9 @@ class Gateway extends Device
         string $id,
         HardwareId $hardwareId,
         DeviceStatus $status = DeviceStatus::VERIFIED,
-        ?string $buildingId = null,
         ?\DateTimeImmutable $lastSeenAt = null,
     ) {
-        parent::__construct($id, $hardwareId, $status, $buildingId, $lastSeenAt);
+        parent::__construct($id, $hardwareId, $status, $lastSeenAt);
     }
 
     public function getType(): DeviceType

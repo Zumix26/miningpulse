@@ -16,8 +16,6 @@ final class PhotoTrapResource extends JsonResource
         return [
             'id' => $this->id,
             'hardware_id' => $this->hardwareId,
-            'connection_type' => $this->connectionType->value,
-            'gateway_id' => $this->gatewayId,
             'status' => $this->status->value,
             'last_photo_at' => $this->lastPhotoAt?->format(\DateTimeInterface::ATOM),
         ];
