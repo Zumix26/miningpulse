@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Infrastructure\Doctrine\Repository;
 
+use Doctrine\DBAL\LockMode;
 use Doctrine\ORM\EntityManagerInterface;
 use Domain\Entity\Device;
 use Domain\Ports\DeviceRepositoryInterface;
@@ -24,7 +25,7 @@ final readonly class DoctrineDeviceRepository implements DeviceRepositoryInterfa
 
     public function findByHardwareId(HardwareId $hardwareId): ?Device
     {
-        return $this->entityManager
+        $result = $this->entityManager
             ->createQueryBuilder()
             ->select('d')
             ->from(Device::class, 'd')
@@ -32,11 +33,18 @@ final readonly class DoctrineDeviceRepository implements DeviceRepositoryInterfa
             ->setParameter('hardwareId', $hardwareId->value)
             ->getQuery()
             ->getOneOrNullResult();
+
+        return $result instanceof Device ? $result : null;
     }
 
     public function findById(string $id): ?Device
     {
         return $this->entityManager->find(Device::class, $id);
+    }
+
+    public function findByIdForUpdate(string $id): ?Device
+    {
+        return $this->entityManager->find(Device::class, $id, LockMode::PESSIMISTIC_WRITE);
     }
 
     public function nextIdentity(): string

@@ -15,5 +15,7 @@ interface DeviceRepositoryInterface
 
     public function findById(string $id): ?Device;
 
+    public function findByIdForUpdate(string $id): ?Device;
+
     public function nextIdentity(): string;
 }
