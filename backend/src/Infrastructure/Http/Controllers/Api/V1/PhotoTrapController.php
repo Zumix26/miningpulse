@@ -6,6 +6,7 @@ namespace Infrastructure\Http\Controllers\Api\V1;
 
 use App\Bus\CommandBusInterface;
 use App\Command\RegisterPhotoTrapCommand;
+use App\DTO\PhotoTrapResponseDTO;
 use App\Query\GetPhotoTrapList;
 use Doctrine\DBAL\Exception;
 use Domain\Entity\PhotoTrap;

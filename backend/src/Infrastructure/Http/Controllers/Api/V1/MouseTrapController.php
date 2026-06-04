@@ -6,6 +6,7 @@ namespace Infrastructure\Http\Controllers\Api\V1;
 
 use App\Bus\CommandBusInterface;
 use App\Command\RegisterMouseTrapCommand;
+use App\DTO\MouseTrapResponseDTO;
 use App\Query\GetMouseTrapList;
 use Domain\Entity\MouseTrap;
 use Illuminate\Http\JsonResponse;
