@@ -154,9 +154,9 @@ deploy-to-server:
 
         set -a && [ -f .env ] && source .env && set +a
 
-        docker compose pull app frontend trap_photo_receiver trap_photo_processor insect-ai photo_worker
+        docker compose pull app frontend trap_snapshot_receiver mouse_trap_receiver trap_snapshot_processor insect-ai ai_trap_snapshot_analysis
 
-        docker compose up -d --no-build --force-recreate app frontend trap_photo_receiver trap_photo_processor insect-ai photo_worker
+        docker compose up -d --no-build --force-recreate app frontend trap_snapshot_receiver mouse_trap_receiver trap_snapshot_processor insect-ai ai_trap_snapshot_analysis
 
         sudo systemctl reload nginx || true
 
