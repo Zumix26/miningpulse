@@ -27,6 +27,8 @@ backend/build/
 backend/.env
 backend/.env.*
 !backend/.env.example
+backend/.phpunit.cache/
+backend/xdebug.log
 backend/bootstrap/cache/*.php
 !backend/bootstrap/cache/.gitkeep
 backend/storage/app/private/
