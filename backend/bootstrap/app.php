@@ -5,12 +5,13 @@ declare(strict_types=1);
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
-use Infrastructure\Console\Commands\ReceiveMouseTrapEventsCommand;
-use Infrastructure\Console\Commands\ReceiveTrapSnapshotsCommand;
-use Infrastructure\Console\Commands\Simulate\LoadTestMouseTrapCommand;
-use Infrastructure\Console\Commands\Simulate\LoadTestSnapshotCommand;
-use Infrastructure\Console\Commands\Simulate\SimulateMouseTrapEventCommand;
-use Infrastructure\Console\Commands\Simulate\SimulateTrapSnapshotCommand;
+use Infrastructure\Console\Commands\ReceiveRackSensorEventsCommand;
+use Infrastructure\Console\Commands\ReceiveVisionCapturesCommand;
+use Infrastructure\Console\Commands\Simulate\LoadTestRackSensorCommand;
+use Infrastructure\Console\Commands\Simulate\LoadTestVisionCaptureCommand;
+use Infrastructure\Console\Commands\Simulate\SimulateRackSensorEventCommand;
+use Infrastructure\Console\Commands\Simulate\SimulateVisionCaptureCommand;
+use Infrastructure\Http\Middleware\ValidateGatewaySignature;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -20,15 +21,17 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withCommands([
-        ReceiveTrapSnapshotsCommand::class,
-        ReceiveMouseTrapEventsCommand::class,
-        SimulateTrapSnapshotCommand::class,
-        SimulateMouseTrapEventCommand::class,
-        LoadTestMouseTrapCommand::class,
-        LoadTestSnapshotCommand::class,
+        ReceiveVisionCapturesCommand::class,
+        ReceiveRackSensorEventsCommand::class,
+        SimulateVisionCaptureCommand::class,
+        SimulateRackSensorEventCommand::class,
+        LoadTestRackSensorCommand::class,
+        LoadTestVisionCaptureCommand::class,
     ])
     ->withMiddleware(function (Middleware $middleware) {
-        //
+        $middleware->alias([
+            'gateway.signature' => ValidateGatewaySignature::class,
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {})
     ->registered(function ($app) {

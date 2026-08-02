@@ -11,7 +11,7 @@
 import { onMounted, onUnmounted } from 'vue'
 import ThemeProvider from './components/layout/ThemeProvider.vue'
 import SidebarProvider from './components/layout/SidebarProvider.vue'
-import EventNotificationToasts from '@/components/pestcontrol/EventNotificationToasts.vue'
+import EventNotificationToasts from '@/components/miningfarm/EventNotificationToasts.vue'
 import { useWebSocket } from '@/composables/useWebSocket'
 
 const { connect, disconnect } = useWebSocket()

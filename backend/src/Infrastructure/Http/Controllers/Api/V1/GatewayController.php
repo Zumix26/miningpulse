@@ -29,7 +29,7 @@ final class GatewayController extends Controller
     public function index(): JsonResponse
     {
         return response()->json([
-            'data' => $this->getGatewayList->execute(),
+            'data' => GatewayResource::collection($this->getGatewayList->execute()),
         ]);
     }
 
@@ -42,6 +42,6 @@ final class GatewayController extends Controller
         /** @var Gateway $gateway */
         $gateway = $this->bus->dispatch($command);
 
-        return new GatewayResource(GatewayResponseDTO::fromDomain($gateway));
+        return new GatewayResource(GatewayResponseDTO::fromDomain($gateway, secret: $gateway->secret));
     }
 }

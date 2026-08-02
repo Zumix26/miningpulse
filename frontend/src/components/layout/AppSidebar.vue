@@ -222,6 +222,7 @@ import {
   ChevronDownIcon,
   HorizontalDots,
   PlugInIcon,
+  HomeIcon,
 } from "../../icons";
 import { useSidebar } from "@/composables/useSidebar";
 
@@ -249,9 +250,14 @@ const menuGroups = [
         path: "/devices",
       },
       {
+        icon: HomeIcon,
+        name: "Объекты",
+        path: "/facilities",
+      },
+      {
         icon: CalenderIcon,
-        name: "События отлова",
-        path: "/events",
+        name: "Инциденты",
+        path: "/incidents",
       },
     ],
   },

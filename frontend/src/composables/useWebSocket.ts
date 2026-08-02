@@ -1,22 +1,22 @@
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref } from 'vue'
 import { websocketService } from '@/services/websocket.service'
 import { useEventNotifications } from './useEventNotifications'
-import type { TrapEvent } from '@/types/event.types'
+import type { IncidentEvent } from '@/types/incident-event.types'
 
 export function useWebSocket() {
   const { showEventNotification } = useEventNotifications()
   const unsubscribeRef = ref<(() => void) | null>(null)
 
-  const handleTrapEvent = (event: TrapEvent) => {
-    // Получаем название ловушки из события, если оно есть
-    const trapName = (event as any).trap?.name || undefined
-    showEventNotification(event, { trapName })
+  const handleIncidentEvent = (event: IncidentEvent) => {
+    // Получаем название узла из события, если оно есть
+    const nodeName = event.sensor_node?.name || undefined
+    showEventNotification(event, { nodeName })
   }
 
   const connect = () => {
     // Подписываемся на события
-    unsubscribeRef.value = websocketService.onEvent(handleTrapEvent)
-    
+    unsubscribeRef.value = websocketService.onEvent(handleIncidentEvent)
+
     // Подключаемся к WebSocket
     websocketService.connect()
   }

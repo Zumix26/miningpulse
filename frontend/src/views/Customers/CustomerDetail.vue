@@ -39,65 +39,65 @@
         </div>
       </div>
 
-      <!-- Branches -->
+      <!-- Sites -->
       <div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-800">
         <div class="mb-4 flex items-center justify-between">
           <h3 class="text-lg font-semibold text-gray-800 dark:text-white">
-            Филиалы ({{ branches.length }})
+            Площадки ({{ sites.length }})
           </h3>
           <button
-            @click="showAddBranch = !showAddBranch"
+            @click="showAddSite = !showAddSite"
             class="rounded-lg bg-brand-500 px-3 py-1.5 text-sm text-white hover:bg-brand-600"
           >
-            + Добавить филиал
+            + Добавить площадку
           </button>
         </div>
 
-        <!-- Add branch form -->
-        <div v-if="showAddBranch" class="mb-4 flex items-end gap-3 rounded-lg border border-brand-200 bg-brand-50 p-4 dark:border-brand-800 dark:bg-brand-900/20">
+        <!-- Add site form -->
+        <div v-if="showAddSite" class="mb-4 flex items-end gap-3 rounded-lg border border-brand-200 bg-brand-50 p-4 dark:border-brand-800 dark:bg-brand-900/20">
           <div class="flex-1">
-            <label class="mb-1 block text-sm font-medium text-gray-700 dark:text-gray-300">Название филиала *</label>
+            <label class="mb-1 block text-sm font-medium text-gray-700 dark:text-gray-300">Название площадки *</label>
             <input
-              v-model="newBranchName"
-              placeholder="Например: Центральный офис"
+              v-model="newSiteName"
+              placeholder="Например: Основная площадка"
               class="h-9 w-full rounded-lg border border-gray-300 px-3 text-sm dark:border-gray-600 dark:bg-gray-700 dark:text-white"
-              @keyup.enter="handleAddBranch"
+              @keyup.enter="handleAddSite"
             />
           </div>
           <button
-            @click="handleAddBranch"
-            :disabled="!newBranchName.trim() || addingBranch"
+            @click="handleAddSite"
+            :disabled="!newSiteName.trim() || addingSite"
             class="h-9 rounded-lg bg-brand-500 px-4 text-sm text-white disabled:opacity-50 hover:bg-brand-600"
           >
-            {{ addingBranch ? '...' : 'Создать' }}
+            {{ addingSite ? '...' : 'Создать' }}
           </button>
-          <button @click="showAddBranch = false; newBranchName = ''" class="h-9 rounded-lg border border-gray-300 px-3 text-sm text-gray-600 hover:bg-gray-50 dark:border-gray-600">
+          <button @click="showAddSite = false; newSiteName = ''" class="h-9 rounded-lg border border-gray-300 px-3 text-sm text-gray-600 hover:bg-gray-50 dark:border-gray-600">
             Отмена
           </button>
         </div>
 
-        <div v-if="branchesLoading" class="py-4 text-center text-gray-500">Загрузка...</div>
-        <div v-else-if="branches.length === 0" class="py-4 text-center text-gray-500 dark:text-gray-400">
-          Нет филиалов. Добавьте первый филиал.
+        <div v-if="sitesLoading" class="py-4 text-center text-gray-500">Загрузка...</div>
+        <div v-else-if="sites.length === 0" class="py-4 text-center text-gray-500 dark:text-gray-400">
+          Нет площадок. Добавьте первую площадку.
         </div>
         <div v-else class="space-y-3">
           <div
-            v-for="branch in branches"
-            :key="branch.id"
+            v-for="site in sites"
+            :key="site.id"
             class="rounded-lg border border-gray-200 p-4 dark:border-gray-700"
           >
-            <!-- Branch header -->
+            <!-- Site header -->
             <div class="mb-3 flex items-center justify-between">
-              <p class="font-medium text-gray-800 dark:text-white">{{ branch.name }}</p>
+              <p class="font-medium text-gray-800 dark:text-white">{{ site.name }}</p>
               <div class="flex items-center gap-2">
                 <button
-                  @click="toggleAddBuilding(branch.id)"
+                  @click="toggleAddFacility(site.id)"
                   class="rounded-lg border border-gray-300 px-2.5 py-1 text-xs text-gray-600 hover:bg-gray-50 dark:border-gray-600 dark:text-gray-400"
                 >
-                  + Здание
+                  + Объект
                 </button>
                 <button
-                  @click="handleDeleteBranch(branch.id, branch.name)"
+                  @click="handleDeleteSite(site.id, site.name)"
                   class="text-xs text-error-400 hover:text-error-600"
                 >
                   Удалить
@@ -105,58 +105,58 @@
               </div>
             </div>
 
-            <!-- Add building form for this branch -->
-            <div v-if="addBuildingForBranch === branch.id" class="mb-3 flex flex-wrap items-end gap-2 rounded-lg border border-dashed border-gray-300 bg-gray-50 p-3 dark:border-gray-600 dark:bg-gray-800">
+            <!-- Add facility form for this site -->
+            <div v-if="addFacilityForSite === site.id" class="mb-3 flex flex-wrap items-end gap-2 rounded-lg border border-dashed border-gray-300 bg-gray-50 p-3 dark:border-gray-600 dark:bg-gray-800">
               <div class="flex-1 min-w-32">
                 <label class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">Название *</label>
                 <input
-                  v-model="newBuilding.name"
-                  placeholder="Название здания"
+                  v-model="newFacility.name"
+                  placeholder="Название объекта"
                   class="h-8 w-full rounded border border-gray-300 px-2 text-xs dark:border-gray-600 dark:bg-gray-700 dark:text-white"
                 />
               </div>
               <div class="flex-1 min-w-40">
                 <label class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">Адрес *</label>
                 <input
-                  v-model="newBuilding.address"
-                  placeholder="Адрес здания"
+                  v-model="newFacility.address"
+                  placeholder="Адрес объекта"
                   class="h-8 w-full rounded border border-gray-300 px-2 text-xs dark:border-gray-600 dark:bg-gray-700 dark:text-white"
                 />
               </div>
               <button
-                @click="handleAddBuilding(branch.id)"
-                :disabled="!newBuilding.name.trim() || !newBuilding.address.trim() || addingBuilding"
+                @click="handleAddFacility(site.id)"
+                :disabled="!newFacility.name.trim() || !newFacility.address.trim() || addingFacility"
                 class="h-8 rounded bg-brand-500 px-3 text-xs text-white disabled:opacity-50 hover:bg-brand-600"
               >
-                {{ addingBuilding ? '...' : 'Добавить' }}
+                {{ addingFacility ? '...' : 'Добавить' }}
               </button>
-              <button @click="addBuildingForBranch = null; newBuilding = { name: '', address: '' }" class="h-8 rounded border border-gray-300 px-2 text-xs text-gray-600">
+              <button @click="addFacilityForSite = null; newFacility = { name: '', address: '' }" class="h-8 rounded border border-gray-300 px-2 text-xs text-gray-600">
                 Отмена
               </button>
             </div>
 
-            <!-- Buildings list -->
-            <div v-if="getBuildingsForBranch(branch.id).length === 0" class="text-sm text-gray-400">
-              Нет зданий
+            <!-- Facilities list -->
+            <div v-if="getFacilitiesForSite(site.id).length === 0" class="text-sm text-gray-400">
+              Нет объектов
             </div>
             <div v-else class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
               <div
-                v-for="building in getBuildingsForBranch(branch.id)"
-                :key="building.id"
+                v-for="facility in getFacilitiesForSite(site.id)"
+                :key="facility.id"
                 class="group relative flex flex-col rounded-xl border border-gray-200 bg-gray-50 transition hover:shadow-md dark:border-gray-600 dark:bg-gray-700"
               >
                 <div class="flex items-start justify-between p-4">
                   <div class="min-w-0 flex-1">
                     <router-link
-                      :to="{ name: 'BuildingDetail', params: { id: building.id } }"
+                      :to="{ name: 'FacilityDetail', params: { id: facility.id } }"
                       class="block truncate font-semibold text-gray-800 hover:text-brand-500 dark:text-white dark:hover:text-brand-400"
                     >
-                      {{ building.name }}
+                      {{ facility.name }}
                     </router-link>
-                    <p class="mt-0.5 truncate text-xs text-gray-400">{{ building.address }}</p>
+                    <p class="mt-0.5 truncate text-xs text-gray-400">{{ facility.address }}</p>
                   </div>
                   <button
-                    @click="handleDeleteBuilding(building.id, building.name)"
+                    @click="handleDeleteFacility(facility.id, facility.name)"
                     class="ml-2 hidden rounded p-1 text-gray-300 hover:text-error-500 group-hover:block"
                   >
                     <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -167,39 +167,39 @@
 
                 <div class="grid grid-cols-3 divide-x divide-gray-200 border-t border-gray-200 dark:divide-gray-600 dark:border-gray-600">
                   <div class="flex flex-col items-center py-2">
-                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ building.stats?.mouse_traps ?? 0 }}</span>
-                    <span class="text-xs text-gray-400">Мышеловки</span>
+                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ facility.stats?.rack_sensor_nodes ?? 0 }}</span>
+                    <span class="text-xs text-gray-400">Датчики</span>
                   </div>
                   <div class="flex flex-col items-center py-2">
-                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ building.stats?.photo_traps ?? 0 }}</span>
-                    <span class="text-xs text-gray-400">Фото</span>
+                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ facility.stats?.vision_nodes ?? 0 }}</span>
+                    <span class="text-xs text-gray-400">Видео</span>
                   </div>
                   <div class="flex flex-col items-center py-2">
-                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ building.stats?.gateways ?? 0 }}</span>
+                    <span class="text-sm font-bold text-gray-800 dark:text-white">{{ facility.stats?.gateways ?? 0 }}</span>
                     <span class="text-xs text-gray-400">Шлюзы</span>
                   </div>
                 </div>
 
                 <div class="flex flex-wrap gap-1.5 border-t border-gray-200 p-3 dark:border-gray-600">
-                  <span v-if="(building.stats?.total_catches ?? 0) > 0"
+                  <span v-if="(facility.stats?.total_incidents ?? 0) > 0"
                     class="flex items-center gap-1 rounded-full bg-error-50 px-2 py-0.5 text-xs font-medium text-error-600 dark:bg-error-900/30 dark:text-error-400">
                     <span class="h-1.5 w-1.5 rounded-full bg-error-500"></span>
-                    {{ building.stats!.total_catches }} срабат.
+                    {{ facility.stats!.total_incidents }} инцид.
                   </span>
-                  <span v-if="(building.stats?.offline_count ?? 0) > 0"
+                  <span v-if="(facility.stats?.offline_count ?? 0) > 0"
                     class="flex items-center gap-1 rounded-full bg-warning-50 px-2 py-0.5 text-xs font-medium text-warning-600 dark:bg-warning-900/30 dark:text-warning-400">
                     <span class="h-1.5 w-1.5 rounded-full bg-warning-500"></span>
-                    {{ building.stats!.offline_count }} обслуж.
+                    {{ facility.stats!.offline_count }} обслуж.
                   </span>
-                  <span v-if="(building.stats?.total_catches ?? 0) === 0 && (building.stats?.offline_count ?? 0) === 0"
+                  <span v-if="(facility.stats?.total_incidents ?? 0) === 0 && (facility.stats?.offline_count ?? 0) === 0"
                     class="flex items-center gap-1 rounded-full bg-success-50 px-2 py-0.5 text-xs font-medium text-success-600 dark:bg-success-900/30 dark:text-success-400">
                     <span class="h-1.5 w-1.5 rounded-full bg-success-500"></span>
                     OK
                   </span>
                   <router-link
-                    :to="{ name: 'BuildingDetail', params: { id: building.id } }"
+                    :to="{ name: 'FacilityDetail', params: { id: facility.id } }"
                     class="ml-auto text-xs text-brand-500 hover:text-brand-600"
-                  >Планы →</router-link>
+                  >Планировки →</router-link>
                 </div>
               </div>
             </div>
@@ -222,39 +222,39 @@
 import { ref, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AdminLayout from '@/components/layout/AdminLayout.vue'
-import CustomerFormModal from '@/components/pestcontrol/forms/CustomerFormModal.vue'
+import CustomerFormModal from '@/components/miningfarm/forms/CustomerFormModal.vue'
 import { customersService } from '@/services/customers.service'
 import { useCustomers } from '@/composables/useCustomers'
-import { useBranches } from '@/composables/useBranches'
-import { useBuildings } from '@/composables/useBuildings'
+import { useSites } from '@/composables/useSites'
+import { useFacilities } from '@/composables/useFacilities'
 import type { Customer } from '@/types/customer.types'
-import type { Building } from '@/types/building.types'
+import type { Facility } from '@/types/facility.types'
 import { CUSTOMER_STATUS_LABELS } from '@/constants/labels'
 
 const route = useRoute()
 const router = useRouter()
 const { deleteCustomer } = useCustomers()
-const { branches, loading: branchesLoading, fetchBranches, createBranch, deleteBranch } = useBranches()
-const { buildings, fetchBuildings, createBuilding, deleteBuilding } = useBuildings()
+const { sites, loading: sitesLoading, fetchSites, createSite, deleteSite } = useSites()
+const { facilities, fetchFacilities, createFacility, deleteFacility } = useFacilities()
 
 const customer = ref<Customer | null>(null)
 const loading = ref(false)
 const showEditModal = ref(false)
 
-const showAddBranch = ref(false)
-const newBranchName = ref('')
-const addingBranch = ref(false)
+const showAddSite = ref(false)
+const newSiteName = ref('')
+const addingSite = ref(false)
 
-const addBuildingForBranch = ref<string | null>(null)
-const newBuilding = ref({ name: '', address: '' })
-const addingBuilding = ref(false)
+const addFacilityForSite = ref<string | null>(null)
+const newFacility = ref({ name: '', address: '' })
+const addingFacility = ref(false)
 
-const getBuildingsForBranch = (branchId: string): Building[] =>
-  buildings.value.filter((b) => b.branch_id === branchId)
+const getFacilitiesForSite = (siteId: string): Facility[] =>
+  facilities.value.filter((f) => f.site_id === siteId)
 
-const toggleAddBuilding = (branchId: string) => {
-  addBuildingForBranch.value = addBuildingForBranch.value === branchId ? null : branchId
-  newBuilding.value = { name: '', address: '' }
+const toggleAddFacility = (siteId: string) => {
+  addFacilityForSite.value = addFacilityForSite.value === siteId ? null : siteId
+  newFacility.value = { name: '', address: '' }
 }
 
 const fetchCustomerDetails = async () => {
@@ -262,8 +262,8 @@ const fetchCustomerDetails = async () => {
   try {
     const id = route.params.id as string
     customer.value = await customersService.getById(id)
-    await fetchBranches(id)
-    await fetchBuildings()
+    await fetchSites(id)
+    await fetchFacilities()
   } catch {
     alert('Ошибка при загрузке информации о клиенте')
   } finally {
@@ -271,39 +271,39 @@ const fetchCustomerDetails = async () => {
   }
 }
 
-const handleAddBranch = async () => {
-  if (!newBranchName.value.trim() || !customer.value) return
-  addingBranch.value = true
+const handleAddSite = async () => {
+  if (!newSiteName.value.trim() || !customer.value) return
+  addingSite.value = true
   try {
-    await createBranch({ customer_id: customer.value.id, name: newBranchName.value.trim() })
-    newBranchName.value = ''
-    showAddBranch.value = false
+    await createSite({ customer_id: customer.value.id, name: newSiteName.value.trim() })
+    newSiteName.value = ''
+    showAddSite.value = false
   } finally {
-    addingBranch.value = false
+    addingSite.value = false
   }
 }
 
-const handleDeleteBranch = async (id: string, name: string) => {
-  if (!confirm(`Удалить филиал "${name}"? Все здания в нём тоже будут удалены.`)) return
-  await deleteBranch(id)
-  await fetchBuildings()
+const handleDeleteSite = async (id: string, name: string) => {
+  if (!confirm(`Удалить площадку "${name}"? Все объекты на ней тоже будут удалены.`)) return
+  await deleteSite(id)
+  await fetchFacilities()
 }
 
-const handleAddBuilding = async (branchId: string) => {
-  if (!newBuilding.value.name.trim() || !newBuilding.value.address.trim()) return
-  addingBuilding.value = true
+const handleAddFacility = async (siteId: string) => {
+  if (!newFacility.value.name.trim() || !newFacility.value.address.trim()) return
+  addingFacility.value = true
   try {
-    await createBuilding({ branch_id: branchId, name: newBuilding.value.name.trim(), address: newBuilding.value.address.trim() })
-    newBuilding.value = { name: '', address: '' }
-    addBuildingForBranch.value = null
+    await createFacility({ site_id: siteId, name: newFacility.value.name.trim(), address: newFacility.value.address.trim() })
+    newFacility.value = { name: '', address: '' }
+    addFacilityForSite.value = null
   } finally {
-    addingBuilding.value = false
+    addingFacility.value = false
   }
 }
 
-const handleDeleteBuilding = async (id: string, name: string) => {
-  if (!confirm(`Удалить здание "${name}"?`)) return
-  await deleteBuilding(id)
+const handleDeleteFacility = async (id: string, name: string) => {
+  if (!confirm(`Удалить объект "${name}"?`)) return
+  await deleteFacility(id)
 }
 
 const handleDelete = async () => {

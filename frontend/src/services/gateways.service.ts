@@ -1,5 +1,7 @@
 import apiClient from './api'
 import type { Gateway, CreateGatewayDto, UpdateGatewayDto } from '@/types/gateway.types'
+// Примечание: секрет шлюза (`secret`) присутствует только в ответе на create() —
+// разово, backend больше не возвращает его повторно.
 
 export const gatewaysService = {
   async getAll(): Promise<Gateway[]> {

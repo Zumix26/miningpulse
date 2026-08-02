@@ -1,5 +1,5 @@
 import apiClient from './api'
-import type { Customer, CreateCustomerDto } from '@/types/customer.types'
+import type { Customer, CreateCustomerDto, UpdateCustomerDto } from '@/types/customer.types'
 
 export const customersService = {
   async getAll(): Promise<Customer[]> {
@@ -14,6 +14,11 @@ export const customersService = {
 
   async getById(id: string): Promise<Customer> {
     const response = await apiClient.get<Customer>(`/v1/customers/${id}`)
+    return response.data
+  },
+
+  async update(id: string, data: UpdateCustomerDto): Promise<Customer> {
+    const response = await apiClient.put<Customer>(`/v1/customers/${id}`, data)
     return response.data
   },
 

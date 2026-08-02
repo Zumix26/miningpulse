@@ -31,8 +31,8 @@ final class SendLowBatteryNotification implements ShouldQueue
     {
         // TODO: Implement actual notification logic (email, SMS, webhook, etc.)
         Log::warning('Low battery detected', [
-            'trap_id' => $event->trapId,
-            'trap_name' => $event->trapName,
+            'sensor_node_id' => $event->sensorNodeId,
+            'sensor_node_name' => $event->sensorNodeName,
             'gateway_id' => $event->gatewayId,
             'battery_level' => $event->batteryLevel,
         ]);

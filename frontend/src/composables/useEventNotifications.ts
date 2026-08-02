@@ -1,10 +1,10 @@
 import { ref, readonly } from 'vue'
-import type { TrapEvent } from '@/types/event.types'
+import type { IncidentEvent } from '@/types/incident-event.types'
 
 export interface EventNotificationItem {
   id: string
-  event: TrapEvent
-  trapName?: string
+  event: IncidentEvent
+  nodeName?: string
   createdAt: number
 }
 
@@ -14,14 +14,14 @@ const notifications = ref<EventNotificationItem[]>([])
 
 export function useEventNotifications() {
   const showEventNotification = (
-    event: TrapEvent,
-    options?: { trapName?: string; autoDismissMs?: number }
+    event: IncidentEvent,
+    options?: { nodeName?: string; autoDismissMs?: number }
   ) => {
     const id = `evt-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`
     const item: EventNotificationItem = {
       id,
       event,
-      trapName: options?.trapName,
+      nodeName: options?.nodeName,
       createdAt: Date.now(),
     }
     notifications.value = [...notifications.value, item]

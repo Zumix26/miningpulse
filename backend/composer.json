@@ -1,8 +1,8 @@
 {
-    "name": "pest-control/trap-monitoring",
+    "name": "miningpulse/rack-monitoring",
     "type": "project",
-    "description": "IoT Pest Control Trap Monitoring System",
-    "keywords": ["laravel", "iot", "pest-control", "ddd"],
+    "description": "IoT monitoring for BTC ASIC mining racks: overheat/smoke detection and camera-confirmed intrusion alerts",
+    "keywords": ["laravel", "iot", "mining", "asic", "ddd"],
     "license": "MIT",
     "require": {
         "php": "^8.4",

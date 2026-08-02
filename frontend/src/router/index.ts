@@ -31,22 +31,22 @@ const router = createRouter({
       meta: { title: 'Детали клиента' },
     },
     {
-      path: '/buildings',
-      name: 'Buildings',
-      component: () => import('../views/Buildings/BuildingsList.vue'),
-      meta: { title: 'Здания' },
+      path: '/facilities',
+      name: 'Facilities',
+      component: () => import('../views/Facilities/FacilitiesList.vue'),
+      meta: { title: 'Объекты' },
     },
     {
-      path: '/buildings/:id',
-      name: 'BuildingDetail',
-      component: () => import('../views/Buildings/BuildingDetail.vue'),
-      meta: { title: 'Здание' },
+      path: '/facilities/:id',
+      name: 'FacilityDetail',
+      component: () => import('../views/Facilities/FacilityDetail.vue'),
+      meta: { title: 'Объект' },
     },
     {
-      path: '/events',
-      name: 'Events',
-      component: () => import('../views/Events/EventsList.vue'),
-      meta: { title: 'События отлова' },
+      path: '/incidents',
+      name: 'Incidents',
+      component: () => import('../views/Incidents/IncidentsList.vue'),
+      meta: { title: 'Инциденты' },
     },
     {
       path: '/profile',
@@ -64,7 +64,7 @@ const router = createRouter({
 })
 
 router.beforeEach((to, from, next) => {
-  document.title = `${to.meta.title} | Pest Control Pro`
+  document.title = `${to.meta.title} | MiningPulse`
   next()
 })
 

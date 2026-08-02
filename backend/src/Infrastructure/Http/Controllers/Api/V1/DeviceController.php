@@ -16,11 +16,11 @@ final class DeviceController extends Controller
         private readonly CommandBusInterface $bus,
     ) {}
 
-    public function placeOnFloor(PlaceDeviceRequest $request, string $deviceId): JsonResponse
+    public function placeInRackLayout(PlaceDeviceRequest $request, string $deviceId): JsonResponse
     {
         $this->bus->dispatch(new PlaceDeviceCommand(
             deviceId: $deviceId,
-            floorPlanId: $request->validated('floor_plan_id'),
+            rackLayoutId: $request->validated('rack_layout_id'),
             xCoord: $request->validated('x_coord') !== null ? (float) $request->validated('x_coord') : null,
             yCoord: $request->validated('y_coord') !== null ? (float) $request->validated('y_coord') : null,
         ));

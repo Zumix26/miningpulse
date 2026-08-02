@@ -1,6 +1,6 @@
 import { ref } from 'vue'
 import { customersService } from '@/services/customers.service'
-import type { Customer, CreateCustomerDto } from '@/types/customer.types'
+import type { Customer, CreateCustomerDto, UpdateCustomerDto } from '@/types/customer.types'
 
 export function useCustomers() {
   const customers = ref<Customer[]>([])
@@ -34,6 +34,22 @@ export function useCustomers() {
     }
   }
 
+  const updateCustomer = async (id: string, data: UpdateCustomerDto) => {
+    loading.value = true
+    error.value = null
+    try {
+      const updated = await customersService.update(id, data)
+      const index = customers.value.findIndex((c) => c.id === id)
+      if (index !== -1) customers.value[index] = updated
+      return updated
+    } catch (e: any) {
+      error.value = e.message || 'Ошибка обновления клиента'
+      throw e
+    } finally {
+      loading.value = false
+    }
+  }
+
   const deleteCustomer = async (id: string) => {
     loading.value = true
     error.value = null
@@ -48,5 +64,5 @@ export function useCustomers() {
     }
   }
 
-  return { customers, loading, error, fetchCustomers, createCustomer, deleteCustomer }
+  return { customers, loading, error, fetchCustomers, createCustomer, updateCustomer, deleteCustomer }
 }

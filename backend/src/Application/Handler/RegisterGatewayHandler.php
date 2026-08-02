@@ -28,6 +28,7 @@ final readonly class RegisterGatewayHandler
         $gateway = new Gateway(
             id: $this->repository->nextIdentity(),
             hardwareId: $hardwareId,
+            secret: Gateway::generateSecret(),
         );
 
         $this->repository->save($gateway);

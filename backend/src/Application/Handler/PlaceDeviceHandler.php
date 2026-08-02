@@ -24,13 +24,13 @@ final readonly class PlaceDeviceHandler
                 throw new \DomainException("Device '{$command->deviceId}' not found.");
             }
 
-            if ($command->floorPlanId === null) {
-                $device->removeFromPlan();
+            if ($command->rackLayoutId === null) {
+                $device->removeFromRackLayout();
             } else {
                 if ($command->xCoord === null || $command->yCoord === null) {
-                    throw new \DomainException('Coordinates are required when placing a device on a floor plan.');
+                    throw new \DomainException('Coordinates are required when placing a device on a rack layout.');
                 }
-                $device->placeOnPlan($command->floorPlanId, $command->xCoord, $command->yCoord);
+                $device->placeInRackLayout($command->rackLayoutId, $command->xCoord, $command->yCoord);
             }
 
             $this->repository->save($device);

@@ -8,20 +8,20 @@
 
         <discriminator-column name="type" type="string"/>
         <discriminator-map>
-            <discriminator-mapping value="gateway"    class="Domain\Entity\Gateway"/>
-            <discriminator-mapping value="mouse_trap" class="Domain\Entity\MouseTrap"/>
-            <discriminator-mapping value="photo_trap" class="Domain\Entity\PhotoTrap"/>
+            <discriminator-mapping value="gateway"          class="Domain\Entity\Gateway"/>
+            <discriminator-mapping value="rack_sensor_node" class="Domain\Entity\RackSensorNode"/>
+            <discriminator-mapping value="vision_node"      class="Domain\Entity\VisionNode"/>
         </discriminator-map>
 
         <id name="id" type="string" length="36"/>
 
         <embedded name="hardwareId" class="Domain\ValueObject\HardwareId" use-column-prefix="false"/>
 
-        <field name="status"      column="status"       type="string" enum-type="Domain\Enum\Status\DeviceStatus"/>
-<field name="lastSeenAt"  column="last_seen_at" type="datetime_immutable"  nullable="true"/>
-        <field name="floorPlanId" column="floor_plan_id" type="string" length="36" nullable="true"/>
-        <field name="xCoord"      column="x_coord"      type="float"  nullable="true"/>
-        <field name="yCoord"      column="y_coord"      type="float"  nullable="true"/>
+        <field name="status"       column="status"         type="string" enum-type="Domain\Enum\Status\DeviceStatus"/>
+        <field name="lastSeenAt"   column="last_seen_at"   type="datetime_immutable"  nullable="true"/>
+        <field name="rackLayoutId" column="rack_layout_id" type="string" length="36" nullable="true"/>
+        <field name="xCoord"       column="x_coord"        type="float"  nullable="true"/>
+        <field name="yCoord"       column="y_coord"        type="float"  nullable="true"/>
 
     </entity>
 

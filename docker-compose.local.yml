@@ -4,7 +4,7 @@ services:
       context: ./backend
       dockerfile: Dockerfile
       target: testing
-    image: pcp-backend:local
+    image: miningpulse-backend:local
     container_name: backend_local
     restart: always
     environment:
@@ -21,74 +21,74 @@ services:
       sh -c "php artisan key:generate &&
              php artisan serve --host=0.0.0.0 --port=8000"
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
     depends_on:
       - db
       - redis
       - rabbitmq
       - clickhouse
 
-  trap_snapshot_receiver:
+  vision_capture_receiver:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: trap_snapshot_receiver
+    container_name: vision_capture_receiver
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
-      - pcp-network-local
-    command: php artisan amqp:receive-trap-snapshots
+      - miningpulse-network-local
+    command: php artisan amqp:receive-vision-captures
     depends_on:
       - rabbitmq
 
-  mouse_trap_receiver:
+  rack_sensor_receiver:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: mouse_trap_receiver
+    container_name: rack_sensor_receiver
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
-      - pcp-network-local
-    command: php artisan amqp:receive-mouse-trap-events
+      - miningpulse-network-local
+    command: php artisan amqp:receive-rack-sensor-events
     depends_on:
       - rabbitmq
 
-  trap_snapshot_processor:
+  vision_capture_processor:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: trap_snapshot_processor
+    container_name: vision_capture_processor
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
-      - pcp-network-local
-    command: php artisan queue:work rabbitmq --queue=trap_photo_jobs --sleep=3 --tries=3
+      - miningpulse-network-local
+    command: php artisan queue:work rabbitmq --queue=vision_capture_jobs --sleep=3 --tries=3
     depends_on:
       - rabbitmq
-      - trap_snapshot_receiver
+      - vision_capture_receiver
 
-  ai_trap_snapshot_analysis:
+  vision_analysis_worker:
     build:
       context: ./backend
       dockerfile: Dockerfile
       target: base
-    container_name: ai_trap_snapshot_analysis
+    container_name: vision_analysis_worker
     restart: always
     volumes:
       - ./backend:/var/www
     networks:
-      - pcp-network-local
-    command: php artisan queue:work rabbitmq --queue=trap_snapshot_analysis --sleep=3 --tries=3
+      - miningpulse-network-local
+    command: php artisan queue:work rabbitmq --queue=vision_analysis --sleep=3 --tries=3
     depends_on:
       - rabbitmq
-      - insect-ai
+      - vision-ai
 
   frontend:
     build:
@@ -103,7 +103,7 @@ services:
       - /app/node_modules
     command: node node_modules/vite/bin/vite.js --host 0.0.0.0
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
     depends_on:
       - app
 
@@ -112,7 +112,7 @@ services:
     container_name: clickhouse_local
     restart: always
     environment:
-      CLICKHOUSE_DB: pest_analytics
+      CLICKHOUSE_DB: miningpulse_analytics
     ports:
       - "127.0.0.1:8123:8123"
     volumes:
@@ -120,7 +120,7 @@ services:
       - ./backend/docker/clickhouse/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
       - ./backend/docker/clickhouse/users.xml:/etc/clickhouse-server/users.d/custom-users.xml:ro
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
 
   redis:
     image: redis:7-alpine
@@ -128,7 +128,7 @@ services:
     ports:
       - "127.0.0.1:6379:6379"
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
     restart: always
 
   db:
@@ -144,17 +144,17 @@ services:
     volumes:
       - pg_data_local:/var/lib/postgresql/data
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
 
-  insect-ai:
+  vision-ai:
     build:
       context: ./insect-ai
-    container_name: insect_ai
+    container_name: vision_ai
     restart: always
     ports:
       - "127.0.0.1:5000:5000"
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
 
   rabbitmq:
     image: rabbitmq:3.13-management
@@ -170,10 +170,10 @@ services:
       - ./backend/docker/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json:ro
     restart: always
     networks:
-      - pcp-network-local
+      - miningpulse-network-local
 
 networks:
-  pcp-network-local:
+  miningpulse-network-local:
     driver: bridge
 
 volumes:

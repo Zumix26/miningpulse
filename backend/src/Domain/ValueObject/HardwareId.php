@@ -9,8 +9,8 @@ final readonly class HardwareId
     public function __construct(
         public string $value
     ) {
-        if (! preg_match('/^[A-Z0-9]{10}$/', $value)) {
-            throw new \InvalidArgumentException('Invalid hardware ID format');
+        if (! preg_match('/^[0-9A-F]{16}$/', $value)) {
+            throw new \InvalidArgumentException('Invalid hardware ID format: expected a 16-character LoRa DevEUI (hex, uppercase)');
         }
     }
 

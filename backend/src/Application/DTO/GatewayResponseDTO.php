@@ -14,15 +14,17 @@ final readonly class GatewayResponseDTO
         public string $hardwareId,
         public DeviceStatus $status,
         public ?\DateTimeImmutable $lastSeenAt = null,
+        public ?string $secret = null,
     ) {}
 
-    public static function fromDomain(Gateway $gateway): self
+    public static function fromDomain(Gateway $gateway, ?string $secret = null): self
     {
         return new self(
             id: $gateway->id,
             hardwareId: $gateway->hardwareId->value,
             status: $gateway->status,
             lastSeenAt: $gateway->lastSeenAt,
+            secret: $secret,
         );
     }
 }

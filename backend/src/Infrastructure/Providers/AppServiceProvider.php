@@ -5,12 +5,12 @@ declare(strict_types=1);
 namespace Infrastructure\Providers;
 
 use Domain\Ports\DeviceRepositoryInterface;
-use Domain\Ports\TrapSnapshotRepositoryInterface;
+use Domain\Ports\VisionCaptureRepositoryInterface;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\ServiceProvider;
 use Infrastructure\Doctrine\Repository\DoctrineDeviceRepository;
-use Infrastructure\Doctrine\Repository\DoctrineTrapSnapshotRepository;
+use Infrastructure\Doctrine\Repository\DoctrineVisionCaptureRepository;
 
 final class AppServiceProvider extends ServiceProvider
 {
@@ -22,8 +22,8 @@ final class AppServiceProvider extends ServiceProvider
         );
 
         $this->app->bind(
-            TrapSnapshotRepositoryInterface::class,
-            DoctrineTrapSnapshotRepository::class,
+            VisionCaptureRepositoryInterface::class,
+            DoctrineVisionCaptureRepository::class,
         );
     }
 

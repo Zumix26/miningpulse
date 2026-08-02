@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
 
-    'insect_analysis' => [
-        'url' => env('INSECT_ANALYSIS_URL', 'http://insect-ai:5000/analyze'),
+    'vision_analysis' => [
+        'url' => env('VISION_ANALYSIS_URL', 'http://vision-ai:5000/analyze'),
     ],
 
     'telegram' => [

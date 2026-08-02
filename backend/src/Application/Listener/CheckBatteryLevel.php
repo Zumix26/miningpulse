@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Listener;
 
+use Domain\Events\IncidentDetected;
 use Domain\Events\LowBatteryDetected;
-use Domain\Events\RodentCaught;
 use Illuminate\Contracts\Queue\ShouldQueue;
 
 final class CheckBatteryLevel implements ShouldQueue
@@ -18,13 +18,13 @@ final class CheckBatteryLevel implements ShouldQueue
 
     public function __construct() {}
 
-    public function handle(RodentCaught $event): void
+    public function handle(IncidentDetected $event): void
     {
         // Battery is considered low if below 20%
         if ($event->batteryLevel < 20) {
             event(new LowBatteryDetected(
-                trapId: $event->trapId,
-                trapName: $event->trapName,
+                sensorNodeId: $event->sensorNodeId,
+                sensorNodeName: $event->sensorNodeName,
                 gatewayId: $event->gatewayId,
                 batteryLevel: $event->batteryLevel,
             ));

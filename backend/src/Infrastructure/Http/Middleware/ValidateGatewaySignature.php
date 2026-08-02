@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Infrastructure\Http\Middleware;
 
 use Closure;
+use Domain\Entity\Gateway;
 use Domain\Ports\DeviceRepositoryInterface;
 use Domain\ValueObject\HardwareId;
 use Illuminate\Http\Request;
@@ -30,7 +31,7 @@ final class ValidateGatewaySignature
             return response()->json(['error' => 'Invalid API key'], 401);
         }
 
-        if ($gateway === null) {
+        if (! $gateway instanceof Gateway) {
             return response()->json(['error' => 'Invalid API key'], 401);
         }
 
@@ -41,8 +42,7 @@ final class ValidateGatewaySignature
         }
 
         $payload = $request->getContent();
-        /** @var string $secret */
-        $secret = config('app.key');
+        $secret = $gateway->secret;
 
         if (! hash_equals(hash_hmac('sha256', $payload, $secret), $signature)) {
             return response()->json(['error' => 'Invalid signature'], 401);

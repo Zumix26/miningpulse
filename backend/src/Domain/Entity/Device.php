@@ -23,23 +23,23 @@ abstract class Device
                 return $this->lastSeenAt;
             }
         },
-        public ?string $floorPlanId = null,
+        public ?string $rackLayoutId = null,
         public ?float $xCoord = null,
         public ?float $yCoord = null,
     ) {}
 
     abstract public function getType(): DeviceType;
 
-    public function placeOnPlan(string $floorPlanId, float $x, float $y): void
+    public function placeInRackLayout(string $rackLayoutId, float $x, float $y): void
     {
-        $this->floorPlanId = $floorPlanId;
+        $this->rackLayoutId = $rackLayoutId;
         $this->xCoord = $x;
         $this->yCoord = $y;
     }
 
-    public function removeFromPlan(): void
+    public function removeFromRackLayout(): void
     {
-        $this->floorPlanId = null;
+        $this->rackLayoutId = null;
         $this->xCoord = null;
         $this->yCoord = null;
     }

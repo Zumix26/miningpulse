@@ -18,21 +18,28 @@
   ],
   "queues": [
     {
-      "name": "trap_photo_inbound",
+      "name": "vision_capture_inbound",
       "vhost": "/",
       "durable": true,
       "auto_delete": false,
       "arguments": {}
     },
     {
-      "name": "trap_photo_jobs",
+      "name": "vision_capture_jobs",
       "vhost": "/",
       "durable": true,
       "auto_delete": false,
       "arguments": {}
     },
     {
-      "name": "mouse_trap_inbound",
+      "name": "rack_sensor_inbound",
+      "vhost": "/",
+      "durable": true,
+      "auto_delete": false,
+      "arguments": {}
+    },
+    {
+      "name": "vision_analysis",
       "vhost": "/",
       "durable": true,
       "auto_delete": false,
@@ -43,17 +50,17 @@
     {
       "source": "amq.topic",
       "vhost": "/",
-      "destination": "trap_photo_inbound",
+      "destination": "vision_capture_inbound",
       "destination_type": "queue",
-      "routing_key": "photo_trap.#",
+      "routing_key": "vision_node.#",
       "arguments": {}
     },
     {
       "source": "amq.topic",
       "vhost": "/",
-      "destination": "mouse_trap_inbound",
+      "destination": "rack_sensor_inbound",
       "destination_type": "queue",
-      "routing_key": "mouse_trap.#",
+      "routing_key": "rack_sensor.#",
       "arguments": {}
     }
   ]

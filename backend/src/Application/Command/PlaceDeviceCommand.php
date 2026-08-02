@@ -8,7 +8,7 @@ final readonly class PlaceDeviceCommand
 {
     public function __construct(
         public string $deviceId,
-        public ?string $floorPlanId,
+        public ?string $rackLayoutId,
         public ?float $xCoord,
         public ?float $yCoord,
     ) {}

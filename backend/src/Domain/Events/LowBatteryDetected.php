@@ -15,8 +15,8 @@ final class LowBatteryDetected
     use SerializesModels;
 
     public function __construct(
-        public string $trapId,
-        public string $trapName,
+        public string $sensorNodeId,
+        public string $sensorNodeName,
         public string $gatewayId,
         public int $batteryLevel,
     ) {}

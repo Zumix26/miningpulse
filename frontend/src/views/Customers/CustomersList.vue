@@ -29,8 +29,8 @@
 import { ref, onMounted } from 'vue'
 import AdminLayout from '@/components/layout/AdminLayout.vue'
 import ComponentCard from '@/components/common/ComponentCard.vue'
-import CustomersTable from '@/components/pestcontrol/CustomersTable.vue'
-import CustomerFormModal from '@/components/pestcontrol/forms/CustomerFormModal.vue'
+import CustomersTable from '@/components/miningfarm/CustomersTable.vue'
+import CustomerFormModal from '@/components/miningfarm/forms/CustomerFormModal.vue'
 import { useCustomers } from '@/composables/useCustomers'
 import type { Customer } from '@/types/customer.types'
 

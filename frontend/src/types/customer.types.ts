@@ -12,3 +12,9 @@ export interface CreateCustomerDto {
   email: string
   status?: CustomerStatus
 }
+
+export interface UpdateCustomerDto {
+  name?: string
+  email?: string
+  status?: CustomerStatus
+}

@@ -16,7 +16,7 @@ final class PlaceDeviceRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'floor_plan_id' => ['nullable', 'uuid', 'exists:floor_plans,id'],
+            'rack_layout_id' => ['nullable', 'uuid', 'exists:rack_layouts,id'],
             'x_coord' => ['nullable', 'numeric', 'min:0', 'max:100'],
             'y_coord' => ['nullable', 'numeric', 'min:0', 'max:100'],
         ];

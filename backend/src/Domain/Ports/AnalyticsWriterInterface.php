@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Domain\Ports;
 
-use Domain\Entity\RodentCatch;
-use Domain\Entity\TrapSnapshot;
+use Domain\Entity\IncidentEvent;
+use Domain\Entity\VisionCapture;
 
 interface AnalyticsWriterInterface
 {
-    public function writeRodentCatch(RodentCatch $catch): void;
+    public function writeIncidentEvent(IncidentEvent $incident): void;
 
-    public function writeTrapSnapshot(TrapSnapshot $snapshot): void;
+    public function writeVisionCapture(VisionCapture $capture): void;
 }

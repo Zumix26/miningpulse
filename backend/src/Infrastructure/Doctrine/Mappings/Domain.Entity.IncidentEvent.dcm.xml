@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctrine-mapping xmlns="http://doctrine-project.org/schemas/orm/doctrine-mapping"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="http://doctrine-project.org/schemas/orm/doctrine-mapping
+                                      https://www.doctrine-project.org/schemas/orm/doctrine-mapping.xsd">
+
+    <entity name="Domain\Entity\IncidentEvent" table="incident_events">
+
+        <id name="id" type="string" length="36"/>
+
+        <field name="sensorNodeId"       column="sensor_node_id"       type="string"             length="36"/>
+        <field name="type"               column="type"                 type="string"             enum-type="Domain\Enum\Type\IncidentType"/>
+        <field name="detectedAt"         column="detected_at"          type="datetime_immutable"/>
+        <field name="batteryLevel"       column="battery_level"        type="smallint"/>
+        <field name="rssi"               column="rssi"                 type="smallint"/>
+        <field name="confirmationStatus" column="confirmation_status"  type="string"             enum-type="Domain\Enum\Status\IncidentConfirmationStatus"/>
+        <field name="visionCaptureId"    column="vision_capture_id"    type="string"             length="36" nullable="true"/>
+        <field name="metadata"           column="metadata"             type="json"               nullable="true"/>
+        <field name="createdAt"          column="created_at"           type="datetime_immutable" nullable="true"/>
+
+    </entity>
+
+</doctrine-mapping>

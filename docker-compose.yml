@@ -10,68 +10,68 @@ services:
       - "127.0.0.1:8080:9000"
     command: php-fpm
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - db
       - redis
       - rabbitmq
       - clickhouse
 
-  trap_snapshot_receiver:
+  vision_capture_receiver:
     image: ${CI_REGISTRY_IMAGE}/backend:latest
-    container_name: trap_snapshot_receiver
+    container_name: vision_capture_receiver
     restart: always
     env_file: .env
-    command: php artisan amqp:receive-trap-snapshots
+    command: php artisan amqp:receive-vision-captures
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - rabbitmq
       - app
 
-  mouse_trap_receiver:
+  rack_sensor_receiver:
     image: ${CI_REGISTRY_IMAGE}/backend:latest
-    container_name: mouse_trap_receiver
+    container_name: rack_sensor_receiver
     restart: always
     env_file: .env
-    command: php artisan amqp:receive-mouse-trap-events
+    command: php artisan amqp:receive-rack-sensor-events
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - rabbitmq
       - app
 
-  trap_snapshot_processor:
+  vision_capture_processor:
     image: ${CI_REGISTRY_IMAGE}/backend:latest
-    container_name: trap_snapshot_processor
+    container_name: vision_capture_processor
     restart: always
     env_file: .env
-    command: php artisan queue:work rabbitmq --queue=trap_photo_jobs --sleep=3 --tries=3
+    command: php artisan queue:work rabbitmq --queue=vision_capture_jobs --sleep=3 --tries=3
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - rabbitmq
       - app
 
-  insect-ai:
-    image: ${CI_REGISTRY_IMAGE}/insect-ai:latest
-    container_name: insect_ai
+  vision-ai:
+    image: ${CI_REGISTRY_IMAGE}/vision-ai:latest
+    container_name: vision_ai
     restart: always
     networks:
-      - pcp-network
+      - miningpulse-network
 
-  ai_trap_snapshot_analysis:
+  vision_analysis_worker:
     image: ${CI_REGISTRY_IMAGE}/backend:latest
-    container_name: ai_trap_snapshot_analysis
+    container_name: vision_analysis_worker
     restart: always
     env_file: .env
-    command: php artisan queue:work rabbitmq --queue=trap_snapshot_analysis --sleep=3 --tries=3
+    command: php artisan queue:work rabbitmq --queue=vision_analysis --sleep=3 --tries=3
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - rabbitmq
       - app
-      - insect-ai
+      - vision-ai
 
   frontend:
     image: ${CI_REGISTRY_IMAGE}/frontend:latest
@@ -80,7 +80,7 @@ services:
     ports:
       - "127.0.0.1:8081:80"
     networks:
-      - pcp-network
+      - miningpulse-network
     depends_on:
       - app
 
@@ -89,7 +89,7 @@ services:
     container_name: clickhouse
     restart: always
     environment:
-      CLICKHOUSE_DB: pest_analytics
+      CLICKHOUSE_DB: miningpulse_analytics
       CLICKHOUSE_USER: ${CLICKHOUSE_USER:-default}
       CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD}
     ports:
@@ -98,7 +98,7 @@ services:
       - clickhouse_data:/var/lib/clickhouse
       - ./backend/docker/clickhouse/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     networks:
-      - pcp-network
+      - miningpulse-network
 
   db:
     image: postgres:15-alpine
@@ -113,14 +113,14 @@ services:
     volumes:
       - pg_data:/var/lib/postgresql/data
     networks:
-      - pcp-network
+      - miningpulse-network
 
   redis:
     image: redis:7-alpine
     container_name: redis
     restart: always
     networks:
-      - pcp-network
+      - miningpulse-network
 
   rabbitmq:
     image: rabbitmq:3.13-management
@@ -139,10 +139,10 @@ services:
       - ./backend/docker/rabbitmq/definitions.json:/etc/rabbitmq/definitions.json:ro
     restart: always
     networks:
-      - pcp-network
+      - miningpulse-network
 
 networks:
-  pcp-network:
+  miningpulse-network:
     driver: bridge
 
 volumes:

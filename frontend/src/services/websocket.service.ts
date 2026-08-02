@@ -1,8 +1,8 @@
 import Echo from 'laravel-echo'
 import Pusher from 'pusher-js'
-import type { TrapEvent } from '@/types/event.types'
+import type { IncidentEvent } from '@/types/incident-event.types'
 
-export type WebSocketEventCallback = (event: TrapEvent) => void
+export type WebSocketEventCallback = (event: IncidentEvent) => void
 
 class WebSocketService {
   private echo: Echo | null = null
@@ -22,8 +22,8 @@ class WebSocketService {
       enabledTransports: ['ws'],
     })
 
-    this.echo.channel('trap-events').listen('.trap.event', (data: any) => {
-      const event: TrapEvent = data.event ?? data
+    this.echo.channel('farm-events').listen('.incident.detected', (data: any) => {
+      const event: IncidentEvent = data.event ?? data
       this.notifyEventCallbacks(event)
     })
 
@@ -52,7 +52,7 @@ class WebSocketService {
     }
   }
 
-  private notifyEventCallbacks(event: TrapEvent): void {
+  private notifyEventCallbacks(event: IncidentEvent): void {
     this.eventCallbacks.forEach((callback) => {
       try {
         callback(event)
