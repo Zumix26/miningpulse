@@ -5,6 +5,13 @@ env.development
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Claude Code (local tool config/worktrees, not project-shared)
+.claude/
+backend/.claude/
+frontend/.claude/
+.claudeignore
+backend/.claudeignore
 *.suo
 *.ntvs*
 *.njsproj
