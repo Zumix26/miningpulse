@@ -1,52 +1,92 @@
 # MiningPulse
 
-IoT-мониторинг стоек ASIC-майнеров: раннее обнаружение перегрева и задымления с
-камерой-подтверждением, плюс детекция несанкционированного доступа/кражи оборудования.
+Monitoring for BTC ASIC mining racks — overheat and smoke detection with
+camera confirmation, so you don't send security or the fire department
+chasing a false alarm, and you actually have a chance of catching a fire
+(or a break-in) before it's too late.
 
-## Проблема
+## Why this exists
 
-- Перегрев ASIC-стоек — частая причина пожаров на майнинг-фермах.
-- Кража оборудования из контейнеров — вторая по частоте боль владельцев ферм.
-- Ложные срабатывания дым-сенсоров без визуального подтверждения приводят либо к
-  пропущенным пожарам, либо к лишним вызовам охраны/пожарных.
+Two things keep coming up when you talk to people running mining farms:
+overheating ASICs are a real fire risk, and containers full of hardware
+in a field somewhere are an obvious theft target. Cheap smoke/heat
+sensors exist, but on their own they're noisy — a stuck fan or a dusty
+sensor triggers the same alarm as an actual fire, and after the third
+false call nobody trusts the system anymore.
 
-## Как это решается
+The fix I landed on: pair a cheap point sensor per rack with a camera
+node per container. The sensor does the fast detection (temperature,
+smoke), the camera gives you a frame to look at before you decide it's
+real. Same idea covers unauthorized access — a door/motion trigger plus
+a picture is a lot more actionable than a text that just says "alert".
 
-- **RackSensorNode** — point-сенсор на стойке (термо/дым), работает на батарее с
-  RTC power-gating (фермы часто в местах без стабильного питания на нодах).
-- **VisionNode** — камера-нода в контейнере/зоне, передаёт chunked JPEG по LoRa
-  (в контейнерах обычно нет Wi-Fi) для визуального подтверждения инцидента.
-- **IncidentEvent** (`overheat` | `smoke` | `intrusion`) — событие от сенсора,
-  при необходимости обогащённое кадром с VisionNode перед тем как поднимать тревогу.
+## How it's put together
 
-## Архитектура
+- **RackSensorNode** — battery-powered point sensor bolted to a rack,
+  reports temperature/smoke over LoRa. Runs an RTC power-gating cycle
+  because most of these sites don't have reliable mains power at the
+  node level.
+- **VisionNode** — camera in the container, sends chunked JPEG over LoRa
+  (no Wi-Fi out there) whenever it's asked to confirm something.
+- **Gateway** — the thing that actually talks to the cloud; sensors and
+  cameras talk to it locally. Each gateway gets its own HMAC secret at
+  registration time, shown once — don't lose it.
+- **IncidentEvent** — what gets created when a sensor fires. Has a type
+  (`overheat` / `smoke` / `intrusion`) and a confirmation status that
+  moves `pending → confirmed / false_positive → resolved` once a camera
+  frame (or a person) weighs in.
 
-- **backend/** — Laravel 12, Clean Architecture + DDD + CQRS (Domain / Application /
-  Infrastructure), Doctrine ORM, PostgreSQL, RabbitMQ (AMQP + MQTT для нод), ClickHouse
-  для потока инцидентов с множества стоек, Redis.
-- **frontend/** — Vue 3 + TypeScript, дашборд оператора фермы.
-- **insect-ai/** — Python-сервис визуального анализа кадров с VisionNode (пожар/дым
-  vs ложное срабатывание, подтверждение несанкционированного доступа).
+Backend is Laravel 12, DDD-ish (Domain / Application / Infrastructure),
+Doctrine ORM on Postgres, RabbitMQ for the sensor/camera event stream,
+ClickHouse for the time-series side of things, Redis for caching.
+Frontend is Vue 3 + TypeScript. `insect-ai/` is a small FastAPI service
+that scores camera frames — right now it's a stub that returns a random
+detection, the real CV model is a separate project.
 
-## Локальный запуск
+Full write-up of the entities, event flow and RabbitMQ/ClickHouse
+topology is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Running it
 
 ```bash
 docker compose -f docker-compose.local.yml up -d --build
+docker exec backend_local php artisan migrate --force
 ```
 
-Backend поднимется на `http://localhost:8000`, frontend — на `http://localhost:8081`,
-RabbitMQ management UI — на `http://localhost:15672`.
+- backend: `http://localhost:8000`
+- frontend: `http://localhost:8081`
+- RabbitMQ management: `http://localhost:15672`
+- vision-ai: `http://localhost:5000`
 
-## Продакшн
+First boot, give RabbitMQ ~45 seconds to import its queue definitions —
+the AMQP consumer containers will look like they're crash-looping until
+it's up, they recover on their own (`restart: always`).
 
-```bash
-docker compose up -d
-```
+Production is `docker compose up -d` with real values in `.env` (see
+`.env.example`). Details in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
-Конфигурация через `.env` (см. `.env.example`).
+## API
 
-## Документация
+All endpoints under `/api/v1`, documented in [docs/API.md](docs/API.md).
+One thing worth flagging up front: `POST /vision-captures` always
+returns 501 — camera frames only ever arrive over AMQP from the
+gateway, that HTTP route exists for contract completeness, not for
+actual use.
 
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — слои DDD, сущности, потоки событий (RabbitMQ/ClickHouse), аутентификация Gateway
-- [docs/API.md](docs/API.md) — все `/v1` эндпоинты, контракты запросов/ответов
-- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — локальный запуск, продакшн, переменные окружения, миграции
+## Where this stands right now
+
+Being straight about what's solid and what isn't:
+
+- Domain model, event flow, HMAC auth on gateways — implemented and
+  tested against a running stack.
+- `vision-ai` is a stub. Wiring an `IncidentEvent` to the
+  `VisionCapture` that confirmed it isn't automated yet — you'd do that
+  triage step by hand for now.
+- `RackSensorNodeController` is missing a `destroy()` method even
+  though the route is declared for it.
+- The `notifications`/`monitoring` queues that a couple of listeners
+  push to aren't wired up to a worker in docker-compose yet.
+
+None of this is hidden in the code — see the "known limitations"
+section at the bottom of [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+for the full list.
